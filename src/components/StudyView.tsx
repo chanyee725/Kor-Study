@@ -523,7 +523,7 @@ export function StudyView({
                   onClick={playWordAudio}
                   aria-label="استمع إلى نطق الكلمة"
                 >
-                  <Volume2 className="rtl:-scale-x-100" />
+                  <Volume2 />
                   {wordPlaying ? 'جارٍ التشغيل...' : 'استمع إلى النطق'}
                 </Button>
               </CardContent>
@@ -539,7 +539,7 @@ export function StudyView({
                         </p>
                         {currentWord.example_ar && <p>{currentWord.example_ar}</p>}
                         <Button variant="ghost" size="xs" onClick={playExampleAudio}>
-                          <Volume2 className="rtl:-scale-x-100" />
+                          <Volume2 />
                           استمع إلى المثال
                         </Button>
                       </div>

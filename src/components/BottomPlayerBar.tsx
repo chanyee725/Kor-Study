@@ -56,7 +56,8 @@ export function BottomPlayerBar({
             <span className="truncate text-xs text-muted-foreground">تعلّم الكورية</span>
           </button>
 
-          <div className="flex items-center gap-1">
+          {/* Media controls and the timeline stay LTR in RTL layouts (Material bidi guidance) */}
+          <div dir="ltr" className="flex items-center gap-1">
             <Button
               variant="ghost"
               size="sm"
@@ -73,7 +74,7 @@ export function BottomPlayerBar({
               onClick={onPrevDay}
               aria-label="اليوم السابق"
             >
-              <SkipBack className="rtl:-scale-x-100" />
+              <SkipBack />
             </Button>
             <Button
               size="icon"
@@ -81,7 +82,7 @@ export function BottomPlayerBar({
               onClick={onTogglePlay}
               aria-label={isPlaying ? 'إيقاف مؤقت' : 'تشغيل'}
             >
-              {isPlaying ? <Pause /> : <Play className="rtl:-scale-x-100" />}
+              {isPlaying ? <Pause /> : <Play />}
             </Button>
             <Button
               variant="ghost"
@@ -90,12 +91,12 @@ export function BottomPlayerBar({
               onClick={onNextDay}
               aria-label="اليوم التالي"
             >
-              <SkipForward className="rtl:-scale-x-100" />
+              <SkipForward />
             </Button>
           </div>
         </div>
 
-        <div className="flex items-center gap-2 text-xs tabular-nums text-muted-foreground">
+        <div dir="ltr" className="flex items-center gap-2 text-xs tabular-nums text-muted-foreground">
           <span className="w-9">{formatTime(currentTime)}</span>
           <input
             type="range"
@@ -107,7 +108,7 @@ export function BottomPlayerBar({
             aria-label="موضع التشغيل"
             onChange={(e) => onSeek(Number(e.target.value))}
           />
-          <span className="w-9 text-end">{formatTime(duration)}</span>
+          <span className="w-9 text-right">{formatTime(duration)}</span>
         </div>
       </div>
     </aside>
