@@ -4,4 +4,5 @@ dist/
 .env
 .env.*
 .vercel
-public/audio/
+*.tsbuildinfo
+__pycache__/
