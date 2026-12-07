@@ -103,6 +103,13 @@ export function StudyView({
     }
   }, [speed]);
 
+  // Moving to another card stops the previous card's pronunciation.
+  const currentWordId = currentWord?.id;
+  useEffect(() => {
+    wordAudioRef.current?.pause();
+    setWordPlaying(false);
+  }, [currentWordId]);
+
   useEffect(() => {
     return () => {
       wordAudioRef.current?.pause();
@@ -152,6 +159,8 @@ export function StudyView({
   const playExampleAudio = useCallback(() => {
     if (!currentWord?.example) return;
     onPauseDayAudio();
+    // The example shares the word audio element; clear the word's "playing" label.
+    setWordPlaying(false);
     if (!currentWord.exampleAudioUrl) {
       speakText(currentWord.example);
       return;
