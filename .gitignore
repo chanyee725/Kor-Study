@@ -1,0 +1,7 @@
+node_modules/
+dist/
+.dispatch/
+.env
+.env.*
+.vercel
+public/audio/
