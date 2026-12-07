@@ -12,15 +12,15 @@
     "test": "python3 -I scripts/check_words.py --quiet"
   },
   "dependencies": {
+    "@fontsource/noto-sans-arabic": "^5.3.1",
     "class-variance-authority": "^0.7.1",
     "clsx": "^2.1.1",
     "lucide-react": "^1.88.0",
     "radix-ui": "^1.8.3",
     "react": "^19.3.1",
     "react-dom": "^19.3.1",
-    "react-router-dom": "^7.18.7",
-    "tailwind-merge": "^3.7.3",
-    "vaul": "^1.1.2"
+    "react-router": "^8.5.3",
+    "tailwind-merge": "^3.7.3"
   },
   "devDependencies": {
     "@tailwindcss/vite": "^4.3.5",

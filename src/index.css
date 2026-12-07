@@ -1,39 +1,57 @@
 @import "tailwindcss";
 @import "tw-animate-css";
+@import "@fontsource/noto-sans-arabic/400.css";
+@import "@fontsource/noto-sans-arabic/600.css";
+@import "@fontsource/noto-sans-arabic/700.css";
 
 @custom-variant dark (&:is(.dark *));
 
-/* Design tokens: quiet paper + ink, one ink-blue accent reserved for the key element of each screen. */
 :root {
-  --radius: 1rem;
-  --background: oklch(0.975 0.008 85);
-  --foreground: oklch(0.24 0.02 260);
-  --card: oklch(0.995 0.003 85);
-  --card-foreground: oklch(0.24 0.02 260);
-  --popover: oklch(0.995 0.003 85);
-  --popover-foreground: oklch(0.24 0.02 260);
-  --primary: oklch(0.42 0.13 262);
-  --primary-foreground: oklch(0.985 0.005 85);
-  --secondary: oklch(0.945 0.01 85);
-  --secondary-foreground: oklch(0.3 0.02 260);
-  --muted: oklch(0.945 0.01 85);
-  --muted-foreground: oklch(0.52 0.02 260);
-  --accent: oklch(0.935 0.02 262);
-  --accent-foreground: oklch(0.3 0.08 262);
-  --destructive: oklch(0.56 0.19 27);
-  --success: oklch(0.55 0.12 160);
-  --border: oklch(0.91 0.01 85);
-  --input: oklch(0.91 0.01 85);
-  --ring: oklch(0.42 0.13 262 / 40%);
+  --radius: 0.875rem;
+  --background: oklch(0.985 0.004 95);
+  --foreground: oklch(0.24 0.02 85);
+  --card: oklch(1 0 0);
+  --card-foreground: oklch(0.24 0.02 85);
+  --popover: oklch(1 0 0);
+  --popover-foreground: oklch(0.24 0.02 85);
+  --primary: oklch(0.82 0.165 88);
+  --primary-foreground: oklch(0.27 0.05 85);
+  --secondary: oklch(0.955 0.012 90);
+  --secondary-foreground: oklch(0.3 0.03 85);
+  --muted: oklch(0.955 0.008 90);
+  --muted-foreground: oklch(0.5 0.02 85);
+  --accent: oklch(0.95 0.04 92);
+  --accent-foreground: oklch(0.3 0.05 85);
+  --destructive: oklch(0.58 0.22 27);
+  --success: oklch(0.56 0.15 150);
+  --border: oklch(0.91 0.01 90);
+  --input: oklch(0.91 0.01 90);
+  --ring: oklch(0.75 0.14 88);
+}
+
+.dark {
+  --background: oklch(0.18 0.01 85);
+  --foreground: oklch(0.96 0.005 90);
+  --card: oklch(0.22 0.012 85);
+  --card-foreground: oklch(0.96 0.005 90);
+  --popover: oklch(0.22 0.012 85);
+  --popover-foreground: oklch(0.96 0.005 90);
+  --primary: oklch(0.84 0.16 88);
+  --primary-foreground: oklch(0.25 0.05 85);
+  --secondary: oklch(0.28 0.012 85);
+  --secondary-foreground: oklch(0.96 0.005 90);
+  --muted: oklch(0.28 0.012 85);
+  --muted-foreground: oklch(0.72 0.015 88);
+  --accent: oklch(0.3 0.03 88);
+  --accent-foreground: oklch(0.96 0.005 90);
+  --destructive: oklch(0.7 0.19 22);
+  --success: oklch(0.72 0.16 150);
+  --border: oklch(1 0 0 / 12%);
+  --input: oklch(1 0 0 / 16%);
+  --ring: oklch(0.75 0.13 88);
 }
 
 @theme inline {
-  --font-sans: "Noto Sans Arabic", "Noto Sans KR", system-ui, sans-serif;
-  --font-ko: "Noto Sans KR", "Noto Sans Arabic", system-ui, sans-serif;
-  --radius-sm: calc(var(--radius) - 6px);
-  --radius-md: calc(var(--radius) - 4px);
-  --radius-lg: var(--radius);
-  --radius-xl: calc(var(--radius) + 6px);
   --color-background: var(--background);
   --color-foreground: var(--foreground);
   --color-card: var(--card);
@@ -53,23 +71,33 @@
   --color-border: var(--border);
   --color-input: var(--input);
   --color-ring: var(--ring);
+  --radius-sm: calc(var(--radius) - 4px);
+  --radius-md: calc(var(--radius) - 2px);
+  --radius-lg: var(--radius);
+  --radius-xl: calc(var(--radius) + 4px);
+  /* Arabic UI text first; Hangul falls through to the platform Korean font */
+  --font-ar: 'Noto Sans Arabic', 'Apple SD Gothic Neo', 'Noto Sans KR', 'Malgun Gothic',
+    system-ui, sans-serif;
+  --font-ko: 'Apple SD Gothic Neo', 'Noto Sans KR', 'Noto Sans CJK KR', 'Malgun Gothic',
+    'Noto Sans Arabic', system-ui, sans-serif;
 }
 
 @layer base {
   * {
     @apply border-border outline-ring/50;
-  }
-  html,
-  body,
-  #root {
-    min-height: 100%;
-  }
-  body {
-    @apply bg-background text-foreground font-sans antialiased;
-    overscroll-behavior-y: none;
     -webkit-tap-highlight-color: transparent;
   }
-  [lang="ko"] {
+  html,
+  body {
+    @apply bg-background text-foreground overflow-x-hidden;
+    font-family: var(--font-ar);
+    -webkit-font-smoothing: antialiased;
+  }
+  :lang(ko) {
     font-family: var(--font-ko);
+  }
+  button:not(:disabled),
+  [role='button']:not(:disabled) {
+    cursor: pointer;
   }
 }
