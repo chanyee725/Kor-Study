@@ -1,14 +1,15 @@
 # Kor-Study
 
-아랍어 사용자를 위한 40일 한국어 단어 학습 웹앱 (개인용). 화면 문구는 아랍어, 레이아웃은 RTL 입니다.
+아랍어 사용자를 위한 40일 일상 회화 한국어 표현 학습 웹앱 (개인용). 화면 문구는 아랍어, 레이아웃은 RTL 입니다.
 화면과 동작은 Eng-Study 템플릿과 같습니다: 학습(이전/다음) → 한 바퀴 뒤 알아요/몰라요 체크, 퀴즈(객관식·쓰기), 오답 노트, 하단 Day 플레이어, PWA, 비밀번호 게이트.
 
 ## 데이터
 
-- 단어: `data/words/day01.csv` ~ `day40.csv` (Eng-Study 단어장 1222개의 한국어 쪽, Day 1~22 는 31개, 23~40 은 30개, 출처는 `data/SOURCES.md`)
+- 단어: `data/words/day01.csv` ~ `day40.csv` (일상 회화에서 자주 쓰는 표현 800개, 하루 20개, Day 마다 주제가 있고 뒤로 갈수록 조금씩 어려워집니다. 너무 쉬운 기초 단어는 뺐습니다. 출처는 `data/SOURCES.md`)
   - 컬럼: `korean,romanization,pronunciation_ar,meaning_ar,example_ko,example_ar,english,example_en`
-  - 검사: `npm run check:words` (옆에 `../Eng-Study` 가 있으면 english / example_en 을 원본과 줄 단위로 비교)
-- 카드 앞면은 한국어 단어, 뜻은 아랍어(+ 작은 영어 단어), 예문은 한국어 + 아랍어 번역입니다. 아랍어 예문이 비어 있으면 영어 예문을 대신 보여 줍니다.
+  - 검사: `npm run check:words` (구조, 40일 × 20개, Day 사이 중복 없음, 빈 칸 없음, 로마자 표기)
+  - 로마자·아랍 문자 발음 채우기: `python3 scripts/fill_readings.py` (빈 칸만, `--force` 로 전체 다시)
+- 카드 앞면은 한국어 표현, 뜻은 아랍어(+ 작은 영어 뜻), 예문은 한국어 + 아랍어 번역입니다.
 
 ## 음성 (edge-tts, `public/audio/` 에 커밋)
 
@@ -18,7 +19,7 @@ uv run scripts/make-day-audio.py --day 1    # public/audio/day01.mp3: 한국어 
 ```
 
 옵션 없이 실행하면 40일 전체를 만들고 이미 있는 파일은 건너뜁니다 (`--force` 로 다시 생성).
-단어 음원 파일 이름은 Day CSV 안의 순번(`w01`~`w31`)입니다. 한글은 ascii slug 가 없어서 순번을 씁니다.
+단어 음원 파일 이름은 Day CSV 안의 순번(`w01`~`w20`)입니다. 한글은 ascii slug 가 없어서 순번을 씁니다.
 `vite-plugin-study-data.ts` 의 `wordSlug()` 와 `scripts/make-word-audio.py` 의 `word_slug()` 를 같이 바꾸세요.
 음원 파일이 없으면 브라우저 음성 합성(ko-KR)으로 대신 읽습니다.
 

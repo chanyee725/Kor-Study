@@ -13,9 +13,9 @@ export interface WordItem {
   example: string;
   /** Arabic translation of the example (may be empty) */
   example_ar?: string;
-  /** Eng-Study headword this Korean meaning comes from */
+  /** Short English gloss of the Korean entry */
   english?: string;
-  /** Eng-Study English example sentence */
+  /** English translation of the Korean example */
   example_en?: string;
   audioUrl?: string;
   exampleAudioUrl?: string;
