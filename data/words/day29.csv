@@ -1,21 +1,31 @@
-korean,romanization,pronunciation_ar,meaning_ar,example_ko,example_ar
-가방,gabang,كابانغ,حقيبة,가방이 무거워요.,الحقيبة ثقيلة.
-병,byeong,بيونغ,زجاجة,물 한 병 주세요.,زجاجة ماء من فضلك.
-컵,keop,كوب,كأس ، فنجان,컵이 깨졌어요.,انكسر الكأس.
-장갑,janggap,جانغكاب,قفازات,장갑을 껴요.,أرتدي القفازات.
-우산,usan,أوسان,مظلة,우산을 가져가세요.,خذ المظلة معك.
-시계,sigye,سيغي,ساعة,시계가 예뻐요.,الساعة جميلة.
-인형,inhyeong,إينهيونغ,دمية,인형이 귀여워요.,الدمية لطيفة.
-비누,binu,بينو,صابون,비누로 손을 씻어요.,أغسل يدي بالصابون.
-칫솔,chitsol,تشيتسول,فرشاة أسنان,칫솔이 필요해요.,أحتاج فرشاة أسنان.
-수건,sugeon,سوغون,منشفة,수건 좀 주세요.,أعطني منشفة من فضلك.
-휴지,hyuji,هيوجي,مناديل ورقية,휴지가 없어요.,لا توجد مناديل.
-가위,gawi,كاوي,مقص,가위로 종이를 잘라요.,أقص الورق بالمقص.
-상자,sangja,سانغجا,صندوق,상자를 열어요.,أفتح الصندوق.
-종이,jongi,جونغي,ورق,종이가 필요해요.,أحتاج ورقاً.
-바구니,baguni,باغوني,سلة,바구니에 넣어요.,أضعه في السلة.
-리모컨,rimokeon,ريموكون,جهاز التحكم عن بعد,리모컨이 어디 있어요?,أين جهاز التحكم؟
-신문,sinmun,سينمون,جريدة,아침에 신문을 읽어요.,أقرأ الجريدة صباحاً.
-사진,sajin,ساجين,صورة فوتوغرافية,사진을 찍어요.,ألتقط صورة.
-달력,dallyeok,دالريوك,تقويم,달력을 봐요.,أنظر إلى التقويم.
-지도,jido,جيدو,خريطة,지도를 봐요.,أنظر إلى الخريطة.
+korean,romanization,pronunciation_ar,meaning_ar,example_ko,example_ar,english,example_en
+"알아내다; 결정하다, 확정하다","aranaeda; gyeoljeonghada, hwakjeonghada",أرانيدا؛ كيولجونغهادا، هواكجونغهادا,يكتشف؛ يقرّر، يحدّد,설문조사 결과는 우리가 제품의 최적 출시일을 결정하는 데 도움이 될 것입니다.,ستساعدنا نتائج الاستطلاع على تحديد أفضل موعد لإطلاق المنتج.,determine,The survey results will help us determine the best launch date for the product.
+"보고하다; 출두하다, (직장,회의 등에 도착을)알리다, 보고서; 보도, 기록","bogohada; chulduhada, (jikjang,hoeui deunge dochageul)allida, bogoseo; bodo, girok",بوكوهادا؛ تشولدوهادا، (جيكجانغ،هويوي دونغي دوتشاكول)ألليدا، بوكوسو؛ بودو، كيروك,يُبلغ؛ يحضر، يُعلن حضوره، تقرير؛ خبر، سجلّ,모든 신입 사원은 9시에 인사부로 출두해야 합니다.,يجب على جميع الموظفين المعيَّنين حديثًا الحضور إلى مكتب الموارد البشرية في الساعة التاسعة.,report,All newly hired employees must report to the human resources office at nine.
+"논평하다, 언급하다","nonpyeonghada, eongeupada",نونبيونغهادا، أونكوبادا,يعلّق، يذكر,대변인은 최근 회사 합병에 관한 소문에 대해 논평하기를 거절했습니다.,رفض المتحدث الرسمي التعليق على الشائعات الأخيرة حول اندماج الشركة.,comment,The spokesperson declined to comment on the recent rumors about a company merger.
+단계,dangye,دانكيي,مرحلة,건설 프로젝트가 현재 예정보다 앞서 마지막 단계에 접어들고 있습니다.,يدخل مشروع البناء الآن مرحلته الأخيرة قبل الموعد المحدد.,phase,The construction project is now entering its final phase ahead of schedule.
+"승인하다, 찬성하다","seunginhada, chanseonghada",سونغينهادا، تشانسونغهادا,يوافق، يؤيّد,재무 이사는 모든 출장 경비가 환급되기 전에 이를 승인해야 합니다.,يجب على المدير المالي الموافقة على جميع نفقات السفر قبل تعويضها.,approve,The finance director must approve all travel expenses before they are reimbursed.
+동봉된,dongbongdoen,دونغبونغدوين,مرفَق,동봉된 계약서에 서명하여 이번 주말까지 반송해 주시기 바랍니다.,يُرجى توقيع العقد المرفق وإعادته بحلول نهاية هذا الأسبوع.,enclosed,Please sign and return the enclosed contract by the end of this week.
+"쉬운, 용이한","swiun, yongihan",سويون، يونغيهان,سهل، يسير,새 회계 소프트웨어는 월간 사무실 경비를 추적하기 쉽게 만들어 줍니다.,يجعل برنامج المحاسبة الجديد تتبّع نفقات المكتب الشهرية أمرًا سهلًا.,easy,The new accounting software makes it easy to track monthly office expenses.
+"기록; 경력, 이력, 기록하다","girok; gyeongnyeok, iryeok, girokada",كيروك؛ كيونغنيوك، إيريوك، كيروكادا,سجلّ؛ سيرة، خبرة، يسجّل,비서는 오늘 회의 중에 논의된 모든 핵심 사항을 기록할 것입니다.,سيسجّل السكرتير جميع النقاط الرئيسية التي نوقشت خلال اجتماع اليوم.,record,The secretary will record all the key points discussed during today's meeting.
+제안,jean,جيان,اقتراح,박 씨는 월간 배송비를 줄이기 위한 실용적인 제안을 내놓았습니다.,قدّمت السيدة بارك اقتراحًا عمليًا لخفض تكاليف الشحن الشهرية.,suggestion,Ms. Park offered a practical suggestion to reduce our monthly shipping costs.
+"주의, 경청","juui, gyeongcheong",جووي، كيونغتشونغ,انتباه، إصغاء,사무실 안전에 관한 이 긴급한 사안에 주의를 기울여 주셔서 감사합니다.,شكرًا لانتباهكم لهذه المسألة العاجلة المتعلقة بالسلامة في المكتب.,attention,Thank you for your attention to this urgent matter regarding office safety.
+반대하다,bandaehada,بانديهادا,يعترض,여러 노조원들이 제안된 근무 시간 변경에 반대할 계획입니다.,يعتزم عدد من أعضاء النقابة الاعتراض على التغييرات المقترحة في ساعات العمل.,object,Several union members plan to object to the proposed changes in work hours.
+"우연히, 일치하게, 동시 발생적으로 (coincident 일치하는)","uyeonhi, ilchihage, dongsi balsaengjeogeuro ( ilchihaneun)",أويونهي، إيلتشيهاكي، دونغسي بالسينغجوكورو ( إيلتشيهانون),بالصدفة، في الوقت نفسه,우연히도 두 지점장 모두 같은 주에 연차 휴가를 잡았습니다.,بالصدفة، حدّد مديرا الفرعين إجازتيهما السنويتين في الأسبوع نفسه.,coincidentally,"Coincidentally, both branch managers scheduled their annual vacations for the same week."
+"붐비는, 복잡한","bumbineun, bokjapan",بومبينون، بوكجابان,مزدحم، مكتظّ,개막일에 전시장에는 방문객들로 매우 붐볐습니다.,كانت قاعة المعرض مزدحمة جدًا بالزوار في يوم الافتتاح.,crowded,The exhibition hall was extremely crowded with visitors on the opening day.
+"겪다, 거치다, 경험하다","gyeokda, geochida, gyeongheomhada",كيوكدا، كوتشيدا، كيونغهومهادا,يمرّ بـ، يخضع لـ,모든 새로운 의료 기기는 시장에 출시되기 전에 엄격한 테스트를 거쳐야 합니다.,يجب أن تخضع جميع الأجهزة الطبية الجديدة لاختبارات صارمة قبل طرحها في السوق.,undergo,All new medical devices must undergo strict testing before entering the market.
+결과 (=consequence),gyeolgwa (=),كيولكوا (=),نتيجة,우리는 공급업체와의 협상 최종 결과를 기다리고 있습니다.,ننتظر النتيجة النهائية للمفاوضات مع المورّد.,outcome,We are waiting for the final outcome of the negotiations with our supplier.
+"주의 깊게, 좁게; 가까스로, 간신히, 겨우","juui gipge, jopge; gakkaseuro, gansinhi, gyeou",جووي كيبكي، جوبكي؛ كاكاسورو، كانسينهي، كيوو,بدقة، بشكل ضيّق؛ بالكاد، بصعوبة,그 회사는 운영 비용을 절감함으로써 큰 재정적 손실을 가까스로 피했습니다.,تجنّبت الشركة بالكاد خسارة مالية كبيرة من خلال خفض تكاليف التشغيل.,narrowly,The company narrowly avoided a major financial loss by cutting operational costs.
+"의견을 달리하다, 다르다","uigyeoneul dallihada, dareuda",أويكيونول دالليهادا، دارودا,يختلف في الرأي، يختلف,두 임원은 남은 마케팅 자금을 배분하는 방법에 대해 의견을 달리합니다.,يختلف المديران التنفيذيان في الرأي حول كيفية تخصيص أموال التسويق المتبقية.,differ,The two executives differ on how to allocate the remaining marketing funds.
+"논의하다, 토론하다","nonuihada, toronhada",نونويهادا، تورونهادا,يناقش، يتباحث,다가오는 컨퍼런스의 세부 사항을 논의하기 위해 오늘 오후에 만납시다.,لنلتقِ بعد ظهر اليوم لمناقشة تفاصيل المؤتمر القادم.,discuss,Let us meet this afternoon to discuss the details of the upcoming conference.
+"(연설, 수업 등을)하다","(yeonseol, sueop deungeul)hada",(يونسول، سووب دونغول)هادا,يُلقي (خطابًا)، يقدّم (درسًا),기조 연설자는 내일 지속 가능한 비즈니스 관행에 대해 발표할 것입니다.,سيُلقي المتحدث الرئيسي غدًا عرضًا عن ممارسات الأعمال المستدامة.,give,The keynote speaker will give a presentation on sustainable business practices tomorrow.
+"~에게 간단히 설명하다, 브리핑하다","~ege gandanhi seolmyeonghada, beuripinghada",~إيكي كاندانهي سولميونغهادا، بوريبينغهادا,يشرح باختصار، يقدّم إحاطة,프로젝트 리더가 팀에게 새로운 고객 요구 사항에 대해 브리핑할 것입니다.,سيقدّم قائد المشروع إحاطة للفريق حول متطلبات العميل الجديدة.,brief,The project leader will brief the team on the new client requirements.
+"(주의를)산만하게 하다, 빗기게 하다(distraction 주의산만, 방심)","(juuireul)sanmanhage hada, bitgige hada( juuisanman, bangsim)",(جوويرول)سانمانهاكي هادا، بيتكيكي هادا( جوويسانمان، بانغسيم),يشتّت (الانتباه),건물 밖의 시끄러운 공사 소음이 사무실 직원들의 주의를 산만하게 하기 시작했습니다.,بدأت أصوات أعمال البناء الصاخبة خارج المبنى تشتّت انتباه موظفي المكتب.,distract,Loud construction noise outside the building began to distract the office workers.
+"강조, 중점","gangjo, jungjeom",كانغجو، جونغجوم,تأكيد، تركيز,우리 회사는 고객 만족과 적시 제품 배송에 큰 중점을 둡니다.,تولي شركتنا تركيزًا كبيرًا على رضا العملاء وتسليم المنتجات في الوقت المحدد.,emphasis,Our company places great emphasis on customer satisfaction and timely product delivery.
+"언론(계),보도기관, 누르다","eollon(gye),bodogigwan, nureuda",أوللون(كيي)،بودوكيكوان، نورودا,الصحافة، وسائل الإعلام، يضغط,CEO는 새로운 제품 라인을 발표하기 위해 기자 회견을 열 것입니다.,سيعقد الرئيس التنفيذي مؤتمرًا صحفيًا للإعلان عن خط المنتجات الجديد.,press,The CEO will hold a press conference to announce the new product line.
+"준비하다, 조직하다, 정리하다","junbihada, jojikada, jeongnihada",جونبيهادا، جوجيكادا، جونغنيهادا,يُحضّر، ينظّم، يرتّب,연간 감사 전에 모든 재무 서류를 정리해야 합니다.,نحتاج إلى تنظيم جميع المستندات المالية قبل التدقيق السنوي.,organize,We need to organize all the financial documents before the annual audit.
+언급하다,eongeupada,أونكوبادا,يذكر,관리자는 오전 브리핑 중에 마감일 연장을 언급하는 것을 잊었습니다.,نسي المدير أن يذكر تمديد الموعد النهائي خلال الإحاطة الصباحية.,mention,The manager forgot to mention the deadline extension during the morning briefing.
+설득력 있는,seoldeungnyeok inneun,سولدونغنيوك إيننون,مقنع,그녀의 설득력 있는 발표는 투자자들이 새 연구 프로젝트에 자금을 지원하도록 설득했습니다.,أقنع عرضها المقنع المستثمرين بتمويل مشروع البحث الجديد.,persuasive,Her persuasive presentation convinced the investors to fund the new research project.
+이해심 있는,ihaesim inneun,إيهيسيم إيننون,متفهّم,제가 가족 비상사태를 설명했을 때 상사는 매우 이해심이 깊었습니다.,كان مشرفنا متفهّمًا جدًا عندما شرحت له الظرف العائلي الطارئ.,understanding,Our supervisor was very understanding when I explained the family emergency.
+(회의 등을)휴회하다,(hoeui deungeul)hyuhoehada,(هويوي دونغول)هيوهويهادا,يرفع (الجلسة) مؤقّتًا,의장은 내일 오전 9시까지 회의를 휴회하기로 결정했습니다.,قرر رئيس الجلسة رفعها مؤقتًا حتى الساعة التاسعة من صباح الغد.,adjourn,The chairperson decided to adjourn the meeting until nine o'clock tomorrow morning.
+건설적인,geonseoljeogin,كونسولجوكين,بنّاء,팀은 분기별 영업 보고서에 대한 이사의 건설적인 피드백에 감사했습니다.,قدّر الفريق الملاحظات البنّاءة التي أبداها المدير حول تقرير المبيعات الفصلي.,constructive,The team appreciated the director's constructive feedback on the quarterly sales report.
+"(회의의)사회를 보다, ~의 의장을 맡아보다","(hoeuiui)sahoereul boda, ~ui uijangeul mataboda",(هويويوي)ساهويرول بودا، ~أوي أويجانغول ماتابودا,يترأّس (اجتماعًا)، يدير الجلسة,부사장이 이번 주 금요일 연례 주주 총회의 사회를 볼 것입니다.,سيترأس نائب الرئيس اجتماع المساهمين السنوي يوم الجمعة هذا.,preside,The vice president will preside over the annual shareholders' meeting this Friday.

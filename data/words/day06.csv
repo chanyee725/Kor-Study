@@ -1,21 +1,32 @@
-korean,romanization,pronunciation_ar,meaning_ar,example_ko,example_ar
-사람,saram,سارام,شخص ، إنسان,저 사람은 누구예요?,من ذلك الشخص؟
-친구,chingu,تشينكو,صديق,친구를 만나요.,أقابل صديقي.
-선생님,seonsaengnim,سونسينيم,معلم ، أستاذ,선생님이 와요.,المعلم قادم.
-학생,haksaeng,هاكسينغ,طالب,저는 학생이에요.,أنا طالب.
-의사,uisa,أويسا,طبيب,의사를 만나요.,أقابل الطبيب.
-간호사,ganhosa,كانهوسا,ممرض ، ممرضة,간호사가 친절해요.,الممرضة لطيفة.
-회사원,hoesawon,هويساوون,موظف شركة,저는 회사원이에요.,أنا موظف في شركة.
-경찰,gyeongchal,كيونغتشال,شرطي,경찰이 와요.,الشرطي قادم.
-가수,gasu,كاسو,مغني,저 가수를 좋아해요.,أحب ذلك المغني.
-요리사,yorisa,يوريسا,طباخ,요리사가 되고 싶어요.,أريد أن أصبح طباخا.
-운전사,unjeonsa,أونجونسا,سائق,운전사가 친절해요.,السائق لطيف.
-군인,gunin,كونين,جندي,군인이 많아요.,يوجد جنود كثيرون.
-주부,jubu,جوبو,ربة منزل,어머니는 주부예요.,أمي ربة منزل.
-손님,sonnim,سونيم,ضيف ، زبون,손님이 왔어요.,جاء ضيف.
-남자,namja,نامجا,رجل ، ذكر,저 남자는 선생님이에요.,ذلك الرجل معلم.
-여자,yeoja,يوجا,امرأة ، أنثى,그 여자는 의사예요.,تلك المرأة طبيبة.
-어린이,eorini,أوريني,طفل,어린이가 놀아요.,الأطفال يلعبون.
-어른,eoreun,أورعن,بالغ ، شخص كبير,어른이 되었어요.,أصبحت بالغا.
-직업,jigeop,جيكوب,مهنة ، وظيفة,직업이 뭐예요?,ما مهنتك؟
-이웃,iut,إيوت,جار,이웃이 친절해요.,الجيران لطفاء.
+korean,romanization,pronunciation_ar,meaning_ar,example_ko,example_ar,english,example_en
+사본,sabon,سابون,نسخة,경비 환급을 위해 서명된 영수증의 사본 한 부를 보관해 주시기 바랍니다.,يُرجى الاحتفاظ بنسخة من الإيصال الموقَّع لاسترداد مصروفاتك.,duplicate,Please keep a duplicate of the signed receipt for your own expense reimbursement.
+반대,bandae,باندي,عكس، مخالف,초기 예측과는 반대로 4분기 소매 판매는 12퍼센트 증가했다.,على عكس التوقعات المبكرة، ارتفعت مبيعات التجزئة في الربع الرابع بنسبة اثني عشر بالمئة.,contrary,"Contrary to early forecasts, fourth-quarter retail sales rose by twelve percent."
+"충격적인, 불안감을 주는, 방해하는","chunggyeokjeogin, burangameul juneun, banghaehaneun",تشونغكيوكجوكين، بورانكامول جونون، بانغهيهانون,صادم، مثير للقلق، مزعج,감사 결과 여러 지점에서 승인되지 않은 지출이 반복되는 충격적인 양상이 드러났다.,كشف التدقيق عن نمط مثير للقلق من النفقات غير المعتمَدة يتكرّر في عدة فروع.,disturbing,The audit revealed a disturbing pattern of unapproved expenses across several branches.
+"관여하다, 종사하다","gwanyeohada, jongsahada",كوانيوهادا، جونغساهادا,يشارك، يعمل في,그 회사는 연간 재무제표를 검토하기 위해 외부 감사인을 관여시킬 계획이다.,تخطّط الشركة للاستعانة بمدقّق حسابات خارجي لمراجعة بياناتها المالية السنوية.,engage,The firm plans to engage an external auditor to review its annual financial statements.
+"촉진하다, 육성하다","chokjinhada, yukseonghada",تشوكجينهادا، يوكسونغهادا,يعزّز، ينمّي,서로 다른 부서 간의 원활한 소통을 촉진하기 위해 정기적인 팀 점심 식사가 마련된다.,تُنظَّم وجبات غداء دورية للفريق لتعزيز التواصل بين الأقسام المختلفة.,foster,Regular team lunches are organized to foster better communication among different departments.
+"중립성, 중립","jungnipseong, jungnip",جونغنيبسونغ، جونغنيب,حياد، حيادية,중재자는 노사 분쟁의 양측 입장을 듣는 동안 엄격한 중립성을 유지했다.,حافظ الوسيط على حياد تام أثناء الاستماع إلى طرفَي النزاع العمّالي.,neutrality,The mediator maintained strict neutrality while listening to both sides of the labor dispute.
+널리,neolli,نوللي,على نطاق واسع,이 회계 플랫폼은 전국의 중소기업들 사이에서 널리 사용되고 있다.,تُستخدم منصة المحاسبة هذه على نطاق واسع بين الشركات الصغيرة والمتوسطة في جميع أنحاء البلاد.,widely,This accounting platform is widely used by small businesses throughout the country.
+"(기계가)정교한, 복잡한; 세련된","(gigyega)jeonggyohan, bokjapan; seryeondoen",(كيكييكا)جونغكيوهان، بوكجابان؛ سيريوندوين,دقيق، معقّد (آلة)؛ راقٍ,새 공장은 전자 부품을 높은 정밀도로 조립하기 위해 정교한 기계를 사용한다.,يستخدم المصنع الجديد آلات متطوّرة لتجميع المكوّنات الإلكترونية بدقّة عالية.,sophisticated,The new factory uses sophisticated machinery to assemble electronic components with high precision.
+"시기적절한, 때를 맞춘","sigijeokjeolhan, ttaereul matchun",سيكيجوكجولهان، تيرول ماتتشون,في الوقت المناسب,배송에 관한 긴급 문의에 시기적절하게 답변해 주셔서 감사합니다.,نقدّر ردّكم في الوقت المناسب على استفسارنا العاجل بشأن الشحنة.,timely,We appreciate your timely response to our urgent inquiry regarding the shipment.
+현실적으로,hyeonsiljeogeuro,هيونسيلجوكورو,بواقعية,현실적으로 그 건설 프로젝트는 다음 달 말 이전에 완료될 수 없다.,بواقعية، لا يمكن إنجاز مشروع البناء قبل نهاية الشهر المقبل.,realistically,"Realistically, the construction project cannot be completed before the end of next month."
+즉시; 정각에,jeuksi; jeonggage,جوكسي؛ جونغكاكي,فورًا؛ في الموعد تمامًا,모든 고객 불만 사항은 지원팀에 의해 즉시 처리되어야 한다.,ينبغي لفريق الدعم معالجة جميع شكاوى العملاء فورًا.,promptly,All customer complaints should be addressed promptly by the support team.
+출입할 수 있는; 이용할 수 있는,churipal su inneun; iyonghal su inneun,تشوريبال سو إيننون؛ إييونغهال سو إيننون,يمكن دخوله؛ متاح للاستخدام,회의실은 엘리베이터를 통해 메인 로비에서 쉽게 출입할 수 있다.,يسهل الوصول إلى قاعة الاجتماعات من الردهة الرئيسية عبر المصعد.,accessible,The conference room is easily accessible from the main lobby via the elevator.
+"실시하다, 실행하다","silsihada, silhaenghada",سيلسيهادا، سيلهينغهادا,يطبّق، ينفّذ,경영진은 다음 주 월요일부터 새로운 안전 규정을 실시할 계획이다.,تخطّط الإدارة لتطبيق لوائح السلامة الجديدة اعتبارًا من يوم الاثنين المقبل.,implement,Management plans to implement the new safety regulations starting next Monday.
+"의견, 반응","uigyeon, baneung",أويكيون، بانونغ,رأي، ردّ فعل,우리는 새로운 사무실 배치에 대해 직원들의 의견을 모으고자 한다.,نودّ جمع آراء الموظفين حول التصميم الجديد للمكتب.,feedback,We would like to gather feedback from employees about the new office layout.
+우수한; (부채 등이)미지불된,usuhan; (buchae deungi)mijibuldoen,أوسوهان؛ (بوتشي دونغي)ميجيبولدوين,متميّز؛ غير مسدَّد (دَين),그녀는 영업부에서의 우수한 성과로 상을 받았다.,حصلت على جائزة لأدائها المتميّز في قسم المبيعات.,outstanding,She received an award for her outstanding performance in the sales department.
+~에게 알리다,~ege allida,~إيكي ألليدا,يُعلم، يُخبر,연락처 정보가 변경되면 인사부에 알려 주시기 바랍니다.,يُرجى إعلام قسم الموارد البشرية في حال تغيّر بيانات الاتصال الخاصة بك.,inform,Please inform the human resources department if your contact information changes.
+"교체, 후임자","gyoche, huimja",كيوتشي، هويمجا,استبدال، بديل,회사는 현재 김 씨의 후임자를 찾기 위해 지원자들을 면접하고 있다.,تُجري الشركة حاليًا مقابلات مع مرشّحين لإيجاد بديل للسيد كيم.,replacement,The company is currently interviewing candidates to find a replacement for Mr. Kim.
+"공고, 발표","gonggo, balpyo",كونغكو، بالبيو,إعلان، بيان,최고경영자는 회의 중에 합병에 관한 중요한 발표를 했다.,أدلى الرئيس التنفيذي ببيان مهمّ بشأن الاندماج خلال الاجتماع.,announcement,The CEO made an important announcement regarding the merger during the meeting.
+"(조직, 기구의)부서","(jojik, giguui)buseo",(جوجيك، كيكووي)بوسو,قسم (في مؤسسة),각 부서는 금요일 오후까지 분기별 예산안을 제출해야 한다.,يجب على كل قسم تقديم مقترح ميزانيته الفصلية بحلول ظهر يوم الجمعة.,department,Each department must submit its quarterly budget proposal by Friday afternoon.
+"영구적으로, 불변으로","yeonggujeogeuro, bulbyeoneuro",يونغكوجوكورو، بولبيونورو,بشكل دائم، بلا تغيير,시내 지점은 올해 말에 영구적으로 폐쇄될 것이다.,سيُغلَق فرع وسط المدينة بشكل دائم في نهاية هذا العام.,permanently,The downtown branch will close permanently at the end of this year.
+"(조건을)만족시키다, (약속, 의무등을)지키다, 이행하다","(jogeoneul)manjoksikida, (yaksok, uimudeungeul)jikida, ihaenghada",(جوكونول)مانجوكسيكيدا، (ياكسوك، أويمودونغول)جيكيدا، إيهينغهادا,يستوفي (الشروط)، يفي (بوعد أو واجب)، ينفّذ,모든 지원자는 서류를 제출하기 전에 기본 요건을 만족시켜야 한다.,يجب على جميع المتقدّمين استيفاء الشروط الأساسية قبل تقديم استماراتهم.,fulfill,All applicants must fulfill the basic requirements before submitting their forms.
+"개요, 설명하다, 약술하다","gaeyo, seolmyeonghada, yaksulhada",كييو، سولميونغهادا، ياكسولهادا,موجز، يشرح، يلخّص,매니저는 브리핑에서 프로젝트의 주요 목표를 약술할 것이다.,سيلخّص المدير الأهداف الرئيسية للمشروع في الإحاطة.,outline,The manager will outline the main objectives of the project at the briefing.
+설명하다,seolmyeonghada,سولميونغهادا,يشرح,이 새로운 회계 소프트웨어가 어떻게 작동하는지 설명해 주시겠어요?,هل يمكنك أن تشرح لي كيف يعمل برنامج المحاسبة الجديد هذا؟,explain,Could you please explain how this new accounting software works?
+포함하다,pohamhada,بوهامهادا,يحتوي، يتضمّن,환영 패키지에는 건물 지도와 신분증이 포함될 것이다.,ستحتوي حزمة الترحيب على خريطة للمبنى وبطاقة هويتك.,contain,The welcome package will contain a map of the building and your ID badge.
+(자료 등을)편집하다; 모으다,(jaryo deungeul)pyeonjipada; moeuda,(جاريو دونغول)بيونجيبادا؛ موودا,يجمّع (البيانات) ويحرّرها؛ يجمع,우리 연구팀은 발표 전에 설문조사 자료를 모아야 한다.,يحتاج فريق البحث لدينا إلى تجميع بيانات الاستطلاع قبل العرض التقديمي.,compile,Our research team needs to compile the survey data before the presentation.
+"차후의, 그 다음의","chahuui, geu daeumui",تشاهووي، كو داوموي,لاحق، تالٍ,일정에 대한 차후의 변경 사항은 이메일을 통해 공지될 것이다.,سيُعلَن عن أي تغييرات لاحقة في الجدول عبر البريد الإلكتروني.,subsequent,Any subsequent changes to the schedule will be announced via email.
+"개요, 개관","gaeyo, gaegwan",كييو، كيكوان,نظرة عامة، لمحة,오리엔테이션 세션은 회사 정책에 대한 간단한 개요를 제공한다.,تقدّم جلسة التوجيه نظرة عامة موجزة على سياسات الشركة.,overview,The orientation session provides a brief overview of the company's policies.
+"공급자, 제공자","gonggeupja, jegongja",كونغكوبجا، جيكونغجا,مورِّد، مقدِّم خدمة,우리는 최근 사무실 인터넷을 더 신뢰할 수 있는 서비스 제공자로 바꿨다.,انتقلنا مؤخرًا إلى مزوّد خدمة إنترنت أكثر موثوقية لمكتبنا.,provider,We recently switched to a more reliable internet service provider for our office.
+"문제, 일","munje, il",مونجي، إيل,مسألة، أمر,이 문제가 긴급한 조치를 필요로 한다면 즉시 상사에게 연락하세요.,يُرجى التواصل مع مشرفك فورًا إذا كانت هذه المسألة تتطلّب اهتمامًا عاجلًا.,matter,Please contact your supervisor immediately if this matter requires urgent attention.
+"전문지식, 전문기술","jeonmunjisik, jeonmungisul",جونمونجيسيك، جونمونكيسول,خبرة متخصصة، مهارة فنية,국제법에 대한 그녀의 전문지식은 회사가 주요 계약을 따내는 데 도움이 되었다.,ساعدت خبرتها في القانون الدولي الشركةَ على الفوز بالعقد الكبير.,expertise,Her expertise in international law helped the firm win the major contract.
+"증명하다; (모형, 실험등으로)설명하다","jeungmyeonghada; (mohyeong, silheomdeungeuro)seolmyeonghada",جونغميونغهادا؛ (موهيونغ، سيلهومدونغورو)سولميونغهادا,يثبت؛ يشرح (بنموذج أو تجربة),기술자가 오늘 오후에 새 프린터 작동법을 시연해 보일 것이다.,سيشرح الفنّي عمليًّا طريقة تشغيل الطابعة الجديدة بعد ظهر اليوم.,demonstrate,The technician will demonstrate how to operate the new printer this afternoon.

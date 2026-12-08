@@ -1,21 +1,31 @@
-korean,romanization,pronunciation_ar,meaning_ar,example_ko,example_ar
-아프다,apeuda,ابعدا,مريض ، يؤلم,머리가 아파요.,رأسي يؤلمني.
-기쁘다,gippeuda,كيبعدا,سعيد ، مسرور,만나서 기뻐요.,سعيد بلقائك.
-슬프다,seulpeuda,سعلبعدا,حزين,영화가 슬퍼요.,الفيلم حزين.
-괜찮다,gwaenchanta,كوينتشانتا,بخير ، لا بأس,저는 괜찮아요.,أنا بخير.
-피곤하다,pigonhada,بيغونهادا,متعب,오늘은 피곤해요.,أنا متعب اليوم.
-부럽다,bureopda,بوروبدا,يحسد ، يغبط,친구가 부러워요.,أغبط صديقي.
-그립다,geuripda,كعريبدا,يشتاق,엄마가 그리워요.,أشتاق إلى أمي.
-목마르다,mongmareuda,مونغمارعدا,عطشان,"목말라요, 물 주세요.",أنا عطشان، أعطني ماءً.
-졸리다,jollida,جوّليدا,نعسان,너무 졸려요.,أنا نعسان جداً.
-편하다,pyeonhada,بيونهادا,مريح,이 의자는 편해요.,هذا الكرسي مريح.
-불편하다,bulpyeonhada,بولبيونهادا,غير مريح,신발이 불편해요.,الحذاء غير مريح.
-행복하다,haengbokada,هينغبوكادا,سعيد,지금 행복해요.,أنا سعيد الآن.
-무섭다,museopda,موسوبدا,مخيف ، خائف,밤길이 무서워요.,طريق الليل مخيف.
-외롭다,oeropda,ويروبدا,وحيد,혼자라서 외로워요.,أشعر بالوحدة لأنني بمفردي.
-힘들다,himdeulda,هيمدعلدا,متعب ، شاق,일이 힘들어요.,العمل شاق.
-즐겁다,jeulgeopda,جعلغوبدا,ممتع ، مبهج,여행이 즐거워요.,الرحلة ممتعة.
-심심하다,simsimhada,سيمسيمهادا,يشعر بالملل,집에서 심심해요.,أشعر بالملل في البيت.
-이상하다,isanghada,إيسانغهادا,غريب,맛이 이상해요.,الطعم غريب.
-중요하다,jungyohada,جونغيوهادا,مهم,이 일은 중요해요.,هذا العمل مهم.
-필요하다,piryohada,بيريوهادا,ضروري ، يحتاج,돈이 필요해요.,أحتاج إلى مال.
+korean,romanization,pronunciation_ar,meaning_ar,example_ko,example_ar,english,example_en
+"적자, 부족액","jeokja, bujogaek",جوكجا، بوجوكيك,عجز مالي، نقص,매출 증가 덕분에 지점은 예정보다 일찍 예산 적자를 해소할 수 있었습니다.,ساعدت زيادة إيرادات المبيعات الفرع على التخلص من عجز ميزانيته قبل الموعد المحدد.,deficit,Higher sales revenue helped the branch eliminate its budget deficit ahead of schedule.
+최근에,choegeune,تشويكوني,مؤخّرًا,우리 본사는 최근에 도심에 있는 더 큰 사무실 건물로 이전했습니다.,انتقل مقرنا الرئيسي مؤخرًا إلى مبنى مكاتب أكبر في وسط المدينة.,recently,Our headquarters recently relocated to a larger office building in the city center.
+"크게, 상당히 (substantial 상당한, 재력이 있는)","keuge, sangdanghi ( sangdanghan, jaeryeogi inneun)",كوكي، سانغدانغهي ( سانغدانغهان، جيريوكي إيننون),بشكل كبير، إلى حدّ معتبر,새로운 모바일 애플리케이션을 출시한 이후 온라인 주문이 크게 증가했습니다.,ازدادت الطلبات عبر الإنترنت بشكل كبير منذ أن أطلقنا تطبيق الهاتف المحمول الجديد.,substantially,Online orders have increased substantially since we launched the new mobile application.
+위원회,wiwonhoe,ويوونهوي,لجنة,채용 위원회는 최종 면접 일정을 잡기 전에 모든 지원서를 검토할 것입니다.,ستراجع لجنة التوظيف جميع الطلبات قبل تحديد مواعيد المقابلات النهائية.,committee,The hiring committee will review all applications before scheduling final interviews.
+"자주, 흔히","jaju, heunhi",جاجو، هونهي,كثيرًا، غالبًا,고객들은 월간 프로젝트 진행 상황을 추적하기 위해 맞춤형 보고서를 자주 요청합니다.,كثيرًا ما يطلب العملاء تقارير مخصصة لمتابعة تقدّم مشاريعهم الشهرية.,frequently,Clients frequently request customized reports to track their monthly project progress.
+"능력, 역량","neungnyeok, yeongnyang",نونغنيوك، يونغنيانغ,قدرة، كفاءة,업그레이드된 공장은 하루에 두 배 많은 제품을 생산할 수 있는 역량을 갖추고 있습니다.,يمتلك المصنع المطوَّر القدرة على إنتاج ضعف عدد الوحدات يوميًا.,capability,The upgraded factory has the capability to produce twice as many units per day.
+수익금,suikgeum,سويككوم,العائدات,자선 경매에서 나온 모든 수익금은 지역 사회 학교에 기부될 것입니다.,ستُتبرَّع بجميع عائدات المزاد الخيري لمدارس المجتمع المحلي.,proceeds,All proceeds from the charity auction will be donated to local community schools.
+"변제하다, 상환하다","byeonjehada, sanghwanhada",بيونجيهادا، سانغهوانهادا,يعوّض، يسدّد (النفقات),회사는 승인된 출장비와 식비를 직원들에게 변제해 줄 것입니다.,ستعوّض الشركة الموظفين عن نفقات السفر والوجبات المعتمدة في رحلات العمل.,reimburse,The company will reimburse employees for approved business travel and meal expenses.
+"상당히, 많이","sangdanghi, mani",سانغدانغهي، ماني,بشكل كبير، كثيرًا,자동화 장비 설치 이후 생산 시간이 상당히 단축되었습니다.,انخفض وقت الإنتاج كثيرًا بعد تركيب المعدات الآلية.,considerably,Production time has dropped considerably following the installation of automated equipment.
+"충분한, 적절한 (adequately 적절히, 충분히)","chungbunhan, jeokjeolhan ( jeokjeolhi, chungbunhi)",تشونغبونهان، جوكجولهان ( جوكجولهي، تشونغبونهي),كافٍ، مناسب,내일 회의가 시작되기 전에 충분한 비품이 확보되어 있는지 확인해 주세요.,يُرجى التأكد من توفر لوازم كافية قبل بدء المؤتمر غدًا.,adequate,Please ensure that we have adequate supplies before the conference begins tomorrow.
+"총계의, 전부의","chonggyeui, jeonbuui",تشونغكييوي، جونبووي,إجمالي، كلّي,리모델링 프로젝트의 총비용이 초기 예상치보다 10퍼센트 초과했습니다.,تجاوزت التكلفة الإجمالية لمشروع التجديد تقديرنا الأولي بنسبة عشرة بالمئة.,total,The total cost of the renovation project exceeded our initial estimate by ten percent.
+"할당하다, 배분하다 (allocation 할당)","haldanghada, baebunhada ( haldang)",هالدانغهادا، بيبونهادا ( هالدانغ),يخصّص، يوزّع,다음 분기에는 연구 개발에 더 많은 자금을 할당해야 합니다.,نحتاج إلى تخصيص مزيد من الأموال للبحث والتطوير في الربع القادم.,allocate,We need to allocate more funds to research and development next quarter.
+"조사관, 감독관 (inspect 검사하다)","josagwan, gamdokgwan ( geomsahada)",جوساكوان، كامدوككوان ( كومساهادا),مفتّش، مراقب,안전 감독관이 규정 준수 여부를 확인하기 위해 내일 아침 건설 현장을 방문할 것입니다.,سيزور مفتش السلامة موقع البناء صباح الغد للتحقق من الالتزام باللوائح.,inspector,A safety inspector will visit the construction site tomorrow morning to check compliance.
+"선호되는, 우선의","seonhodoeneun, useonui",سونهودوينون، أوسونوي,مفضَّل، ذو أولوية,우대 고객들은 계절 할인과 특별 프로모션을 먼저 이용할 수 있습니다.,يحظى العملاء المفضَّلون بأولوية الوصول إلى الخصومات الموسمية والعروض الخاصة.,preferred,Preferred customers receive early access to seasonal discounts and special promotions.
+사분기; 4분의1,sabungi; 4bunui1,سابونكي؛ 4بونوي1,ربع سنة؛ ربع,4분기 매출은 보통 연중 가장 높습니다.,عادةً ما تكون المبيعات في الربع الرابع هي الأعلى خلال العام كله.,quarter,Sales in the fourth quarter are usually the highest of the entire year.
+"중단시키다, 방해하다 (interruption 방해, 중지, 중단)","jungdansikida, banghaehada ( banghae, jungji, jungdan)",جونغدانسيكيدا، بانغهيهادا ( بانغهي، جونغجي، جونغدان),يقاطع، يعرقل,긴급한 상황이 아니라면 발표 중에 발표자의 말을 중단시키지 마세요.,يُرجى عدم مقاطعة المتحدث أثناء العرض ما لم يكن الأمر عاجلًا.,interrupt,Please do not interrupt the speaker during the presentation unless it is urgent.
+"흝어보다, 둘러보다","heulteoboda, dulleoboda",هولتوبودا، دوللوبودا,يتصفّح، يتجوّل بنظره,고객들은 언제든지 회사 웹사이트에서 최신 제품 카탈로그를 둘러볼 수 있습니다.,يمكن للعملاء تصفّح أحدث كتالوج لمنتجاتنا على موقع الشركة في أي وقت.,browse,Customers can browse our latest product catalog on the company website anytime.
+"즉각적인; 신속한, 촉발하다, 유도하다 (promptly 신속히)","jeukgakjeogin; sinsokan, chokbalhada, yudohada ( sinsoki)",جوككاكجوكين؛ سينسوكان، تشوكبالهادا، يودوهادا ( سينسوكي),فوري؛ سريع، يحفّز، يدفع إلى,배송 지연에 관한 저희 문의에 신속하게 답변해 주셔서 감사합니다.,نشكركم على ردّكم الفوري على استفسارنا بشأن تأخر الشحن.,prompt,Thank you for your prompt response to our inquiry regarding the shipping delay.
+"공제하다, 빼다 (deduction 공제)","gongjehada, ppaeda ( gongje)",كونغجيهادا، بيدا ( كونغجي),يخصم، يطرح,급여 시스템이 매달 급여에서 소득세를 자동으로 공제할 것입니다.,سيخصم نظام الرواتب ضريبة الدخل تلقائيًا من راتبك الشهري.,deduct,The payroll system will automatically deduct income taxes from your monthly salary.
+"측정, 측량; 치수","cheukjeong, cheungnyang; chisu",تشوكجونغ، تشونغنيانغ؛ تشيسو,قياس؛ مقاس,고객 만족도에 대한 정확한 측정은 서비스 품질을 개선하는 데 도움이 됩니다.,يساعدنا القياس الدقيق لرضا العملاء على تحسين جودة خدماتنا.,measurement,Accurate measurement of customer satisfaction helps us improve our service quality.
+"단축하다, 짧게하다","danchukada, jjalgehada",دانتشوكادا، جالكيهادا,يختصر، يقصّر,새로운 급행 노선은 두 사무실 간의 통근 시간을 단축할 것입니다.,سيختصر الطريق السريع الجديد وقت التنقل بين المكتبين.,shorten,The new express route will shorten the commute time between both offices.
+수정하다 (amendable 개정할 수 있는),sujeonghada ( gaejeonghal su inneun),سوجونغهادا ( كيجونغهال سو إيننون),يعدّل,이사회는 원격 참여를 허용하도록 회사 내규를 수정하기로 의결했습니다.,صوّت مجلس الإدارة على تعديل اللوائح الداخلية للشركة للسماح بالمشاركة عن بُعد.,amend,The board voted to amend the company bylaws to allow remote participation.
+"계산하다, 산출하다","gyesanhada, sanchulhada",كييسانهادا، سانتشولهادا,يحسب,사업자 대출의 월간 이자를 계산하려면 이 스프레드시트를 사용하세요.,استخدم جدول البيانات هذا لحساب الفائدة الشهرية على قرض الأعمال.,calculate,Use this spreadsheet to calculate the monthly interest on the business loan.
+"면제된, ~이 없는 (exemption 면제)","myeonjedoen, ~i eomneun ( myeonje)",ميونجيدوين، ~إي أومنون ( ميونجي),معفى، خالٍ من,비영리 단체는 일반적으로 연방 소득세 납부가 면제됩니다.,عادةً ما تكون المنظمات غير الربحية معفاة من دفع ضريبة الدخل الفيدرالية.,exempt,Nonprofit organizations are generally exempt from paying federal income taxes.
+"부족한, 불충분한","bujokan, bulchungbunhan",بوجوكان، بولتشونغبونهان,ناقص، غير كافٍ,데이터 분석 부분이 불충분하여 그 보고서는 반려되었습니다.,أُعيد التقرير لأن قسم تحليل البيانات فيه كان ناقصًا.,deficient,The report was returned because the data analysis section was deficient.
+비교하다,bigyohada,بيكيوهادا,يقارن,계약을 체결하기 전에 최소 세 곳의 공급업체 견적을 비교해야 합니다.,ينبغي أن نقارن عروض الأسعار من ثلاثة موردين على الأقل قبل توقيع العقد.,compare,We should compare quotes from at least three suppliers before signing a contract.
+운 좋은,un joeun,أون جوون,محظوظ,우리는 무역 박람회에서 좋은 위치의 부스를 확보하게 되어 운이 좋았습니다.,كنا محظوظين بالحصول على موقع متميز لجناحنا في المعرض التجاري.,fortunate,We were fortunate to secure a prime booth location at the trade show.
+"지출, 비용","jichul, biyong",جيتشول، بييونغ,إنفاق، نفقات,모든 부서는 5천 달러를 초과하는 주요 지출에 대해 타당한 이유를 제시해야 합니다.,يجب على كل قسم تبرير أي إنفاق كبير يتجاوز خمسة آلاف دولار.,expenditure,Every department must justify any major expenditure above five thousand dollars.
+정확하게,jeonghwakage,جونغهواكاكي,بدقة,새 소프트웨어는 과거 판매 데이터를 바탕으로 재고 필요량을 정확하게 예측합니다.,يتنبأ البرنامج الجديد بدقة باحتياجات المخزون استنادًا إلى بيانات المبيعات السابقة.,accurately,The new software accurately predicts inventory needs based on past sales data.
+"~의 가치가 있는, (얼마)어치, 가치","~ui gachiga inneun, (eolma)eochi, gachi",~أوي كاتشيكا إيننون، (أولما)أوتشي، كاتشي,يستحق، بقيمة، قيمة,리모델링된 도심 건물은 현재 200만 달러 이상의 가치가 있습니다.,تبلغ قيمة المبنى المجدَّد في وسط المدينة الآن أكثر من مليوني دولار.,worth,The renovated downtown building is now worth over two million dollars.

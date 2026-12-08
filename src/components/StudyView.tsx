@@ -1,9 +1,8 @@
 import { useCallback, useEffect, useRef, useState } from 'react';
-import { ArrowLeft, ArrowRight, Pause, Play, Settings, Volume2 } from 'lucide-react';
+import { ArrowLeft, ArrowRight, EyeOff, Pause, Play, Settings, Volume2 } from 'lucide-react';
 import { Badge } from '@/components/ui/badge';
 import { Button } from '@/components/ui/button';
 import { Card, CardContent } from '@/components/ui/card';
-import { Label } from '@/components/ui/label';
 import { Progress } from '@/components/ui/progress';
 import {
   Sheet,
@@ -13,10 +12,9 @@ import {
   SheetTitle,
   SheetTrigger,
 } from '@/components/ui/sheet';
-import { Switch } from '@/components/ui/switch';
 import { Tabs, TabsList, TabsTrigger } from '@/components/ui/tabs';
 import { cn } from '@/lib/utils';
-import type { PlaybackSpeed, StudyMode, WordItem } from '../types';
+import type { HideTarget, PlaybackSpeed, StudyMode, WordItem } from '../types';
 
 interface StudyViewProps {
   title: string;
@@ -26,7 +24,7 @@ interface StudyViewProps {
   studiedSet: Set<string>;
   wrongSet: Set<string>;
   speed: PlaybackSpeed;
-  hideMeaning: boolean;
+  hide: HideTarget;
   index: number;
   onIndexChange: (index: number) => void;
   mode: StudyMode;
@@ -34,7 +32,7 @@ interface StudyViewProps {
   /** Called once the learn pass reaches the end of the words */
   onLearnComplete?: () => void;
   onChangeSpeed: (speed: PlaybackSpeed) => void;
-  onToggleHideMeaning: () => void;
+  onChangeHide: (hide: HideTarget) => void;
   onToggleDayAudio?: () => void;
   onPauseDayAudio: () => void;
   onMarkKnown: (word: WordItem) => void;
@@ -45,6 +43,11 @@ interface StudyViewProps {
 }
 
 const SPEEDS: PlaybackSpeed[] = [0.75, 1, 1.25];
+const HIDE_OPTIONS: { value: HideTarget; label: string }[] = [
+  { value: 'none', label: 'لا شيء' },
+  { value: 'meaning', label: 'المعنى' },
+  { value: 'word', label: 'الكلمة' },
+];
 const SWIPE_THRESHOLD = 72;
 
 export function StudyView({
@@ -55,14 +58,14 @@ export function StudyView({
   studiedSet,
   wrongSet,
   speed,
-  hideMeaning,
+  hide,
   index,
   onIndexChange,
   mode,
   onModeChange,
   onLearnComplete,
   onChangeSpeed,
-  onToggleHideMeaning,
+  onChangeHide,
   onToggleDayAudio,
   onPauseDayAudio,
   onMarkKnown,
@@ -91,7 +94,7 @@ export function StudyView({
 
   useEffect(() => {
     setRevealed(false);
-  }, [index]);
+  }, [index, hide]);
 
   useEffect(() => {
     if (learning && isCompleted) onLearnComplete?.();
@@ -235,6 +238,18 @@ export function StudyView({
         } else if (dayAudioUrl && onToggleDayAudio) {
           onToggleDayAudio();
         }
+      } else if (e.key === 'Enter') {
+        if (!currentWord || hide === 'none') return;
+        // Let Enter still press a focused button (reveal, mode tabs, …)
+        if ((e.target as HTMLElement | null)?.closest('button, [role="tab"]')) return;
+        e.preventDefault();
+        setRevealed((r) => !r);
+      } else if (e.code === 'KeyH' || e.key === 'h' || e.key === 'H') {
+        // e.code also matches the H key on an Arabic keyboard layout
+        if (e.metaKey || e.ctrlKey || e.altKey) return;
+        e.preventDefault();
+        const i = HIDE_OPTIONS.findIndex((o) => o.value === hide);
+        onChangeHide(HIDE_OPTIONS[(i + 1) % HIDE_OPTIONS.length].value);
       } else if (e.key === 'ArrowLeft') {
         // RTL: left is forward (next / known)
         e.preventDefault();
@@ -259,6 +274,8 @@ export function StudyView({
     learning,
     goNext,
     goPrev,
+    hide,
+    onChangeHide,
   ]);
 
   const handlePointerDown = (e: React.PointerEvent<HTMLDivElement>) => {
@@ -338,14 +355,6 @@ export function StudyView({
             </SheetHeader>
             <div className="flex flex-col gap-4 px-4 pb-6">
               <div className="flex items-center justify-between">
-                <Label htmlFor="hide-meaning">إخفاء المعنى</Label>
-                <Switch
-                  id="hide-meaning"
-                  checked={hideMeaning}
-                  onCheckedChange={onToggleHideMeaning}
-                />
-              </div>
-              <div className="flex items-center justify-between">
                 <span className="text-sm font-medium">سرعة التشغيل</span>
                 <Tabs
                   value={String(speed)}
@@ -392,7 +401,8 @@ export function StudyView({
   const progressCurrent = isCompleted ? words.length : index + 1;
   const progressPct = Math.round((progressCurrent / words.length) * 100);
   const swipeHint = dragX > 24 ? 'right' : dragX < -24 ? 'left' : null;
-  const meaningVisible = !hideMeaning || revealed;
+  const meaningVisible = hide !== 'meaning' || revealed;
+  const wordVisible = hide !== 'word' || revealed;
 
   return (
     <div className="flex flex-col gap-3">
@@ -421,6 +431,18 @@ export function StudyView({
           </div>
         )}
         <Progress value={progressPct} />
+        <div className="flex items-center justify-between text-sm">
+          <span className="text-muted-foreground">إخفاء</span>
+          <Tabs value={hide} onValueChange={(v) => onChangeHide(v as HideTarget)}>
+            <TabsList aria-label="إخفاء">
+              {HIDE_OPTIONS.map((o) => (
+                <TabsTrigger key={o.value} value={o.value} className="px-3">
+                  {o.label}
+                </TabsTrigger>
+              ))}
+            </TabsList>
+          </Tabs>
+        </div>
       </div>
 
       {isCompleted && learning ? (
@@ -512,10 +534,33 @@ export function StudyView({
               )}
 
               <CardContent className="flex flex-col items-center gap-3">
-                <h1 lang="ko" dir="ltr" className="break-words text-5xl font-bold tracking-tight">
-                  {currentWord.word}
-                </h1>
-                {(currentWord.romanization || currentWord.pronunciation) && (
+                {wordVisible ? (
+                  <h1
+                    lang="ko"
+                    dir="ltr"
+                    className={cn(
+                      'break-words font-bold tracking-tight',
+                      // Korean headwords can hold several senses ("지원자, 신청자")
+                      currentWord.word.length > 9
+                        ? 'text-3xl'
+                        : currentWord.word.length > 5
+                          ? 'text-4xl'
+                          : 'text-5xl',
+                    )}
+                  >
+                    {currentWord.word}
+                  </h1>
+                ) : (
+                  <Button
+                    variant="outline"
+                    className="h-16 w-full border-dashed text-muted-foreground"
+                    onClick={() => setRevealed(true)}
+                  >
+                    المس لإظهار الكلمة
+                  </Button>
+                )}
+                {/* the Arabic-letter pronunciation and romanization give the hidden word away */}
+                {wordVisible && (currentWord.romanization || currentWord.pronunciation) && (
                   <p className="flex items-center gap-2 text-sm text-muted-foreground">
                     {currentWord.pronunciation && <span>{currentWord.pronunciation}</span>}
                     {currentWord.romanization && (
@@ -541,17 +586,46 @@ export function StudyView({
                 {meaningVisible ? (
                   <>
                     <p className="text-2xl font-semibold">{currentWord.meaning}</p>
+                    {currentWord.english && (
+                      <p lang="en" dir="ltr" className="-mt-2 text-sm text-muted-foreground">
+                        {currentWord.english}
+                      </p>
+                    )}
                     {currentWord.example && (
                       <div className="flex flex-col items-center gap-1 text-sm text-muted-foreground">
-                        <p lang="ko" dir="ltr" className="text-base text-foreground/80">
-                          {currentWord.example}
-                        </p>
-                        {currentWord.example_ar && <p>{currentWord.example_ar}</p>}
-                        <Button variant="ghost" size="xs" onClick={playExampleAudio}>
-                          <Volume2 />
-                          استمع إلى المثال
-                        </Button>
+                        {/* The Korean example gives the hidden word away, so it waits for the reveal */}
+                        {wordVisible && (
+                          <p lang="ko" dir="ltr" className="text-base text-foreground/80">
+                            {currentWord.example}
+                          </p>
+                        )}
+                        {currentWord.example_ar ? (
+                          <p>{currentWord.example_ar}</p>
+                        ) : (
+                          // No Arabic example yet: the English one stands in
+                          currentWord.example_en && (
+                            <p lang="en" dir="ltr">
+                              {currentWord.example_en}
+                            </p>
+                          )
+                        )}
+                        {wordVisible && (
+                          <Button variant="ghost" size="xs" onClick={playExampleAudio}>
+                            <Volume2 />
+                            استمع إلى المثال
+                          </Button>
+                        )}
                       </div>
+                    )}
+                    {hide !== 'none' && revealed && (
+                      <Button
+                        variant="ghost"
+                        size="xs"
+                        className="text-muted-foreground"
+                        onClick={() => setRevealed(false)}
+                      >
+                        <EyeOff /> إخفاء مرة أخرى
+                      </Button>
                     )}
                   </>
                 ) : (
@@ -606,10 +680,24 @@ export function StudyView({
               {learning ? (
                 <>
                   <kbd>→</kbd> السابق · <kbd>←</kbd> التالي · <kbd>Space</kbd> استماع
+                  {hide !== 'none' && (
+                    <>
+                      {' '}
+                      · <kbd>Enter</kbd> إظهار
+                    </>
+                  )}{' '}
+                  · <kbd>H</kbd> تغيير الإخفاء
                 </>
               ) : (
                 <>
                   <kbd>→</kbd> لا أعرفها · <kbd>←</kbd> أعرفها · <kbd>Space</kbd> استماع
+                  {hide !== 'none' && (
+                    <>
+                      {' '}
+                      · <kbd>Enter</kbd> إظهار
+                    </>
+                  )}{' '}
+                  · <kbd>H</kbd> تغيير الإخفاء
                 </>
               )}
             </p>

@@ -1,21 +1,31 @@
-korean,romanization,pronunciation_ar,meaning_ar,example_ko,example_ar
-여행,yeohaeng,يوهينغ,سفر ، رحلة,여행을 가요.,يذهب في رحلة.
-취미,chwimi,تشويمي,هواية,취미가 뭐예요?,ما هي هوايتك؟
-노래,norae,نوري,أغنية ، غناء,노래를 불러요.,يغني أغنية.
-춤,chum,تشوم,رقص,춤을 좋아해요.,أحب الرقص.
-그림,geurim,كعريم,صورة مرسومة ، رسم,그림을 그려요.,يرسم صورة.
-풍경,punggyeong,بونغغيونغ,منظر طبيعي,풍경이 아름다워요.,المنظر جميل.
-짐,jim,جيم,أمتعة,짐이 많아요.,أمتعتي كثيرة.
-출발,chulbal,تشولبال,انطلاق ، مغادرة,내일 출발해요.,ننطلق غدًا.
-예약,yeyak,ييياك,حجز,호텔을 예약해요.,يحجز فندقًا.
-여권,yeogwon,يوغوون,جواز السفر,여권이 필요해요.,أحتاج إلى جواز سفر.
-관광,gwangwang,كوانغوانغ,سياحة,관광을 해요.,يقوم بجولة سياحية.
-산책,sanchaek,سانتشيك,نزهة ، مشي,공원에서 산책해요.,يتنزه في الحديقة.
-독서,dokseo,دوكسو,القراءة كهواية,취미는 독서예요.,هوايتي القراءة.
-등산,deungsan,دونغسان,تسلق الجبال,주말에 등산해요.,يتسلق الجبل في العطلة.
-낚시,naksi,ناكسي,صيد السمك,낚시를 좋아해요.,أحب صيد السمك.
-캠핑,kaemping,كيمبينغ,تخييم,캠핑을 가요.,يذهب للتخييم.
-기념품,ginyeompum,كينيومبوم,هدية تذكارية,기념품을 사요.,يشتري هدية تذكارية.
-도착,dochak,دوتشاك,وصول,공항에 도착했어요.,وصلت إلى المطار.
-구경하다,gugyeonghada,كوغيونغهادا,يتفرج ، يتجول للمشاهدة,시장을 구경해요.,يتجول في السوق.
-소풍,sopung,سوبونغ,رحلة قصيرة ، نزهة,소풍을 가요.,يذهب في نزهة.
+korean,romanization,pronunciation_ar,meaning_ar,example_ko,example_ar,english,example_en
+"교통(수단), 운송 수단","gyotong(sudan), unsong sudan",كيوتونغ(سودان)، أونسونغ سودان,مواصلات، وسيلة نقل,많은 직장인들이 비싼 주차 요금을 피하기 위해 대중교통에 의존한다.,يعتمد كثير من موظفي المكاتب على وسائل النقل العام لتجنّب رسوم الوقوف الباهظة.,transportation,Many office workers rely on public transportation to avoid expensive parking fees.
+기회,gihoe,كيهوي,فرصة,새 철도 노선은 교외 거주자들에게 쉽게 통근할 수 있는 좋은 기회를 제공한다.,يمنح خط السكة الحديد الجديد سكان الضواحي فرصة رائعة للتنقل إلى العمل بسهولة.,opportunity,The new rail line gives suburban residents a great opportunity to commute easily.
+명확히,myeonghwaki,ميونغهواكي,بوضوح,모든 비상구는 조명이 들어오는 표지판으로 명확히 표시되어야 한다.,يجب تمييز جميع مخارج الطوارئ بوضوح بلافتات مضيئة.,clearly,All emergency exits must be clearly marked with illuminated signs.
+계속 진행 중인,gyesok jinhaeng jungin,كييسوك جينهينغ جونغين,جارٍ، مستمر,공항 근처에서 계속 진행 중인 도로 공사로 인해 운전자들은 약간의 지연을 예상해야 한다.,ينبغي للسائقين توقّع بعض التأخير البسيط بسبب أعمال الطرق الجارية قرب المطار.,ongoing,Drivers should expect minor delays due to ongoing roadwork near the airport.
+상세한,sangsehan,سانغسيهان,مفصّل,교통 당국은 개편된 버스 노선의 상세한 지도를 공개했다.,نشرت هيئة النقل خريطة مفصّلة لمسارات الحافلات المحدّثة.,detailed,The transit authority released a detailed map of the updated bus routes.
+"대안, 대체, 다른, 대신의","daean, daeche, dareun, daesinui",ديان، ديتشي، دارون، ديسينوي,بديل، آخر، عوضًا عن,고속도로 터널이 막혔을 때 페리를 타는 것은 편리한 대안이다.,يُعدّ ركوب العبّارة بديلًا مناسبًا عندما يكون نفق الطريق السريع مغلقًا.,alternative,Taking the ferry is a convenient alternative when the highway tunnel is blocked.
+"획득하다, 얻다","hoekdeukada, eotda",هويكدوكادا، أوتدا,يحصل على، ينال,방문객들은 중앙 보안 데스크에서 임시 방문증을 발급받을 수 있다.,يمكن للزوار الحصول على تصريح زائر مؤقت من مكتب الأمن الرئيسي.,obtain,Visitors can obtain a temporary visitor pass at the main security desk.
+지정된,jijeongdoen,جيجونغدوين,محدَّد، مخصَّص,지정된 탑승 구역에서만 셔틀버스를 기다려 주시기 바랍니다.,يُرجى انتظار الحافلة المكوكية في منطقة الصعود المحدّدة فقط.,designated,Please wait for the shuttle bus only at the designated pickup zone.
+"교차로, 교차지점","gyocharo, gyochajijeom",كيوتشارو، كيوتشاجيجوم,تقاطع طرق,우리 사무실 근처의 혼잡한 교차로에 새 신호등이 설치되었다.,رُكّبت إشارة مرور جديدة عند التقاطع المزدحم القريب من مكتبنا.,intersection,A new traffic light was installed at the busy intersection near our office.
+"갖추다, 설비하다","gatchuda, seolbihada",كاتتشودا، سولبيهادا,يجهّز، يزوّد,그 항공사는 모든 신형 비행기에 더 빠른 무선 인터넷을 갖출 계획이다.,تخطط شركة الطيران لتجهيز جميع طائراتها الجديدة بإنترنت لاسلكي أسرع.,equip,The airline plans to equip all new planes with faster wireless internet.
+통근하다,tonggeunhada,تونغكونهادا,يتنقّل يوميًّا إلى العمل,김 씨는 심한 교통 체증 속에서 운전하기보다 지하철로 통근하는 것을 선호한다.,يفضّل السيد كيم التنقل إلى العمل بمترو الأنفاق بدلًا من القيادة في الازدحام الشديد.,commute,Mr. Kim prefers to commute by subway rather than drive in heavy traffic.
+"시내에서, 도심지로","sinaeeseo, dosimjiro",سينييسو، دوسيمجيرو,في وسط المدينة، إلى وسط المدينة,평일 도심 상업 지구에는 주차 공간이 매우 제한적이다.,أماكن الوقوف محدودة جدًا في الحي التجاري بوسط المدينة خلال أيام الأسبوع.,downtown,Parking spaces are very limited in the downtown business district on weekdays.
+자동차의,jadongchaui,جادونغتشاوي,متعلّق بالسيارات,그 자동차 제조업체는 브레이크 문제를 수리하기 위해 수천 대의 세단을 리콜했다.,استدعت شركة صناعة السيارات آلاف السيارات من طراز السيدان لإصلاح مشكلة في المكابح.,automotive,The automotive manufacturer recalled thousands of sedans to fix a brake issue.
+폐쇄,pyeswae,بييسوي,إغلاق,북쪽 출입구의 갑작스러운 폐쇄로 통근자들은 다른 출입문을 이용해야 했다.,أجبر الإغلاق المفاجئ للمدخل الشمالي المتنقلين على استخدام بوابة أخرى.,closure,The sudden closure of the north entrance forced commuters to use another gate.
+"차량, 운송 수단","charyang, unsong sudan",تشاريانغ، أونسونغ سودان,مركبة، وسيلة نقل,모든 회사 차량은 매월 말에 안전 점검을 받는다.,تخضع كل مركبة تابعة للشركة لفحص السلامة في نهاية كل شهر.,vehicle,Every company vehicle undergoes a safety inspection at the end of each month.
+승강장,seunggangjang,سونغكانغجانغ,رصيف المحطة,급행열차를 기다리는 승객들은 3번 승강장에 서 계셔야 합니다.,يجب على الركاب المنتظرين للقطار السريع الوقوف على الرصيف رقم ثلاثة.,platform,Passengers waiting for the express train should stand on platform three.
+"공무원, 관리, 공식적인","gongmuwon, gwalli, gongsikjeogin",كونغمووون، كواللي، كونغسيكجوكين,موظّف حكومي، مسؤول، رسمي,시 공무원들은 내년 봄에 자전거 도로망을 확장할 계획을 발표했다.,أعلن مسؤولو المدينة عن خطط لتوسيع شبكة مسارات الدراجات في الربيع المقبل.,official,City officials announced plans to expand the bike lane network next spring.
+"교통, 수송, 통과하다","gyotong, susong, tonggwahada",كيوتونغ، سوسونغ، تونغكواهادا,نقل عام، مرور، يعبر,지역 대중교통 시스템은 이번 월요일에 공휴일 시간표로 운행될 것이다.,سيعمل نظام النقل العام الإقليمي وفق جدول العطلات يوم الاثنين هذا.,transit,The regional transit system will operate on a holiday schedule this Monday.
+교통요금,gyotongyogeum,كيوتونغيوكوم,أجرة النقل,버스 요금이 다음 달 1일부터 20센트 인상될 것이다.,سترتفع أجرة الحافلة عشرين سنتًا اعتبارًا من اليوم الأول من الشهر المقبل.,fare,Bus fares will increase by twenty cents starting on the first of next month.
+"비용, 지출","biyong, jichul",بييونغ، جيتشول,تكلفة، نفقة,회사는 출장 중 발생한 교통비 지출을 직원들에게 환급해 준다.,تعوّض الشركة الموظفين عن نفقات التنقل التي يتكبدونها خلال رحلات العمل.,expense,The company reimburses employees for travel expenses incurred during business trips.
+"신뢰, 신임, 믿다, 신뢰하다","silloe, sinim, mitda, silloehada",سيللوي، سينيم، ميتدا، سيللويهادا,ثقة، يثق,소포가 항상 제시간에 도착하기 때문에 고객들은 우리 배송 서비스를 신뢰한다.,يثق العملاء بخدمة التوصيل لدينا لأن الطرود تصل دائمًا في موعدها.,trust,Customers trust our delivery service because packages always arrive on schedule.
+"(~의 방향으로)나아가다, 향하게 하다","(~ui banghyangeuro)naagada, hyanghage hada",(~أوي بانغهيانغورو)نااكادا، هيانغهاكي هادا,يتّجه نحو,역을 나온 후 오크 애비뉴를 따라 북쪽으로 두 블록 나아가세요.,بعد مغادرة المحطة، اتجه شمالًا على طول شارع أوك لمسافة مبنيين.,head,"After leaving the station, head north along Oak Avenue for two blocks."
+"(차 등을)운전하다, 타고가다, 조종하다","(cha deungeul)unjeonhada, tagogada, jojonghada",(تشا دونغول)أونجونهادا، تاكوكادا، جوجونغهادا,يقود (سيارة)، يركب، يتحكّم,이 나라에서 렌터카를 운전하려면 유효한 면허증이 필요합니다.,ستحتاج إلى رخصة سارية لقيادة سيارة مستأجرة في هذا البلد.,drive,You will need a valid license to drive a rental car in this country.
+벌금,beolgeum,بولكوم,غرامة,하역 구역에 주차하는 운전자들은 막대한 벌금에 처하게 된다.,يواجه السائقون الذين يركنون في منطقة التحميل غرامة باهظة.,fine,Drivers who park in the loading zone face a hefty fine.
+"지나가다, 통과하다","jinagada, tonggwahada",جيناكادا، تونغكواهادا,يمرّ، يعبر,관광버스는 박물관으로 가는 길에 여러 유명한 랜드마크를 지나갈 것이다.,ستمرّ الحافلة السياحية بعدة معالم شهيرة في طريقها إلى المتحف.,pass,The tour bus will pass several famous landmarks on its way to the museum.
+"(매듭 등이)단단하게, 튼튼하게","(maedeup deungi)dandanhage, teunteunhage",(ميدوب دونغي)داندانهاكي، تونتونهاكي,بإحكام، بمتانة,트럭이 창고를 떠나기 전에 모든 화물이 단단하게 고정되었는지 확인하세요.,تأكّد من تثبيت جميع البضائع بإحكام قبل أن تغادر الشاحنة المستودع.,securely,Make sure all cargo is securely fastened before the truck leaves the warehouse.
+"눈에 잘 띄게, 두드러지게 (prominent 눈에 띄는)","nune jal ttuige, dudeureojige ( nune ttuineun)",نوني جال تويكي، دودوروجيكي ( نوني توينون),بشكل بارز، بوضوح,업데이트된 출발 시각이 매표소 위 화면에 눈에 잘 띄게 표시되어 있다.,تُعرض مواعيد المغادرة المحدّثة بشكل بارز على الشاشات فوق شباك التذاكر.,prominently,The updated departure times are prominently displayed on screens above the ticket counter.
+"예약된, 예약한; 지정된","yeyakdoen, yeyakan; jijeongdoen",ييياكدوين، ييياكان؛ جيجونغدوين,محجوز؛ مخصَّص,이 앞줄 주차 공간은 방문 고객 전용으로 지정되어 있습니다.,أماكن الوقوف في الصف الأمامي هذه مخصّصة حصريًا للعملاء الزائرين.,reserved,These front-row parking spaces are reserved exclusively for visiting clients.
+"평균치, 평균","pyeonggyunchi, pyeonggyun",بيونغكيونتشي، بيونغكيون,معدّل، متوسّط,우리 직원들의 평균 통근 시간은 편도 약 35분이다.,يبلغ متوسط وقت تنقل موظفينا نحو خمس وثلاثين دقيقة في كل اتجاه.,average,The average commute time for our staff is roughly thirty-five minutes each way.
+충돌,chungdol,تشونغدول,اصطدام,출구 램프 근처에서 발생한 경미한 충돌 사고로 저녁 교통이 지체되었다.,أدّى اصطدام بسيط قرب منحدر الخروج إلى إبطاء حركة المرور المسائية.,collision,A minor collision near the exit ramp slowed down evening traffic.

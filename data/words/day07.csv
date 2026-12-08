@@ -1,21 +1,32 @@
-korean,romanization,pronunciation_ar,meaning_ar,example_ko,example_ar
-몸,mom,موم,جسم,몸이 아파요.,جسمي يؤلمني.
-머리,meori,موري,رأس ، شعر,머리가 아파요.,رأسي يؤلمني.
-얼굴,eolgul,أولكول,وجه,얼굴이 예뻐요.,وجهها جميل.
-눈,nun,نون,عين,눈이 커요.,عيناه كبيرتان.
-코,ko,كو,أنف,코가 높아요.,أنفه عال.
-입,ip,إيب,فم,입을 열어요.,افتح فمك.
-귀,gwi,كوي,أذن,귀가 아파요.,أذني تؤلمني.
-목,mok,موك,رقبة ، حلق,목이 아파요.,حلقي يؤلمني.
-어깨,eokkae,أوكي,كتف,어깨가 아파요.,كتفي يؤلمني.
-손,son,سون,يد,손을 씻어요.,أغسل يدي.
-손가락,songarak,سونكاراك,إصبع,손가락이 길어요.,أصابعه طويلة.
-배,bae,بي,بطن,배가 아파요.,بطني يؤلمني.
-등,deung,دعنغ,ظهر,등이 아파요.,ظهري يؤلمني.
-다리,dari,داري,ساق ، رجل,다리가 길어요.,ساقاها طويلتان.
-발,bal,بال,قدم,발이 커요.,قدمه كبيرة.
-무릎,mureup,موروب,ركبة,무릎이 아파요.,ركبتي تؤلمني.
-가슴,gaseum,كاسعم,صدر,가슴이 아파요.,صدري يؤلمني.
-허리,heori,هوري,خصر ، أسفل الظهر,허리가 아파요.,أسفل ظهري يؤلمني.
-이마,ima,إيما,جبهة,이마가 넓어요.,جبهته عريضة.
-피부,pibu,بيبو,بشرة ، جلد,피부가 좋아요.,بشرتها جميلة.
+korean,romanization,pronunciation_ar,meaning_ar,example_ko,example_ar,english,example_en
+나머지,nameoji,ناموجي,الباقي,오후의 나머지 시간은 분기별 재무 보고서를 검토하는 데 보낼 수 있다.,يمكنك قضاء ما تبقّى من فترة ما بعد الظهر في مراجعة التقرير المالي الفصلي.,remainder,You can spend the remainder of the afternoon reviewing the quarterly financial report.
+"필수적인, 극히 중요한, 본질적인","pilsujeogin, geuki jungyohan, bonjiljeogin",بيلسوجوكين، كوكي جونغيوهان، بونجيلجوكين,ضروري، بالغ الأهمية، جوهري,관리직에 지원하는 사람에게는 훌륭한 의사소통 능력이 필수적이다.,مهارات التواصل الجيدة ضرورية لكل من يتقدّم لمنصب إداري.,essential,Good communication skills are essential for anyone applying for a management position.
+"분배하다, 나누다","bunbaehada, nanuda",بونبيهادا، نانودا,يوزّع، يقسّم,우리는 다섯 명의 팀원 모두에게 업무량을 똑같이 나누기로 결정했다.,قرّرنا توزيع عبء العمل بالتساوي على أعضاء الفريق الخمسة جميعًا.,divide,We decided to divide the workload equally among all five team members.
+"주요한, 중대한","juyohan, jungdaehan",جويوهان، جونغديهان,رئيسي، مهم,교통 체증은 도심 통근자들에게 주요한 문제이다.,يُعدّ الازدحام المروري مشكلة رئيسية للمتنقّلين يوميًا في وسط المدينة.,major,Traffic congestion is a major issue for commuters in the city center.
+"(명령, 법규에의)준수","(myeongnyeong, beopgyueui)junsu",(ميونغنيونغ، بوبكيويوي)جونسو,امتثال (للأوامر والقوانين),모든 직원은 회사의 안전 지침을 엄격히 준수하여 근무해야 한다.,يجب على جميع الموظفين العمل في امتثال صارم لإرشادات السلامة في الشركة.,compliance,All employees must work in strict compliance with the company's safety guidelines.
+명확하게 하다,myeonghwakage hada,ميونغهواكاكي هادا,يوضّح,계약서에 서명하기 전에 지불 조건을 명확하게 하고 싶습니다.,أودّ توضيح شروط الدفع قبل أن نوقّع العقد.,clarify,I would like to clarify the payment terms before we sign the contract.
+"(문제 등에)직면하다; 향하다, 마주보다","(munje deunge)jingmyeonhada; hyanghada, majuboda",(مونجي دونغي)جينغميونهادا؛ هيانغهادا، ماجوبودا,يواجه (مشكلة)؛ يتّجه نحو، يقابل,많은 소기업들이 경기 침체기 동안 재정적 어려움에 직면한다.,تواجه كثير من الشركات الصغيرة صعوبات مالية خلال فترات الركود الاقتصادي.,face,Many small businesses face financial difficulties during an economic downturn.
+~을 따라가다; 주시하다; (분명히)이해하다,~eul ttaragada; jusihada; (bunmyeonghi)ihaehada,~أول تاراكادا؛ جوسيهادا؛ (بونميونغهي)إيهيهادا,يتبع؛ يتابع؛ يفهم (بوضوح),새 사무용 가구를 조립할 때는 지침을 주의 깊게 따라 주세요.,يُرجى اتّباع التعليمات بعناية عند تجميع الأثاث المكتبي الجديد.,follow,Please follow the instructions carefully when assembling the new office furniture.
+"관점, 국면","gwanjeom, gungmyeon",كوانجوم، كونغميون,وجهة نظر، جانب,결정을 내리기 전에 제안서의 모든 측면을 고려해야 한다.,علينا مراعاة كل جوانب المقترح قبل اتخاذ القرار.,aspect,We need to consider every aspect of the proposal before making a decision.
+"보기에 ~한 듯한, 외관상으로는","bogie ~han deutan, oegwansangeuroneun",بوكيي ~هان دوتان، ويكوانسانغورونون,على ما يبدو، ظاهريًّا,보기에 항공편이 공항의 악천후로 인해 지연된 듯하다.,على ما يبدو، تأخّرت الرحلة بسبب الأحوال الجوية السيئة في المطار.,apparently,"Apparently, the flight was delayed due to severe weather conditions at the airport."
+"알고 있는, 인식하고 있는","algo inneun, insikago inneun",ألكو إيننون، إينسيكاكو إيننون,مدرك، على علم,초과 근무에 관한 새로운 정책을 알고 계신가요?,هل أنت على علم بالسياسة الجديدة المتعلّقة بالعمل الإضافي؟,aware,Are you aware of the new policy regarding overtime work?
+"(기간 등을)연장한, 장기간에 걸친","(gigan deungeul)yeonjanghan, janggigane geolchin",(كيكان دونغول)يونجانغهان، جانغكيكاني كولتشين,ممدَّد (مدة)، طويل الأمد,도서관은 기말고사 기간 동안 연장된 시간 동안 문을 열 것이다.,ستبقى المكتبة مفتوحة لساعات ممدَّدة خلال فترة الامتحانات النهائية.,extended,The library will remain open for extended hours during the final exam period.
+"뜻하지 않게, 우연히","tteutaji anke, uyeonhi",توتاجي أنكي، أويونهي,دون قصد، بالصدفة,실수로 데스크톱 컴퓨터에서 중요한 발표 파일을 삭제했다.,حذفتُ دون قصد ملف العرض التقديمي المهمّ من حاسوبي المكتبي.,accidentally,I accidentally deleted the important presentation file from my desktop computer.
+"바람직한, 합당한","baramjikan, hapdanghan",بارامجيكان، هابدانغهان,مستحسن، مناسب,시스템을 업데이트하기 전에 중요한 파일을 백업하는 것이 바람직하다.,من المستحسن نسخ ملفاتك المهمّة احتياطيًا قبل تحديث النظام.,advisable,It is advisable to back up your important files before updating the system.
+"염려하는, 걱정하는; 관련된","yeomnyeohaneun, geokjeonghaneun; gwallyeondoen",يومنيوهانون، كوكجونغهانون؛ كوالليوندوين,قلِق، مهموم؛ معنيّ,지역 주민들은 인근 건설 현장에서 나는 소음에 대해 걱정하고 있다.,يشعر السكان المحليون بالقلق من الضوضاء الصادرة عن موقع البناء القريب.,concerned,Local residents are concerned about the noise from the nearby construction site.
+이야기 하다,iyagi hada,إيياكي هادا,يتحدّث,이사는 회의에서 우리의 향후 확장 계획에 대해 이야기할 것이다.,سيتحدّث المدير عن خطط التوسّع المستقبلية لدينا في المؤتمر.,speak,The director will speak about our future expansion plans at the conference.
+"소장품, 수집물; 징수, 수금","sojangpum, sujimmul; jingsu, sugeum",سوجانغبوم، سوجيممول؛ جينغسو، سوكوم,مقتنيات، مجموعة؛ جباية، تحصيل,그 박물관은 다음 달에 새로운 현대 회화 소장품을 전시할 예정이다.,سيعرض المتحف مجموعته الجديدة من اللوحات الحديثة الشهر المقبل.,collection,The museum will display its new collection of modern paintings next month.
+전시회,jeonsihoe,جونسيهوي,معرض,어제 많은 방문객이 시립 미술관에서 열린 사진 전시회에 참석했다.,حضر كثير من الزوّار معرض التصوير الفوتوغرافي في معرض الفنون بالمدينة أمس.,exhibition,Many visitors attended the photography exhibition at the city art gallery yesterday.
+"유명인사, 명사","yumyeonginsa, myeongsa",يوميونغينسا، ميونغسا,شخصية مشهورة، مشهور,유명 인사가 그랜드 호텔에서 자선 경매를 진행할 것이다.,سيقدّم أحد المشاهير المزاد الخيري في الفندق الكبير.,celebrity,A famous celebrity will host the charity auction at the grand hotel.
+"(라디오, TV가)생방송인","(radio, ga)saengbangsongin",(راديو، كا)سينغبانغسونغين,مباشر (بثّ إذاعي أو تلفزيوني),그 라디오 방송국은 시내 경기장에서 콘서트를 생방송으로 중계할 것이다.,ستبثّ المحطة الإذاعية الحفل الموسيقي مباشرةً من الملعب في وسط المدينة.,live,The radio station will broadcast the concert live from the downtown stadium.
+"(연주, 연설 등을)즉흥적으로 하다, 즉석에서 만들다.","(yeonju, yeonseol deungeul)jeukeungjeogeuro hada, jeukseogeseo mandeulda",(يونجو، يونسول دونغول)جوكونغجوكورو هادا، جوكسوكيسو ماندولدا,يرتجل (عزفًا أو خطابًا)، يصنع فورًا,마이크가 고장 나자 연설자는 마무리 발언을 즉흥적으로 해야 했다.,عندما تعطّل الميكروفون، اضطُرّ المتحدّث إلى ارتجال كلمته الختامية.,improvise,"When the microphone failed, the speaker had to improvise his closing remarks."
+인기있는,ingiinneun,إينكييننون,مشهور، محبوب,이 카페는 점심시간 동안 직장인들 사이에서 매우 인기가 있다.,هذا المقهى مشهور جدًّا بين موظفي المكاتب في وقت الغداء.,popular,This café is very popular among office workers during the lunch hour.
+"기증, 기부","gijeung, gibu",كيجونغ، كيبو,تبرّع، هبة,그 회사는 지역 어린이 병원을 지원하기 위해 거액의 기부를 했다.,قدّمت الشركة تبرّعًا سخيًّا لدعم مستشفى الأطفال المحلي.,donation,The company made a generous donation to support the local children's hospital.
+"동창생들, 졸업생들","dongchangsaengdeul, joreopsaengdeul",دونغتشانغسينغدول، جوروبسينغدول,خرّيجون، زملاء الدراسة القدامى,성공한 여러 동창생들이 기념식에서 연설하기 위해 모교로 돌아왔다.,عاد عدد من الخرّيجين الناجحين إلى الجامعة لإلقاء كلمات في الحفل.,alumni,Several successful alumni returned to the university to speak at the ceremony.
+"제시하다, 현재의, 참석한","jesihada, hyeonjaeui, chamseokan",جيسيهادا، هيونجيوي، تشامسوكان,يقدّم، حالي، حاضر,모든 부서장은 내일 열리는 분기별 예산 회의에 참석해야 한다.,يجب أن يكون جميع مديري الأقسام حاضرين في اجتماع الميزانية الفصلية غدًا.,present,All department managers must be present at the quarterly budget meeting tomorrow.
+입장,ipjang,إيبجانغ,دخول,유효한 신분증을 소지한 학생들에게는 역사 박물관 입장이 무료이다.,الدخول إلى متحف التاريخ مجاني للطلاب الذين يحملون هوية سارية.,admission,Admission to the history museum is free for students with valid identification.
+"연회, 만찬","yeonhoe, manchan",يونهوي، مانتشان,مأدبة، وليمة عشاء,연례 시상식 만찬이 오늘 밤 메인 연회장에서 열릴 예정이다.,ستُقام مأدبة توزيع الجوائز السنوية في القاعة الرئيسية الليلة.,banquet,The annual awards banquet will take place in the main ballroom tonight.
+기념일,ginyeomil,كينيوميل,ذكرى سنوية,우리는 회사 창립 10주년을 기념하기 위한 특별 행사를 계획하고 있다.,نخطّط لفعالية خاصة احتفالًا بالذكرى السنوية العاشرة لتأسيس شركتنا.,anniversary,We are planning a special event to celebrate our company's tenth anniversary.
+"필수의, 의무적인","pilsuui, uimujeogin",بيلسووي، أويموجوكين,إلزامي، مطلوب,모든 신입 사원은 업무를 시작하기 전에 안전 교육을 필수로 받아야 한다.,التدريب على السلامة إلزامي لجميع الموظفين الجدد قبل أن يبدؤوا العمل.,required,Safety training is required for all new employees before they start working.
+"성공하다, 뒤를 잇다","seonggonghada, dwireul itda",سونغكونغهادا، دويرول إيتدا,ينجح، يخلف,박 씨가 다음 주에 김 씨의 뒤를 이어 마케팅 이사가 될 것이다.,ستخلف السيدة بارك السيد كيم في منصب مدير التسويق الأسبوع المقبل.,succeed,Ms. Park will succeed Mr. Kim as the director of marketing next week.
+"쉬다,휴식, 나머지","swida,hyusik, nameoji",سويدا،هيوسيك، ناموجي,يستريح، راحة، الباقي,보고서의 나머지 부분을 끝내기 전에 잠시 휴식을 취하는 것이 좋다.,ينبغي أن تأخذ قسطًا قصيرًا من الراحة قبل إنهاء باقي التقرير.,rest,You should take a short rest before finishing the rest of the report.

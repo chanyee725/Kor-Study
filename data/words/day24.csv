@@ -1,21 +1,31 @@
-korean,romanization,pronunciation_ar,meaning_ar,example_ko,example_ar
-크다,keuda,كعدا,كبير,이 집은 커요.,هذا البيت كبير.
-작다,jakda,جاكدا,صغير,가방이 작아요.,الحقيبة صغيرة.
-많다,manta,مانتا,كثير,사람이 많아요.,الناس كثيرون.
-적다,jeokda,جوكدا,قليل,돈이 적어요.,المال قليل.
-좋다,jota,جوتا,جيد ، حسن,날씨가 좋아요.,الطقس جميل.
-나쁘다,nappeuda,نابعدا,سيء,기분이 나빠요.,مزاجي سيء.
-길다,gilda,كيلدا,طويل,머리가 길어요.,الشعر طويل.
-짧다,jjalda,جالدا,قصير,치마가 짧아요.,التنورة قصيرة.
-높다,nopda,نوبدا,عالٍ,산이 높아요.,الجبل عالٍ.
-낮다,natda,ناتدا,منخفض,의자가 낮아요.,الكرسي منخفض.
-멀다,meolda,مولدا,بعيد,학교가 멀어요.,المدرسة بعيدة.
-가깝다,gakkapda,كاكابدا,قريب,집이 가까워요.,البيت قريب.
-빠르다,ppareuda,بارعدا,سريع,버스가 빨라요.,الحافلة سريعة.
-느리다,neurida,نعريدا,بطيء,인터넷이 느려요.,الإنترنت بطيء.
-무겁다,mugeopda,موغوبدا,ثقيل,상자가 무거워요.,الصندوق ثقيل.
-가볍다,gabyeopda,كابيوبدا,خفيف,이 책은 가벼워요.,هذا الكتاب خفيف.
-같다,gatda,كاتا,مثل ، مشابه,우리는 나이가 같아요.,نحن في نفس العمر.
-다르다,dareuda,دارعدا,مختلف,생각이 달라요.,الأفكار مختلفة.
-쉽다,swipda,سويبدا,سهل,한국어가 쉬워요.,الكورية سهلة.
-어렵다,eoryeopda,أوريوبدا,صعب,시험이 어려워요.,الامتحان صعب.
+korean,romanization,pronunciation_ar,meaning_ar,example_ko,example_ar,english,example_en
+(독특한)요리,(dokteukan)yori,(دوكتوكان)يوري,مطبخ (أكلات مميّزة),그 새 식당은 정통 이탈리아 해산물 요리를 전문으로 합니다.,يتخصص المطعم الجديد في المطبخ الإيطالي الأصيل للمأكولات البحرية.,cuisine,The new restaurant specializes in authentic Italian seafood cuisine.
+"순서, 차례","sunseo, charye",سونسو، تشاريي,ترتيب، تسلسل,매뉴얼에 적힌 정확한 순서에 따라 진행해 주세요.,يُرجى اتباع ترتيب الخطوات الدقيق المذكور في الدليل.,sequence,Please follow the exact sequence of steps listed in the manual.
+"광범위한, 넓은","gwangbeomwihan, neolbeun",كوانغبومويهان، نولبون,واسع، شامل,그 리조트는 다양한 세계 요리로 구성된 광범위한 메뉴를 제공합니다.,يقدّم المنتجع قائمة طعام واسعة تضم أطباقًا عالمية متنوعة.,extensive,The resort offers an extensive menu of international dishes.
+"전의, 먼저의","jeonui, meonjeoui",جونوي، مونجووي,سابق، مسبق,투숙객은 건물에 반려동물을 데려오기 전에 사전 승인을 받아야 합니다.,يجب على النزلاء الحصول على موافقة مسبقة قبل إحضار الحيوانات الأليفة إلى المبنى.,prior,Guests must obtain prior approval before bringing pets into the building.
+예약하다,yeyakada,ييياكادا,يحجز,성수기에는 여행객들이 항공편을 일찍 예약하는 것이 좋습니다.,ننصح المسافرين بحجز رحلاتهم الجوية مبكرًا خلال موسم الذروة.,book,We advise travelers to book their flights early during peak season.
+편의 시설,pyeonui siseol,بيونوي سيسول,مرفق خدمي,피트니스 센터는 출장객들 사이에서 인기 있는 편의 시설입니다.,يُعدّ مركز اللياقة البدنية مرفقًا خدميًا رائجًا بين المسافرين في رحلات العمل.,amenity,The fitness center is a popular amenity among business travelers.
+"소지품, 소유물","sojipum, soyumul",سوجيبوم، سويومول,متعلّقات شخصية، ممتلكات,승객들은 항상 개인 소지품을 몸에 지니고 있어야 합니다.,ينبغي على الركاب إبقاء متعلقاتهم الشخصية معهم في جميع الأوقات.,belongings,Passengers should keep their personal belongings with them at all times.
+완전히,wanjeonhi,وانجونهي,تمامًا,새롭게 단장한 식사 공간은 완전히 금연 구역입니다.,منطقة تناول الطعام التي جُدّدت حديثًا خالية من التدخين تمامًا.,entirely,The newly renovated dining area is entirely smoke-free.
+"완화시키다, 쉬움, 용이함","wanhwasikida, swium, yongiham",وانهواسيكيدا، سويوم، يونغيهام,يخفّف، سهولة، يُسر,온라인 체크인은 공항 카운터의 혼잡을 완화하는 데 도움이 됩니다.,يساعد تسجيل الوصول عبر الإنترنت على تخفيف الازدحام عند مكاتب المطار.,ease,Online check-in helps ease congestion at the airport counter.
+"재료, 성분","jaeryo, seongbun",جيريو، سونغبون,مكوّن، مادة,모든 요리는 가장 신선한 지역 재료만을 사용하여 조리됩니다.,يُحضَّر كل طبق باستخدام أطزج المكوّنات المحلية فقط.,ingredient,Every dish is prepared using only the freshest local ingredients.
+"음미하며 마시다, 홀짝거리다","eummihamyeo masida, holjjakgeorida",أومميهاميو ماسيدا، هولجاككوريدا,يرتشف متذوّقًا,손님들은 스파 라운지에서 기다리는 동안 허브차를 음미하며 마실 수 있습니다.,يمكن للنزلاء ارتشاف شاي الأعشاب متذوّقين إياه أثناء الانتظار في صالة المنتجع الصحي.,sip,Guests can sip herbal tea while waiting in the spa lounge.
+"휘젓다, 뒤섞다","hwijeotda, dwiseokda",هويجوتدا، دويسوكدا,يحرّك، يقلّب,소스가 걸쭉해질 때까지 3분간 부드럽게 저어 주세요.,حرّك الصلصة برفق لمدة ثلاث دقائق حتى تتكاثف.,stir,Stir the sauce gently for three minutes until it thickens.
+"선택물, 선택 사항, 선택","seontaengmul, seontaek sahang, seontaek",سونتينغمول، سونتيك ساهانغ، سونتيك,اختيار، خيار,점심 특선에는 수프 또는 샐러드 중 원하시는 선택 사항이 포함됩니다.,تأتي وجبة الغداء الخاصة مع خيار الحساء أو السلطة حسب اختيارك.,choice,The lunch special comes with your choice of soup or salad.
+복잡한 문제,bokjapan munje,بوكجابان مونجي,مشكلة معقّدة,오늘 아침 결제상의 복잡한 문제로 단체의 체크아웃 절차가 지연되었습니다.,أدّت مشكلة معقّدة في الفوترة إلى تأخير إجراءات مغادرة المجموعة هذا الصباح.,complication,A billing complication delayed the group's checkout process this morning.
+신선함,sinseonham,سينسونهام,طزاجة، انتعاش,저희 베이커리는 모든 페이스트리의 매일의 신선함을 보장합니다.,يضمن مخبزنا طزاجة جميع المعجنات يوميًا.,freshness,Our bakery guarantees the daily freshness of all its pastries.
+(호텔등의)이용률,(hoteldeungui)iyongnyul,(هوتيلدونغوي)إييونغنيول,نسبة الإشغال (في فندق),여름 휴가철 동안 호텔 이용률은 90퍼센트에 달했습니다.,بلغت نسبة الإشغال في الفندق تسعين بالمئة خلال عطلة الصيف.,occupancy,Hotel occupancy reached ninety percent during the summer holiday.
+"감소, 하락,(초대,신청을)거절하다","gamso, harak,(chodae,sincheongeul)geojeolhada",كامسو، هاراك،(تشودي،سينتشونغول)كوجولهادا,انخفاض، تراجع، يرفض (دعوة أو طلبًا),그 회사는 3분기 동안 온라인 매출의 급격한 감소를 겪었다.,شهدت الشركة انخفاضًا حادًا في المبيعات عبر الإنترنت خلال الربع الثالث.,decline,The company experienced a sharp decline in online sales during the third quarter.
+"현저하게, 눈에 띄게","hyeonjeohage, nune ttuige",هيونجوهاكي، نوني تويكي,بشكل ملحوظ,새로운 지원 포털을 출시한 이후 고객 만족도가 현저하게 향상되었다.,تحسّن رضا العملاء بشكل ملحوظ منذ أن أطلقنا بوابة الدعم الجديدة.,markedly,Customer satisfaction has improved markedly since we launched the new support portal.
+"인상, 증가, 증가하다","insang, jeungga, jeunggahada",إينسانغ، جونغكا، جونغكاهادا,زيادة، ارتفاع، يزداد,이사회는 연간 마케팅 예산의 5퍼센트 인상을 승인했다.,وافق مجلس الإدارة على زيادة بنسبة خمسة بالمئة في ميزانية التسويق السنوية.,increase,The board approved a five percent increase in the annual marketing budget.
+수입,suip,سويب,إيرادات,아시아 시장의 강한 수요 덕분에 우리의 총수입이 예상을 초과했다.,تجاوزت إيراداتنا الإجمالية التوقعات بفضل الطلب القوي في الأسواق الآسيوية.,revenue,Our total revenue exceeded expectations due to strong demand in Asian markets.
+예상(치),yesang(chi),ييسانغ(تشي),توقّع، تقدير,"최신 예상치에 따르면, 내년에 운영 비용이 안정될 것이다.",وفقًا لأحدث التوقعات، ستستقر تكاليف التشغيل في العام المقبل.,projection,"According to the latest projection, operating costs will stabilize next year."
+상당한,sangdanghan,سانغدانغهان,كبير، معتبر,우리는 제조 장비를 업그레이드하는 데 상당한 투자를 했다.,قمنا باستثمار كبير في تحديث معدات التصنيع لدينا.,substantial,We made a substantial investment in upgrading our manufacturing equipment.
+"예상하다, 기대하다 (anticipation 예상)","yesanghada, gidaehada ( yesang)",ييسانغهادا، كيديهادا ( ييسانغ),يتوقّع، يترقّب,분석가들은 이번 연휴 시즌에 소비자 지출이 꾸준히 증가할 것으로 예상한다.,يتوقع المحللون أن يرتفع الإنفاق الاستهلاكي بثبات خلال موسم العطلات هذا.,anticipate,Analysts anticipate that consumer spending will rise steadily this holiday season.
+"상당히, 두드러지게","sangdanghi, dudeureojige",سانغدانغهي، دودوروجيكي,بشكل كبير، بشكل ملحوظ,새 소프트웨어는 고객 청구서를 처리하는 데 필요한 시간을 상당히 줄여주었다.,قلّص البرنامج الجديد بشكل كبير الوقت اللازم لمعالجة فواتير العملاء.,significantly,The new software significantly reduced the time needed to process client invoices.
+"추정하다, 추산하다, 추정(치), 추산","chujeonghada, chusanhada, chujeong(chi), chusan",تشوجونغهادا، تشوسانهادا، تشوجونغ(تشي)، تشوسان,يقدّر، يخمّن، تقدير,시공업자들은 사무실 개조 공사가 약 6주 걸릴 것으로 추정한다.,يقدّر المقاولون أن تستغرق أعمال تجديد المكتب نحو ستة أسابيع.,estimate,Contractors estimate that the office renovation will take about six weeks.
+"옮기다, 이동하다, 변화, 교대근무","omgida, idonghada, byeonhwa, gyodaegeunmu",أومكيدا، إيدونغهادا، بيونهوا، كيوديكونمو,ينقل، يتحرّك، تغيّر، نوبة عمل,박 씨는 본사 안내 데스크에서 저녁 교대근무를 할 예정이다.,ستعمل السيدة بارك في نوبة العمل المسائية في مكتب الاستقبال الرئيسي.,shift,Ms. Park will work the evening shift at the main reception desk.
+"요금, 수수료","yogeum, susuryo",يوكوم، سوسوريو,رسوم، عمولة,24시간 이내에 예약을 변경하면 지연 취소 수수료가 부과된다.,تُفرض رسوم إلغاء متأخر إذا عدّلت حجزك في غضون أربع وعشرين ساعة.,fee,A late cancellation fee applies if you modify your reservation within twenty-four hours.
+"생산량, 생산","saengsallyang, saengsan",سينغسالليانغ، سينغسان,إنتاج، كمية الإنتاج,그 공장은 늘어나는 주문량을 맞추기 위해 일일 생산량을 늘렸다.,زاد المصنع إنتاجه اليومي لتلبية العدد المتزايد من الطلبات.,production,The factory increased daily production to meet the growing number of orders.
+"(-s)매출액, 매상고; (할인)판매","(-)maechuraek, maesanggo; (harin)panmae",(-)ميتشوريك، ميسانغكو؛ (هارين)بانمي,المبيعات؛ تخفيضات، بيع,성공적인 제품 출시 이후 연간 매출액이 사상 최고치를 기록했다.,سجّلت المبيعات السنوية رقمًا قياسيًا بعد الإطلاق الناجح للمنتج.,sale,Annual sales reached a record high after the successful product launch.
+"굉장한, 인상적인","goengjanghan, insangjeogin",كوينغجانغهان، إينسانغجوكين,مذهل، مثير للإعجاب,그 인턴은 고위 경영진에게 인상적인 발표를 했다.,قدّم المتدرب عرضًا مثيرًا للإعجاب أمام فريق الإدارة العليا.,impressive,The intern delivered an impressive presentation to the senior management team.

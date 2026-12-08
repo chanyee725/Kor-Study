@@ -1,21 +1,32 @@
-korean,romanization,pronunciation_ar,meaning_ar,example_ko,example_ar
-집,jip,جيب,البيت,집에 가요.,أذهب إلى البيت.
-학교,hakgyo,هاكيو,المدرسة,학교가 가까워요.,المدرسة قريبة.
-회사,hoesa,هويسا,الشركة,회사에서 일해요.,أعمل في الشركة.
-나라,nara,نارا,البلد,어느 나라 사람이에요?,من أي بلد أنت؟
-한국,hanguk,هانغوك,كوريا,한국에 살아요.,أعيش في كوريا.
-서울,seoul,سيول,سيول,서울은 커요.,سيول كبيرة.
-미국,miguk,ميغوك,أمريكا,미국에서 왔어요.,جئت من أمريكا.
-일본,ilbon,ايلبون,اليابان,일본에 가요.,أذهب إلى اليابان.
-중국,jungguk,جونغغوك,الصين,중국 음식이 좋아요.,أحب الطعام الصيني.
-외국,oeguk,ويغوك,بلد أجنبي، الخارج,외국에 살아요.,أعيش في الخارج.
-도시,dosi,دوسي,مدينة,큰 도시예요.,إنها مدينة كبيرة.
-시골,sigol,سيغول,الريف,시골은 조용해요.,الريف هادئ.
-고향,gohyang,كوهيانغ,مسقط الرأس,고향이 어디예요?,أين مسقط رأسك؟
-동네,dongne,دونغني,الحي,우리 동네는 조용해요.,حيّنا هادئ.
-마을,maeul,ماعل,القرية,작은 마을이에요.,إنها قرية صغيرة.
-세계,segye,سيغيي,العالم,세계 여행을 해요.,أسافر حول العالم.
-수도,sudo,سودو,العاصمة,서울은 한국의 수도예요.,سيول عاصمة كوريا.
-지역,jiyeok,جييوك,المنطقة,이 지역은 조용해요.,هذه المنطقة هادئة.
-지방,jibang,جيبانغ,الأقاليم (خارج العاصمة),지방에 살아요.,أعيش في الأقاليم.
-곳,got,جوت,مكان,좋은 곳이에요.,إنه مكان جميل.
+korean,romanization,pronunciation_ar,meaning_ar,example_ko,example_ar,english,example_en
+"고안하다, 발명하다","goanhada, balmyeonghada",كوانهادا، بالميونغهادا,يبتكر، يخترع,엔지니어들은 더 효율적인 조립 방법을 고안하기 위해 협력했다.,تعاون المهندسون لابتكار طريقة تجميع أكثر كفاءة.,devise,The engineers worked together to devise a more efficient assembly method.
+혁명적인,hyeongmyeongjeogin,هيونغميونغجوكين,ثوري,그 회사는 연례 무역 박람회에서 혁명적인 배터리 기술을 공개했다.,كشفت الشركة عن تقنية بطاريات ثورية في المعرض التجاري السنوي.,revolutionary,The company unveiled a revolutionary battery technology at the annual trade show.
+혁신적인,hyeoksinjeogin,هيوكسينجوكين,مبتكر,고객들은 그 스마트폰의 혁신적인 디자인과 긴 배터리 수명을 칭찬했다.,أشاد العملاء بالهاتف الذكي لتصميمه المبتكر وعمر بطاريته الطويل.,innovative,Customers praised the smartphone for its innovative design and long battery life.
+"특징, 특색, 특징으로 삼다, 특별히 포함하다","teukjing, teuksaek, teukjingeuro samda, teukbyeolhi pohamhada",توكجينغ، توكسيك، توكجينغورو سامدا، توكبيولهي بوهامهادا,ميزة، سِمة، يتميّز بـ، يتضمّن بشكل خاص,업데이트된 소프트웨어는 더 빠른 데이터 입력을 위해 개선된 인터페이스를 특징으로 할 것이다.,سيتميّز البرنامج المحدَّث بواجهة محسّنة لإدخال البيانات بشكل أسرع.,feature,The updated software will feature an improved interface for faster data entry.
+영감,yeonggam,يونغكام,إلهام,그 건축가는 전통적인 디자인에서 새 사무실 건물을 위한 영감을 얻었다.,استلهم المهندس المعماري تصميم مبنى المكاتب الجديد من التصاميم التقليدية.,inspiration,The architect found inspiration for the new office building in traditional designs.
+"충분히(sufficient 충분한, 충분)","chungbunhi( chungbunhan, chungbun)",تشونغبونهي( تشونغبونهان، تشونغبون),بما يكفي,점검 전에 모든 안전 장비가 충분히 테스트되었는지 확인해 주세요.,يُرجى التأكّد من اختبار جميع معدّات السلامة بما يكفي قبل التفتيش.,sufficiently,Please make sure all safety equipment is sufficiently tested before the inspection.
+"특허, 특허권, 특허품","teukeo, teukeogwon, teukeopum",توكو، توكوكوون، توكوبوم,براءة اختراع,그 회사는 새로 개발한 의료 기기를 보호하기 위해 특허를 신청했다.,تقدّمت الشركة بطلب براءة اختراع لحماية جهازها الطبي المطوَّر حديثًا.,patent,The firm applied for a patent to protect its newly developed medical device.
+"(장래의 일 등을)계획하다, 상상하다","(jangnaeui il deungeul)gyehoekada, sangsanghada",(جانغنيوي إيل دونغول)كييهويكادا، سانغسانغهادا,يتصوّر، يخطّط للمستقبل,임원진은 소매 체인을 세 개의 새로운 해외 시장으로 확장할 것을 계획하고 있다.,يتصوّر المسؤولون التنفيذيون توسيع سلسلة متاجر التجزئة إلى ثلاث أسواق دولية جديدة.,envision,Executives envision expanding the retail chain into three new international markets.
+"연장하다; (기간을)늘리다; (감사의 뜻을)말하다, 베풀다","yeonjanghada; (giganeul)neullida; (gamsaui tteuseul)malhada, bepulda",يونجانغهادا؛ (كيكانول)نولليدا؛ (كامساوي توسول)مالهادا، بيبولدا,يمدّد؛ يطيل (مدة)؛ يقدّم (الشكر),경영진은 모든 전자제품의 보증 기간을 1년 연장하기로 결정했다.,قرّرت الإدارة تمديد فترة الضمان لجميع الأجهزة الإلكترونية لمدّة عام واحد.,extend,Management decided to extend the warranty period for all electronics by one year.
+"~후에, 다음의, 다음에 오는","~hue, daeumui, daeume oneun",~هوي، داوموي، داومي أونون,بعد، التالي,합병 후에 두 부서 모두 시내 본사로 이전할 것이다.,بعد الاندماج، سينتقل كلا القسمين إلى المقرّ الرئيسي في وسط المدينة.,following,"Following the merger, both departments will relocate to the downtown headquarters."
+~할 작정이다; 의도하다,~hal jakjeongida; uidohada,~هال جاكجونغيدا؛ أويدوهادا,ينوي؛ يقصد,우리는 바쁜 여름 시즌 전에 다섯 명의 추가 기술자를 고용할 작정이다.,ننوي توظيف خمسة فنّيين إضافيين قبل موسم الصيف المزدحم.,intend,We intend to hire five additional technicians before the busy summer season.
+"(인정하여 정식으로)수여하다, 주다, (연구비, 장학금등의)보조금","(injeonghayeo jeongsigeuro)suyeohada, juda, (yeongubi, janghakgeumdeungui)bojogeum",(إينجونغهايو جونغسيكورو)سويوهادا، جودا، (يونكوبي، جانغهاككومدونغوي)بوجوكوم,يمنح (رسميًّا)، يعطي، منحة (بحث أو دراسة),그 재단은 대학의 재생 에너지 프로젝트에 자금을 지원하기로 동의했다.,وافقت المؤسسة على منح تمويل لمشروع الطاقة المتجدّدة التابع للجامعة.,grant,The foundation agreed to grant funding for the university's renewable energy project.
+"~하게 하다, ~을 허락하다","~hage hada, ~eul heorakada",~هاكي هادا، ~أول هوراكادا,يسمح بـ، يتيح,이 보안 출입증은 직원들이 근무 시간 외에도 연구실에 들어갈 수 있게 해줄 것이다.,ستتيح بطاقة الأمن هذه للموظفين دخول المختبر بعد ساعات العمل.,allow,This security badge will allow employees to enter the laboratory after hours.
+"~을 검사하다, 조사하다","~eul geomsahada, josahada",~أول كومساهادا، جوساهادا,يفحص، يتفقّد,기술자들은 예기치 않은 고장을 막기 위해 매일 아침 기계를 검사해야 한다.,يجب على الفنّيين فحص الآلات كل صباح لتفادي الأعطال المفاجئة.,inspect,Technicians must inspect the machinery every morning to prevent unexpected breakdowns.
+"향상시키다, 개선하다","hyangsangsikida, gaeseonhada",هيانغسانغسيكيدا، كيسونهادا,يحسّن، يطوّر,그 교육 프로그램은 팀장들 간의 의사소통 능력을 향상시키기 위해 설계되었다.,صُمّم برنامج التدريب لتحسين مهارات التواصل بين قادة الفرق.,improve,The training program is designed to improve communication skills among team leaders.
+"점점, 더욱 더","jeomjeom, deouk deo",جومجوم، دووك دو,بشكل متزايد,온라인 쇼핑은 최근 몇 년간 바쁜 직장인들 사이에서 점점 더 인기를 얻고 있다.,أصبح التسوّق عبر الإنترنت شائعًا بشكل متزايد بين المهنيين المشغولين في السنوات الأخيرة.,increasingly,Online shopping has become increasingly popular among busy professionals in recent years.
+"투자하다, 운용하다","tujahada, unyonghada",توجاهادا، أونيونغهادا,يستثمر,이사회는 다음 분기에 자동화 창고 시스템에 대규모로 투자할 계획이다.,يعتزم مجلس الإدارة الاستثمار بكثافة في أنظمة المستودعات الآلية في الربع القادم.,invest,The board plans to invest heavily in automated warehouse systems next quarter.
+"여러 가지의, 가지각색의","yeoreo gajiui, gajigaksaegui",يورو كاجيوي، كاجيكاكسيكوي,متنوّع، مختلف,그 카탈로그는 다양한 예산 수준에 맞는 여러 가지 사무용 의자를 제공한다.,يعرض الكتالوج كراسي مكتبية متنوّعة تناسب مستويات الميزانية المختلفة.,various,The catalog offers various office chairs suitable for different budget levels.
+"업그레이드, 개량형 업그레이드하다, 개선하다","eopgeureideu, gaeryanghyeong eopgeureideuhada, gaeseonhada",أوبكورييدو، كيريانغهيونغ أوبكورييدوهادا، كيسونهادا,ترقية، نسخة محسّنة، يرقّي، يحسّن,증가하는 웹사이트 트래픽을 처리하기 위해 서버 용량을 업그레이드해야 한다.,نحتاج إلى ترقية سعة خوادمنا للتعامل مع تزايد حركة الزوّار على الموقع الإلكتروني.,upgrade,We need to upgrade our server capacity to handle the growing website traffic.
+"설명서, 안내서","seolmyeongseo, annaeseo",سولميونغسو، أننيسو,دليل الاستخدام,새 인쇄기를 작동하기 전에 사용 설명서를 주의 깊게 읽어 주십시오.,يُرجى قراءة دليل الاستخدام بعناية قبل تشغيل آلة الطباعة الجديدة.,manual,Please read the user manual carefully before operating the new printing press.
+"조사하다, 탐구하다","josahada, tamguhada",جوساهادا، تامكوهادا,يستكشف، يبحث,위원회는 배송 비용을 줄이기 위해 대체 운송 경로를 탐구할 것이다.,ستبحث اللجنة مسارات شحن بديلة لخفض تكاليف التوصيل.,explore,The committee will explore alternative shipping routes to reduce delivery costs.
+"응답, 대답","eungdap, daedap",أونغداب، ديداب,ردّ، جواب,우리는 긴급 주문과 관련하여 공급업체로부터 신속한 응답을 받았다.,تلقّينا ردًّا سريعًا من المورّد بخصوص طلبيتنا العاجلة.,response,We received a prompt response from the supplier regarding our urgent order.
+"외관, 외모","oegwan, oemo",ويكوان، ويمو,مظهر خارجي,새로 단장한 로비는 방문하는 고객들에게 깊은 인상을 주는 현대적인 외관을 갖추고 있다.,تتمتّع الردهة المجدَّدة بمظهر عصري يُبهر العملاء الزائرين.,appearance,The renovated lobby has a modern appearance that impresses visiting clients.
+"성공적인, 성공한","seonggongjeogin, seonggonghan",سونغكونغجوكين، سونغكونغهان,ناجح,신중한 계획 덕분에 자선 모금 행사는 매우 성공적이었다.,بفضل التخطيط الدقيق، كانت فعالية جمع التبرّعات الخيرية ناجحة للغاية.,successful,"Thanks to careful planning, the charity fundraising event was highly successful."
+"~을 수용하다, ~을 담다; (회의 등을)개최하다, 열다","~eul suyonghada, ~eul damda; (hoeui deungeul)gaechoehada, yeolda",~أول سويونغهادا، ~أول دامدا؛ (هويوي دونغول)كيتشويهادا، يولدا,يتّسع لـ، يحوي؛ يعقد (اجتماعًا),메인 회의장은 최대 300명의 손님을 편안하게 수용할 수 있다.,تتّسع قاعة المؤتمرات الرئيسية لما يصل إلى ثلاثمئة ضيف براحة.,hold,The main conference hall can hold up to three hundred guests comfortably.
+"진보, 전진","jinbo, jeonjin",جينبو، جونجين,تقدّم,의료 영상 기술의 최근 진보는 조기 진단을 훨씬 더 쉽게 만들었다.,جعلت أوجه التقدّم الأخيرة في تقنيات التصوير الطبي التشخيص المبكر أسهل بكثير.,advance,Recent advances in medical imaging have made early diagnosis much easier.
+"믿을 만한, 신뢰할 수 있는","mideul manhan, silloehal su inneun",ميدول مانهان، سيللويهال سو إيننون,موثوق، يُعتمد عليه,우리 고객들은 일 년 내내 신뢰할 수 있는 배송 서비스를 위해 우리에게 의존한다.,يعتمد عملاؤنا علينا في خدمات توصيل موثوقة على مدار العام.,reliable,Our clients depend on us for reliable delivery services throughout the year.
+"품질, 질","pumjil, jil",بومجيل، جيل,جودة,모든 의류는 공장을 떠나기 전에 엄격한 품질 검사를 거친다.,تخضع كل قطعة ملابس لفحوص جودة صارمة قبل مغادرة المصنع.,quality,Every garment undergoes strict quality checks before leaving the factory.
+"국내의, 국산의","gungnaeui, guksanui",كونغنيوي، كوكسانوي,محلي، وطني الصنع,4분기 동안 국내 매출이 12퍼센트 증가했다.,ارتفعت المبيعات المحلية بنسبة اثني عشر بالمئة خلال الربع الرابع.,domestic,Domestic sales increased by twelve percent during the fourth quarter.
+"개발, 발전","gaebal, baljeon",كيبال، بالجون,تطوير، تنمية,그 연구 센터는 친환경 포장재 개발에 집중하고 있다.,يركّز مركز الأبحاث على تطوير مواد تغليف صديقة للبيئة.,development,The research center focuses on the development of eco-friendly packaging materials.
+"(입수)가능성, 유효성, 유용성","(ipsu)ganeungseong, yuhyoseong, yuyongseong",(إيبسو)كانونغسونغ، يوهيوسونغ، يويونغسونغ,توفّر، صلاحية، فائدة,초대장을 보내기 전에 회의실 이용 가능 여부를 확인해 주세요.,يُرجى التحقّق من توفّر قاعة الاجتماعات قبل إرسال الدعوات.,availability,Please check the availability of the conference room before sending invitations.

@@ -1,21 +1,31 @@
-korean,romanization,pronunciation_ar,meaning_ar,example_ko,example_ar
-기분,gibun,كيبون,المزاج ، الشعور,기분이 좋아요.,مزاجي جيد.
-마음,maeum,ماعوم,القلب ، المشاعر,마음이 편해요.,قلبي مرتاح.
-사랑,sarang,سارانغ,الحب,사랑해요.,أحبك.
-화,hwa,هوا,الغضب,화가 나요.,أنا غاضب.
-질투,jiltu,جيلتو,الغيرة ، الحسد,질투가 나요.,أشعر بالغيرة.
-희망,huimang,هيمانغ,الأمل,희망이 있어요.,هناك أمل.
-걱정,geokjeong,كوكجونغ,القلق,걱정이 많아요.,عندي قلق كثير.
-성격,seonggyeok,سونغكيوك,الشخصية ، الطباع,성격이 좋아요.,شخصيته جيدة.
-감정,gamjeong,كامجونغ,العاطفة ، الشعور,감정을 말해요.,يعبّر عن مشاعره.
-놀라다,nollada,نولّادا,يُفاجأ ، يندهش,정말 놀랐어요.,تفاجأت حقًا.
-긴장,ginjang,كينجانغ,التوتر,너무 긴장돼요.,أنا متوتر جدًا.
-자신,jasin,جاسين,الثقة بالنفس,자신이 있어요.,أنا واثق من نفسي.
-용기,yonggi,يونغكي,الشجاعة,용기가 필요해요.,أحتاج إلى شجاعة.
-착하다,chakada,تشاكادا,طيب ، لطيف القلب,동생이 착해요.,أخي الصغير طيب.
-친절하다,chinjeolhada,تشينجولهادا,لطيف ، ودود,선생님은 친절해요.,المعلم لطيف.
-솔직하다,soljikada,سولجيكادا,صريح ، صادق,그는 솔직해요.,هو صريح.
-부끄럽다,bukkeureopda,بوككعروبدا,يخجل ، محرج,조금 부끄러워요.,أشعر بالخجل قليلًا.
-게으르다,geeureuda,كيعرودا,كسول,저는 게을러요.,أنا كسول.
-부지런하다,bujireonhada,بوجيرونهادا,مجتهد ، نشيط,아버지는 부지런해요.,أبي نشيط.
-활발하다,hwalbalhada,هوالبالهادا,نشيط ، مرح,동생은 활발해요.,أخي مرح ونشيط.
+korean,romanization,pronunciation_ar,meaning_ar,example_ko,example_ar,english,example_en
+"대우, 처우","daeu, cheou",ديو، تشوو,معاملة، تعامل,회사는 모든 직원에게 공정한 대우를 보장하기 위해 최선을 다하고 있습니다.,تبذل الشركة قصارى جهدها لضمان معاملة عادلة لجميع موظفيها.,treatment,The company is committed to ensuring fair treatment for all its employees.
+"존경, 명예","jongyeong, myeongye",جونكيونغ، ميونغيي,احترام، شرف,우리 팀을 대표하여 이 권위 있는 상을 받게 되어 큰 영광입니다.,إنه لشرف عظيم لي أن أتسلم هذه الجائزة المرموقة نيابةً عن فريقي.,honor,It is a great honor to accept this prestigious award on behalf of my team.
+강조하다,gangjohada,كانغجوهادا,يؤكّد، يشدّد على,최고경영자는 기조연설에서 고객 만족의 중요성을 강조했습니다.,أكّد الرئيس التنفيذي على أهمية رضا العملاء في كلمته الرئيسية.,emphasize,The CEO emphasized the importance of customer satisfaction during her keynote speech.
+"(경기 등의)참가자, 출품물","(gyeonggi deungui)chamgaja, chulpummul",(كيونغكي دونغوي)تشامكاجا، تشولبوممول,مشارك (في مسابقة)، عمل مقدَّم للمسابقة,모든 디자인 출품물은 마감일 전에 위원회에 제출되어야 합니다.,يجب تقديم جميع التصاميم المشاركة إلى اللجنة قبل الموعد النهائي.,entry,Every design entry must be submitted to the committee before the deadline.
+"상여금, 보너스","sangyeogeum, boneoseu",سانغيوكوم، بونوسو,مكافأة مالية، علاوة,모든 정규직 직원은 12월에 연간 성과 상여금을 받게 됩니다.,سيحصل جميع الموظفين بدوام كامل على مكافأة الأداء السنوية في ديسمبر.,bonus,All full-time employees will receive an annual performance bonus in December.
+급여,geubyeo,كوبيو,راتب,그 채용 공고는 경쟁력 있는 초봉과 포괄적인 건강 혜택을 제공합니다.,يقدّم إعلان الوظيفة راتبًا ابتدائيًا تنافسيًا ومزايا صحية شاملة.,salary,The job posting offers a competitive starting salary and comprehensive health benefits.
+"(금전 등을)벌다; (평판을)받다, 얻다","(geumjeon deungeul)beolda; (pyeongpaneul)batda, eotda",(كومجون دونغول)بولدا؛ (بيونغبانول)باتدا، أوتدا,يكسب (مالًا)؛ ينال (سمعة)، يحصل على,우리 고객 서비스 팀은 빠르고 신뢰할 수 있는 지원으로 명성을 얻었습니다.,اكتسب فريق خدمة العملاء لدينا سمعة طيبة بفضل دعمه السريع والموثوق.,earn,Our customer service team has earned a reputation for fast and reliable support.
+"(문제 등이)발생하다, 일어나다 = occur","(munje deungi)balsaenghada, ireonada =",(مونجي دونغي)بالسينغهادا، إيرونادا =,ينشأ (مشكلة)، يحدث,발표 중에 기술적인 문제가 발생하면 IT 지원팀에 연락해 주세요.,إذا نشأت أي مشكلات تقنية أثناء العرض التقديمي، يُرجى التواصل مع فريق دعم تقنية المعلومات.,arise,"Should any technical issues arise during the presentation, please contact IT support."
+노동,nodong,نودونغ,عمل، جهد عمّالي,상승하는 인건비로 인해 여러 지역 공장들이 생산을 자동화해야 했습니다.,أجبر ارتفاع تكاليف العمالة عدة مصانع محلية على أتمتة إنتاجها.,labor,Rising labor costs have forced several local factories to automate their production.
+노동조합,nodongjohap,نودونغجوهاب,نقابة عمّال,노동조합은 현재 회사 임원진과 더 나은 근무 조건을 협상하고 있습니다.,تتفاوض نقابة العمال حاليًا مع كبار مسؤولي الشركة على ظروف عمل أفضل.,union,The labor union is currently negotiating better working conditions with company executives.
+"기존의, 현행의","gijonui, hyeonhaengui",كيجونوي، هيونهينغوي,قائم، ساري حاليًّا,우리는 연말까지 기존의 컴퓨터 네트워크를 업그레이드할 계획입니다.,نخطط لتحديث شبكة الحاسوب القائمة لدينا بحلول نهاية العام.,existing,We plan to upgrade our existing computer network by the end of the year.
+"착취하다, 부당하게 이용하다 (exploitation 개발,개척,약탈,착취)","chakchwihada, budanghage iyonghada ( gaebal,gaecheok,yaktal,chakchwi)",تشاكتشويهادا، بودانغهاكي إييونغهادا ( كيبال،كيتشوك،ياكتال،تشاكتشوي),يستغلّ، يستغلّ ظلمًا,엄격한 노동법은 공장 근로자들이 비윤리적인 고용주에게 착취당하는 것을 막아줍니다.,تحمي قوانين العمل الصارمة عمال المصانع من استغلال أصحاب العمل غير الأخلاقيين.,exploit,Strict labor laws protect factory workers from being exploited by unethical employers.
+"임명하다, 지명하다","immyeonghada, jimyeonghada",إيمميونغهادا، جيميونغهادا,يعيّن، يسمّي,이사회는 김 씨를 새 지역 이사로 임명하기로 결정했다.,قرر مجلس الإدارة تعيين السيدة كيم مديرةً إقليميةً جديدة.,appoint,The board decided to appoint Ms. Kim as the new regional director.
+평가,pyeongga,بيونغكا,تقييم,직원들은 급여 인상 심사 전인 매년 12월에 연간 업무 평가를 받는다.,يخضع الموظفون لتقييم أداء سنوي في شهر ديسمبر من كل عام قبل مراجعة الرواتب.,appraisal,Employees receive an annual performance appraisal every December before salary reviews.
+승진시키다; 촉진하다,seungjinsikida; chokjinhada,سونغجينسيكيدا؛ تشوكجينهادا,يرقّي (في الوظيفة)؛ يعزّز,회사는 두 명의 선임 분석가를 부서장으로 승진시킬 계획이다.,تخطط الشركة لترقية اثنين من كبار المحللين إلى منصب رئيس قسم.,promote,The company plans to promote two senior analysts to department managers.
+"숙련된, 노련한","sungnyeondoen, noryeonhan",سونغنيوندوين، نوريونهان,ماهر، متمرّس,우리는 새로운 제조 장비를 다룰 숙련된 기술자를 채용하고 있다.,نحن نوظّف فنيين مهرة لتشغيل معدات التصنيع الجديدة.,skilled,We are hiring skilled technicians to operate the new manufacturing equipment.
+"완전히, 철저히, 근본적으로 (radical 근본적인, 과격한)","wanjeonhi, cheoljeohi, geunbonjeogeuro ( geunbonjeogin, gwagyeokan)",وانجونهي، تشولجوهي، كونبونجوكورو ( كونبونجوكين، كواكيوكان),كليًّا، تمامًا، جذريًّا,새 소프트웨어는 우리 팀이 고객 주문을 추적하는 방식을 근본적으로 개선할 것이다.,سيُحسّن البرنامج الجديد جذريًا طريقة تتبع فريقنا لطلبات العملاء.,radically,The new software will radically improve how our team tracks customer orders.
+"뛰어난, 예외적인 (exception 예외, 이의, 반대)","ttwieonan, yeoejeogin ( yeoe, iui, bandae)",تويونان، ييويجوكين ( ييوي، إيوي، باندي),متميّز، استثنائي,그녀는 합병 업무에서 보여준 뛰어난 성과로 보너스를 받았다.,حصلت على مكافأة تقديرًا لعملها المتميز في صفقة الاندماج.,exceptional,She received a bonus for her exceptional work on the merger.
+감사,gamsa,كامسا,امتنان، تقدير,관리자는 지난 분기 팀원들의 노고에 감사를 표했다.,أعرب المدير عن تقديره للجهود الكبيرة التي بذلها أعضاء الفريق في الربع الماضي.,appreciation,The manager expressed his appreciation for the team's hard work last quarter.
+평가하다,pyeonggahada,بيونغكاهادا,يقيّم,감독관들은 프로그램이 끝날 때 각 인턴의 진척 상황을 평가할 것이다.,سيقيّم المشرفون تقدّم كل متدرّب في نهاية البرنامج.,evaluate,Supervisors will evaluate each intern's progress at the end of the program.
+"제안하다, 추천하다","jeanhada, chucheonhada",جيانهادا، تشوتشونهادا,يقترح، يوصي,고객과의 회의를 금요일 오전으로 다시 잡을 것을 제안합니다.,أقترح أن نعيد جدولة الاجتماع مع العميل إلى صباح يوم الجمعة.,suggest,I suggest that we reschedule the client meeting to Friday morning.
+선호,seonho,سونهو,تفضيل,컨퍼런스에 등록할 때 선호하는 좌석을 표시해 주세요.,يُرجى تحديد تفضيلك للمقعد عند التسجيل في المؤتمر.,preference,Please indicate your seating preference when you register for the conference.
+"경영진, 경영","gyeongyeongjin, gyeongyeong",كيونغيونغجين، كيونغيونغ,الإدارة العليا، إدارة,고위 경영진은 다가오는 사무실 리모델링 예산을 승인했다.,وافقت الإدارة العليا على ميزانية تجديد المكتب المرتقب.,management,Upper management approved the budget for the upcoming office renovation.
+예측하다,yecheukada,ييتشوكادا,يتنبّأ، يتوقّع,경제학자들은 연휴 기간 동안 소매 매출이 꾸준히 증가할 것으로 예측한다.,يتوقع الاقتصاديون أن ترتفع مبيعات التجزئة بشكل مطّرد خلال موسم العطلات.,predict,Economists predict that retail sales will rise steadily during the holiday season.
+보내다; 전근시키다,bonaeda; jeongeunsikida,بونيدا؛ جونكونسيكيدا,يرسل؛ ينقل (موظفًا),회사는 다음 달 그를 도쿄 지사로 전근시키기로 결정했다.,قررت الشركة نقله إلى فرع طوكيو في الشهر المقبل.,transfer,The company decided to transfer him to the Tokyo branch next month.
+"상 (reward 보상하다, 포상,보상)","sang ( bosanghada, posang,bosang)",سانغ ( بوسانغهادا، بوسانغ،بوسانغ),جائزة,우리 디자인 팀은 새 제품 포장으로 권위 있는 상을 받았다.,فاز فريق التصميم لدينا بجائزة مرموقة عن تغليف المنتج الجديد.,award,Our design team won a prestigious award for the new product packaging.
+의무적인,uimujeogin,أويموجوكين,إلزامي,모든 공장 근로자는 안전 교육 세션에 의무적으로 참석해야 한다.,حضور جلسة التدريب على السلامة إلزامي لجميع عمال المصنع.,mandatory,Attendance at the safety training session is mandatory for all factory workers.
+"유능한, 능숙한 (competence 능력)","yuneunghan, neungsukan ( neungnyeok)",يونونغهان، نونغسوكان ( نونغنيوك),كفء، متمكّن,국제 세무 신고를 처리할 유능한 회계사가 필요하다.,نحتاج إلى محاسب كفء للتعامل مع إقراراتنا الضريبية الدولية.,competent,We need a competent accountant to handle our international tax filings.
+"실적,성과; 공연,연주, 연기","siljeok,seonggwa; gongyeon,yeonju, yeongi",سيلجوك،سونغكوا؛ كونغيون،يونجو، يونكي,أداء، نتائج؛ عرض فني، عزف، تمثيل,아시아 지역의 강력한 판매 실적이 회사가 연간 목표를 초과 달성하는 데 도움이 되었다.,ساعد الأداء القوي للمبيعات في آسيا الشركة على تجاوز هدفها السنوي.,performance,Strong sales performance in Asia helped the company exceed its annual target.
+"~에 보답하다, 보상하다, 포상,보상 (award 상)","~e bodapada, bosanghada, posang,bosang ( sang)",~إي بودابادا، بوسانغهادا، بوسانغ،بوسانغ ( سانغ),يكافئ، يعوّض، مكافأة,회사는 실적이 우수한 영업 사원들에게 일주일의 추가 휴가로 보상할 것이다.,ستكافئ الشركة مندوبي المبيعات الأعلى أداءً بأسبوع إضافي من الإجازة.,reward,The firm will reward top-performing sales representatives with an extra week of leave.

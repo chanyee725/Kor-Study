@@ -1,21 +1,32 @@
-korean,romanization,pronunciation_ar,meaning_ar,example_ko,example_ar
-가족,gajok,كاجوك,عائلة ، أسرة,우리 가족은 네 명이에요.,عائلتنا أربعة أشخاص.
-엄마,eomma,أوما,ماما ، أم,"엄마, 배고파요.",ماما، أنا جائع.
-아빠,appa,أبا,بابا ، أب,아빠는 회사에 가요.,أبي يذهب إلى الشركة.
-어머니,eomeoni,أومووني,أم ، والدة,어머니는 요리사예요.,والدتي طباخة.
-아버지,abeoji,أبوجي,أب ، والد,아버지는 의사예요.,والدي طبيب.
-부모님,bumonim,بومونيم,الوالدان,부모님은 서울에 살아요.,والداي يسكنان في سيول.
-형,hyeong,هيونغ,أخ أكبر (يقوله الذكر),형은 대학생이에요.,أخي الأكبر طالب جامعي.
-오빠,oppa,أوبا,أخ أكبر (تقوله الأنثى),오빠가 있어요.,عندي أخ أكبر.
-누나,nuna,نونا,أخت كبرى (يقولها الذكر),누나는 선생님이에요.,أختي الكبرى معلمة.
-언니,eonni,أوني,أخت كبرى (تقولها الأنثى),언니가 예뻐요.,أختي الكبرى جميلة.
-동생,dongsaeng,دونغسينغ,أخ أو أخت أصغر,동생이 귀여워요.,أخي الصغير لطيف.
-남동생,namdongsaeng,نامدونغسينغ,أخ أصغر,남동생이 한 명 있어요.,عندي أخ أصغر واحد.
-여동생,yeodongsaeng,يودونغسينغ,أخت صغرى,여동생은 학생이에요.,أختي الصغرى طالبة.
-할아버지,harabeoji,هالابوجي,جد,할아버지는 공원에 가요.,جدي يذهب إلى الحديقة.
-할머니,halmeoni,هالموني,جدة,"할머니, 안녕하세요?",مرحبا يا جدتي.
-아들,adeul,أدعل,ابن,아들이 두 명 있어요.,عندي ابنان.
-딸,ttal,تال,ابنة,딸이 한 명 있어요.,عندي ابنة واحدة.
-남편,nampyeon,نامبيون,زوج,남편은 회사원이에요.,زوجي موظف في شركة.
-아내,anae,أني,زوجة,제 아내는 선생님이에요.,زوجتي معلمة.
-아기,agi,أكي,طفل رضيع,아기가 자요.,الطفل نائم.
+korean,romanization,pronunciation_ar,meaning_ar,example_ko,example_ar,english,example_en
+(일을)떠맡다,(ireul)tteomatda,(إيرول)توماتدا,يتولّى (عملًا),리베라 씨는 지역 영업 부서를 재편하는 어려운 일을 떠맡기로 동의했다.,وافقت السيدة ريفيرا على أن تتولّى المهمّة الصعبة المتمثّلة في إعادة تنظيم قسم المبيعات الإقليمي.,undertake,Ms. Rivera agreed to undertake the challenging task of reorganizing the regional sales division.
+"(증거는 없으나)사실이라고 생각하다; (책임,역할을)맡다","(jeunggeoneun eopseuna)sasirirago saenggakada; (chaegim,yeokareul)matda",(جونغكونون أوبسونا)ساسيريراكو سينغكاكادا؛ (تشيكيم،يوكارول)ماتدا,يفترض (دون دليل)؛ يتولّى (مسؤولية أو دورًا),김 씨는 다음 주 월요일부터 해당 고객 계정에 대한 전적인 책임을 맡게 된다.,سيتولّى السيد كيم المسؤولية الكاملة عن حساب العميل اعتبارًا من يوم الاثنين المقبل.,assume,Mr. Kim will assume full responsibility for the client account starting next Monday.
+"가끔, 때때로","gakkeum, ttaettaero",كاكوم، تيتيرو,أحيانًا، من حين لآخر,대부분의 회의가 온라인으로 열리지만 팀은 가끔 본사에 모인다.,مع أنّ معظم الاجتماعات تُعقد عبر الإنترنت، يجتمع الفريق أحيانًا في المكتب الرئيسي.,occasionally,"Although most meetings are held online, the team occasionally gathers at the main office."
+"직원, 고용인","jigwon, goyongin",جيكوون، كويونغين,موظّف، عامل,모든 신입 직원은 생산 현장에 들어가기 전에 안전 오리엔테이션을 이수해야 한다.,يجب على كل موظّف جديد إتمام التوجيه الخاص بالسلامة قبل دخول أرضية الإنتاج.,employee,Every new employee must complete the safety orientation before entering the production floor.
+"돕다, 조력하다","dopda, joryeokada",دوبدا، جوريوكادا,يساعد، يعاون,전담 고객 서비스 직원이 곧 온라인 주문을 도와드릴 것입니다.,سيساعدك ممثّل مخصَّص لخدمة العملاء في طلبك عبر الإنترنت قريبًا.,assist,A dedicated customer service representative will assist you with your online order shortly.
+"만족하는, 만족스러워하는","manjokaneun, manjokseureowohaneun",مانجوكانون، مانجوكسوروووهانون,راضٍ، مقتنع,대부분의 고객들은 우리 사무용 가구의 신속한 배송과 품질에 만족했다.,كان معظم العملاء راضين عن سرعة التوصيل وجودة أثاثنا المكتبي.,satisfied,Most clients were satisfied with the prompt delivery and quality of our office furniture.
+"방식, 태도","bangsik, taedo",بانغسيك، تيدو,طريقة، سلوك,모든 안내 직원은 정중하고 전문적인 태도로 방문객을 맞이하도록 교육받는다.,يُدرَّب جميع موظفي الاستقبال على استقبال الزوّار بطريقة مهذّبة ومهنية.,manner,All receptionists are trained to greet visitors in a polite and professional manner.
+"책임이 있는, 책임져야 할","chaegimi inneun, chaegimjyeoya hal",تشيكيمي إيننون، تشيكيمجيويا هال,مسؤول، يتحمّل المسؤولية,운영 관리자는 창고의 일일 배송을 감독할 책임이 있다.,مدير العمليات مسؤول عن الإشراف على الشحنات اليومية في المستودع.,responsible,The operations manager is responsible for overseeing daily shipments at the warehouse.
+(업무 등을)수행하다,(eommu deungeul)suhaenghada,(أوممو دونغول)سوهينغهادا,يُجري (عملًا),우리 연구팀은 고객의 브랜드 인지도를 측정하기 위해 전국적인 설문조사를 수행할 것이다.,سيُجري فريق البحث لدينا استطلاعًا على مستوى البلاد لقياس وعي العملاء بالعلامة التجارية.,conduct,Our research team will conduct a nationwide survey to measure customer brand awareness.
+적응하다,jeogeunghada,جوكونغهادا,يتكيّف,신입 인턴들이 빠르게 돌아가는 사무실 환경에 적응하는 데 몇 주가 걸렸다.,استغرق المتدرّبون الجدد عدة أسابيع للتكيّف مع بيئة المكتب سريعة الإيقاع.,adjust,It took several weeks for the new interns to adjust to the fast-paced office environment.
+"(집합적)직원, 인원; 인사과","(jipapjeok)jigwon, inwon; insagwa",(جيبابجوك)جيكوون، إينوون؛ إينساكوا,الموظفون، الكادر؛ قسم شؤون الموظفين,금요일 오후까지 인사과에 업데이트된 연락처 정보를 제출해 주시기 바랍니다.,يُرجى تقديم بيانات الاتصال المحدَّثة إلى قسم شؤون الموظفين بحلول ظهر يوم الجمعة.,personnel,Please submit your updated contact details to the personnel department by Friday afternoon.
+동의하다,donguihada,دونغويهادا,يوافق,양사는 마침내 5년 공급 계약의 수정된 조건에 동의한다.,توافق الشركتان أخيرًا على الشروط المعدَّلة لعقد التوريد لمدة خمس سنوات.,agree,Both companies finally agree on the revised terms of the five-year supply contract.
+"감독하다, 지도하다","gamdokada, jidohada",كامدوكادا، جيدوهادا,يشرف، يوجّه,선임 엔지니어들이 내일 새 제조 장비의 설치를 감독할 것이다.,سيشرف كبار المهندسين غدًا على تركيب معدّات التصنيع الجديدة.,supervise,Senior engineers will supervise the installation of the new manufacturing equipment tomorrow.
+"동료, 협력자","dongnyo, hyeomnyeokja",دونغنيو، هيومنيوكجا,زميل عمل، متعاون,내가 기술적인 문제에 부딪힐 때마다 친절한 동료가 항상 기꺼이 도움을 준다.,كلّما واجهتُ مشكلة تقنية، يكون زميل العمل المتعاون مستعدًّا دائمًا لمدّ يد العون.,coworker,"Whenever I face a technical issue, a helpful coworker is always willing to lend a hand."
+"~에게 길을 안내하다, 가르쳐 주다","~ege gireul annaehada, gareuchyeo juda",~إيكي كيرول أننيهادا، كاروتشيو جودا,يدلّ على الطريق، يُرشد,로비의 보안 요원이 손님들에게 3층 회의실로 가는 길을 안내해 줄 수 있다.,يستطيع حارس الأمن في الردهة إرشاد الضيوف إلى قاعة الاجتماعات في الطابق الثالث.,direct,The security guard at the lobby can direct guests to the conference room on the third floor.
+"기밀의, 내밀한","gimirui, naemilhan",كيميروي، نيميلهان,سرّي، خاص,직원들은 기밀 재무 기록을 회사 외부로 공유하는 것이 엄격히 금지되어 있다.,يُحظر على الموظفين منعًا باتًّا مشاركة السجلّات المالية السرّية خارج الشركة.,confidential,Employees are strictly prohibited from sharing confidential financial records outside the firm.
+"배정하다, 할당하다","baejeonghada, haldanghada",بيجونغهادا، هالدانغهادا,يخصّص، يكلّف,프로젝트 리더는 내일 브리핑에서 각 팀원에게 구체적인 업무를 배정할 것이다.,سيخصّص قائد المشروع مهامّ محدَّدة لكل عضو في الفريق خلال إحاطة الغد.,assign,The project leader will assign specific tasks to each team member during tomorrow's briefing.
+"선도적인, 일류의, 가장 중요한, 선두적인","seondojeogin, illyuui, gajang jungyohan, seondujeogin",سوندوجوكين، إيلليووي، كاجانغ جونغيوهان، سوندوجوكين,رائد، من الدرجة الأولى، الأهم، متقدّم,에이펙스 일렉트로닉스는 에너지 효율적인 가전제품의 선도적인 제조업체가 되었다.,أصبحت شركة أبيكس إلكترونيكس مصنّعًا رائدًا للأجهزة المنزلية الموفّرة للطاقة.,leading,Apex Electronics has become a leading manufacturer of energy-efficient home appliances.
+격식을 갖춘,gyeoksigeul gatchun,كيوكسيكول كاتتشون,رسمي,모든 참석자는 시상식 만찬에 격식을 갖춘 비즈니스 정장을 착용해 주시기 바랍니다.,يُرجى من جميع الحضور ارتداء ملابس عمل رسمية في مأدبة توزيع الجوائز.,formal,All attendees are requested to wear formal business attire to the awards banquet.
+"해임하다, 제거하다","haeimhada, jegeohada",هييمهادا، جيكوهادا,يُقيل، يزيل,이사회는 회사 정책의 반복적인 위반 이후 해당 이사를 해임하기로 표결했다.,صوّت مجلس الإدارة على إقالة المدير بعد مخالفات متكرّرة لسياسة الشركة.,remove,The board voted to remove the director after repeated violations of company policy.
+모으다,moeuda,موودا,يجمع,우리는 간단한 온라인 설문지를 이용해 워크숍 참가자들로부터 피드백을 모을 것이다.,سنجمع آراء المشاركين في ورشة العمل باستخدام استبيان قصير عبر الإنترنت.,collect,We will collect feedback from workshop participants using a brief online questionnaire.
+조정하다,jojeonghada,جوجونغهادا,ينسّق,박 씨가 무역 박람회에 참석하는 모든 임원들의 출장 일정을 조정할 것이다.,ستنسّق السيدة بارك ترتيبات السفر لجميع المسؤولين التنفيذيين المشاركين في المعرض التجاري.,coordinate,Ms. Park will coordinate travel arrangements for all executives attending the trade show.
+거의~하지않다,geoui~hajianta,كووي~هاجيانتا,بالكاد، نادرًا ما,새로 설치된 프린터는 너무 조용해서 작동하는 소리를 거의 들을 수 없다.,الطابعة المركَّبة حديثًا هادئة جدًّا لدرجة أنك بالكاد تسمع صوت تشغيلها.,hardly,The newly installed printer is so quiet that you can hardly hear it running.
+"추상적인, 막연한","chusangjeogin, magyeonhan",تشوسانغجوكين، ماكيونهان,مجرّد، مبهم,컨설턴트는 추상적인 아이디어 대신 비용을 절감할 수 있는 실질적인 단계를 제시했다.,بدلًا من طرح أفكار مجرّدة، قدّم المستشار خطوات عملية لخفض التكاليف.,abstract,"Instead of offering abstract ideas, the consultant presented practical steps to cut costs."
+주소록,jusorok,جوسوروك,دليل العناوين,업데이트된 회사 주소록에서 모든 부서의 내선 번호를 찾을 수 있다.,يمكنك العثور على الرقم الداخلي لكل قسم في دليل عناوين الشركة المحدَّث.,directory,You can find every department's extension number in the updated company directory.
+책임이 있는,chaegimi inneun,تشيكيمي إيننون,مسؤول,부서장들은 연간 지출을 예산 범위 내로 유지하는 데 책임을 진다.,يُحاسَب رؤساء الأقسام على إبقاء إنفاقهم السنوي ضمن الميزانية.,accountable,Department heads are held accountable for keeping their annual spending within budget.
+"능숙하게, 솜씨있게","neungsukage, somssiitge",نونغسوكاكي، سومسييتكي,بمهارة، ببراعة,협상가는 계약 마감일 전에 가격 분쟁을 능숙하게 해결했다.,حلّ المفاوض النزاع على الأسعار بمهارة قبل الموعد النهائي للعقد.,skillfully,The negotiator skillfully resolved the pricing dispute before the contract deadline.
+"독점적인, 배타적인","dokjeomjeogin, baetajeogin",دوكجومجوكين، بيتاجوكين,حصري، مقصور على,우리 에이전시는 아시아에서 그 저자의 최신 도서를 유통할 독점적인 권리를 확보했다.,حصلت وكالتنا على الحقوق الحصرية لتوزيع أحدث كتب المؤلّف في آسيا.,exclusive,Our agency secured exclusive rights to distribute the author's latest book in Asia.
+"의지, 의향","uiji, uihyang",أويجي، أويهيانغ,نيّة، رغبة,최고경영자는 사업을 세 개의 새로운 유럽 시장으로 확장할 의향을 발표했다.,أعلنت الرئيسة التنفيذية عن نيّتها توسيع العمليات إلى ثلاث أسواق أوروبية جديدة.,intention,The CEO announced her intention to expand operations into three new European markets.
+"바꾸다, 변모시키다","bakkuda, byeonmosikida",باكودا، بيونموسيكيدا,يحوّل، يغيّر,클라우드 소프트웨어는 우리의 낡은 파일 시스템을 빠른 디지털 아카이브로 바꾸는 데 도움이 되었다.,ساعدت البرمجيات السحابية على تحويل نظام حفظ الملفات القديم لدينا إلى أرشيف رقمي سريع.,transform,Cloud software helped transform our outdated filing system into a fast digital archive.
+"정중한, 존중하는","jeongjunghan, jonjunghaneun",جونغجونغهان، جونجونغهانون,مهذّب، محترِم,어려운 협상 중에도 정중한 어조를 유지하는 것은 고객과의 장기적인 신뢰를 쌓는다.,إنّ الحفاظ على نبرة محترِمة أثناء المفاوضات الصعبة يبني ثقة طويلة الأمد مع العملاء.,respectful,Maintaining a respectful tone during difficult negotiations builds long-term trust with clients.
