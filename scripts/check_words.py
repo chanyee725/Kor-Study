@@ -1,7 +1,7 @@
 #!/usr/bin/env python3
 """Validate data/words/dayNN.csv: structure, duplicates and Revised Romanization.
 
-The vocabulary is 800 everyday-conversation entries (40 days x 20): verbs and
+The vocabulary is 1200 everyday-conversation entries (40 days x 30): verbs and
 adjectives, set phrases, connectors and adverbs used in speech. Every `korean`
 headword is unique across all days, and every column, example_ar included, must
 be filled.
@@ -21,7 +21,7 @@ from pathlib import Path
 ROOT = Path(__file__).resolve().parent.parent
 WORDS = ROOT / "data" / "words"
 EXPECTED_DAYS = 40
-PER_DAY = 20
+PER_DAY = 30
 EXPECTED_WORDS = EXPECTED_DAYS * PER_DAY
 COLUMNS = ["korean", "romanization", "pronunciation_ar", "meaning_ar", "example_ko", "example_ar", "english", "example_en"]
 
@@ -149,8 +149,9 @@ def romanize(text):
 
 
 # Sound changes the generic rules do not model: n-insertion in compounds (큰일 [큰닐],
-# 웬일 [웬닐], 별일 [별릴]), ㅎ kept after ㄱ in a noun (RR rule 3-4, 식후), and loanwords
-# that keep ㄴ before ㄹ (다운로드, 원룸).
+# 웬일 [웬닐], 별일 [별릴], 신혼여행 [신혼녀행]), ㅎ kept after ㄱ/ㅂ in a noun (RR rule 3-4:
+# 식후, 급행), ㄺ/ㄼ before ㅎ or ㄱ (긁히다 [글키다], 밟히다 [발피다], 맑게 [말께]), and
+# loanwords that keep ㄴ/ㅂ before ㄹ (다운로드, 원룸, 업로드).
 EXCEPTIONS: dict[str, str] = {
     "큰일 나다": "keunnil nada",
     "웬일이야": "wenniriya",
@@ -158,6 +159,12 @@ EXCEPTIONS: dict[str, str] = {
     "식후": "sikhu",
     "다운로드하다": "daunrodeuhada",
     "원룸": "wonrum",
+    "신혼여행": "sinhonnyeohaeng",
+    "급행": "geuphaeng",
+    "긁히다": "geulkida",
+    "눈에 밟히다": "nune balpida",
+    "맑게 개다": "malge gaeda",
+    "업로드하다": "eoprodeuhada",
 }
 
 
