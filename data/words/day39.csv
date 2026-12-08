@@ -1,21 +1,31 @@
-korean,romanization,pronunciation_ar,meaning_ar,example_ko,example_ar
-어울리다,eoullida,أوولليدا,يليق ، يناسب,옷이 잘 어울려요.,الملابس تليق بك.
-믿다,mitda,ميتدا,يصدّق ، يثق,저는 친구를 믿어요.,أثق بصديقي.
-돕다,dopda,دوبدا,يساعد,친구를 도와요.,يساعد صديقه.
-비슷하다,biseutada,بيسعتادا,مشابه,우리는 비슷해요.,نحن متشابهون.
-바꾸다,bakkuda,باكّودا,يغيّر ، يبدّل,자리를 바꿔요.,يغيّر المقعد.
-맞다,matda,ماتدا,صحيح ، يطابق,답이 맞아요.,الإجابة صحيحة.
-잃다,ilta,إلتا,يفقد ، يضيّع,지갑을 잃었어요.,أضعت المحفظة.
-참다,chamda,تشامدا,يتحمّل ، يصبر,조금만 참아요.,تحمّل قليلًا فقط.
-틀리다,teullida,تعللليدا,يخطئ ، خاطئ,답이 틀렸어요.,الإجابة خاطئة.
-늘다,neulda,نعلدا,يزداد,친구가 늘었어요.,زاد عدد أصدقائي.
-줄다,julda,جولدا,يقلّ ، ينقص,체중이 줄었어요.,نقص وزني.
-모으다,moeuda,مواودا,يجمع,돈을 모아요.,يجمع المال.
-유명하다,yumyeonghada,يوميونغهادا,مشهور,그 식당은 유명해요.,ذلك المطعم مشهور.
-간단하다,gandanhada,كاندانهادا,بسيط ، سهل,방법이 간단해요.,الطريقة بسيطة.
-복잡하다,bokjapada,بوكجابادا,معقّد ، مزدحم,길이 복잡해요.,الطريق مزدحم.
-특별하다,teukbyeolhada,تيكبيولهادا,خاص ، مميّز,오늘은 특별해요.,اليوم مميز.
-안전하다,anjeonhada,أنجونهادا,آمن,이 길은 안전해요.,هذا الطريق آمن.
-위험하다,wiheomhada,ويهومهادا,خطير,여기는 위험해요.,هنا خطير.
-나누다,nanuda,نانودا,يقسم ، يتشارك,빵을 나눠요.,يتقاسم الخبز.
-결정하다,gyeoljeonghada,كيولجونغهادا,يقرّر,오늘 결정해요.,يقرّر اليوم.
+korean,romanization,pronunciation_ar,meaning_ar,example_ko,example_ar,english,example_en
+환경적인,hwangyeongjeogin,هوانكيونغجوكين,بيئي,그 회사는 친환경 관행을 통해 환경적인 영향을 최소화하는 데 전념하고 있다.,تلتزم الشركة بتقليل أثرها البيئي من خلال ممارسات صديقة للبيئة.,environmental,The company is committed to minimizing its environmental impact through green practices.
+"일치하는, 지속적인, 한결같은","ilchihaneun, jisokjeogin, hangyeolgateun",إيلتشيهانون، جيسوكجوكين، هانكيولكاتون,متّسق، مستمر، ثابت,지난 1년간 그녀의 한결같은 성과 덕분에 그녀는 승진했다.,أكسبها أداؤها الثابت على مدار العام الماضي ترقية.,consistent,Her consistent performance over the past year earned her a promotion.
+"누출, 누출량","nuchul, nuchullyang",نوتشول، نوتشولليانغ,تسرّب، كمية متسرّبة,기술자들이 주요 지하 파이프라인의 가스 누출을 신속하게 수리했다.,أصلح الفنيون بسرعة تسرّب الغاز في خط الأنابيب الرئيسي تحت الأرض.,leak,Technicians quickly repaired the gas leak in the main underground pipeline.
+단체,danche,دانتشي,منظّمة، جمعية,그녀는 지역 청소년 교육을 지원하는 비영리 단체에서 자원봉사를 한다.,تتطوّع في منظمة غير ربحية تدعم تعليم الشباب المحلي.,organization,She volunteers for a nonprofit organization that supports local youth education.
+계속해서,gyesokaeseo,كييسوكيسو,باستمرار,우리 연구 부서는 제품의 품질을 향상시키기 위해 계속해서 노력하고 있다.,يسعى قسم البحث لدينا باستمرار إلى تحسين جودة منتجاتنا.,continually,Our research department continually strives to improve the quality of our products.
+오염시키다(=pollution),oyeomsikida(=),أويومسيكيدا(=),يلوّث,공장에서 누출되는 화학 물질이 인근 식수 공급원을 오염시킬 수 있다.,قد تلوّث المواد الكيميائية المتسربة من المصنع إمدادات مياه الشرب المجاورة.,contaminate,Leaking chemicals from the plant could contaminate the nearby drinking water supply.
+재난,jaenan,جينان,كارثة,비상 대응팀은 어떤 자연재난에도 대처할 수 있도록 훈련되어 있다.,فريق الاستجابة للطوارئ مدرَّب على التعامل مع أي كارثة طبيعية.,disaster,The emergency response team is trained to handle any natural disaster.
+방출하다,bangchulhada,بانغتشولهادا,يُطلق، يصرّف,그 공장은 처리되지 않은 폐수를 강에 불법으로 방출하여 벌금을 부과받았다.,فُرضت غرامة على المصنع لتصريفه مياه الصرف غير المعالجة في النهر بشكل غير قانوني.,discharge,The factory was fined for illegally discharging untreated wastewater into the river.
+"자원, 자료","jawon, jaryo",جاوون، جاريو,مورد، مصدر,온라인 도서관은 교육 자료를 찾는 직원들에게 귀중한 자료이다.,تُعدّ المكتبة الإلكترونية موردًا قيّمًا للموظفين الباحثين عن مواد تدريبية.,resource,The online library is a valuable resource for employees seeking training materials.
+"유명한, 두드러진","yumyeonghan, dudeureojin",يوميونغهان، دودوروجين,مشهور، بارز,유명한 경제학자가 그 콘퍼런스에서 기조연설을 할 예정이다.,سيلقي خبير اقتصادي بارز الكلمة الرئيسية في المؤتمر.,prominent,A prominent economist will deliver the keynote speech at the conference.
+고갈시키다(depletion 고갈),gogalsikida( gogal),كوكالسيكيدا( كوكال),يستنزف,남획으로 인해 연안 해역의 어류 개체 수가 심각하게 고갈되었다.,أدّى الصيد الجائر إلى استنزاف أعداد الأسماك في المياه الساحلية بشكل حاد.,deplete,Overfishing has severely depleted the fish populations in the coastal waters.
+정화시키다,jeonghwasikida,جونغهواسيكيدا,ينقّي، يطهّر,새로운 정수 처리장은 식수를 정화하기 위해 첨단 기술을 사용한다.,تستخدم محطة المعالجة الجديدة تقنيات متقدمة لتنقية مياه الشرب.,purify,The new treatment plant uses advanced technology to purify drinking water.
+멸종 위기에 처한,myeoljong wigie cheohan,ميولجونغ ويكيي تشوهان,مهدَّد بالانقراض,환경 보호론자들은 열대 우림의 멸종 위기에 처한 종들을 보호하기 위해 노력하고 있다.,يعمل المدافعون عن البيئة على حماية الأنواع المهددة بالانقراض في الغابات الاستوائية المطيرة.,endangered,Conservationists are working to protect endangered species in the tropical rainforest.
+멸종,myeoljong,ميولجونغ,انقراض,서식지 상실로 인해 여러 토종 조류가 멸종 위기로 내몰렸다.,دفع فقدان الموائل عدة أنواع من الطيور المحلية نحو الانقراض.,extinction,Habitat loss has pushed several native bird species toward extinction.
+가뭄,gamum,كاموم,جفاف,장기간의 가뭄이 농업 지역 전역의 농작물에 심각한 피해를 입혔다.,ألحق جفاف طويل أضرارًا جسيمة بالمحاصيل في أنحاء المنطقة الزراعية.,drought,A prolonged drought has severely damaged crops across the agricultural region.
+"(고통,피해를)입히다, 가하다","(gotong,pihaereul)ipida, gahada",(كوتونغ،بيهيرول)إيبيدا، كاهادا,يُلحق (ألمًا أو ضررًا),갑작스러운 서리가 지역 과수원에 큰 피해를 입혔다.,ألحق الصقيع المفاجئ أضرارًا كبيرة ببساتين الفاكهة المحلية.,inflict,The sudden frost inflicted heavy damage on the local fruit orchards.
+"이동, 이주","idong, iju",إيدونغ، إيجو,هجرة، تنقّل,과학자들은 북극 조류의 계절별 이동 패턴을 연구하고 있다.,يدرس العلماء أنماط الهجرة الموسمية لطيور القطب الشمالي.,migration,Scientists are studying the seasonal migration patterns of Arctic birds.
+"생태, 자연환경","saengtae, jayeonhwangyeong",سينغتي، جايونهوانكيونغ,علم البيئة، البيئة الطبيعية,기름 유출 사고는 해양 생태에 파괴적인 영향을 미쳤다.,خلّف التسرب النفطي أثرًا مدمّرًا على البيئة البحرية.,ecology,The oil spill had a devastating effect on the marine ecology.
+"(동, 식물의)서식지","(dong, singmurui)seosikji",(دونغ، سينغموروي)سوسيكجي,موطن (الحيوانات والنباتات),삼림 벌채는 많은 야생 동물의 자연 서식지를 파괴한다.,تدمّر إزالة الغابات الموطن الطبيعي لكثير من الحيوانات البرية.,habitat,Deforestation destroys the natural habitat of many wild animals.
+피로,piro,بيرو,إرهاق، تعب,직원들은 며칠 연속으로 초과 근무를 한 후 심한 피로를 겪는 경우가 많다.,كثيرًا ما يعاني الموظفون من إرهاق شديد بعد العمل لساعات إضافية لعدة أيام متتالية.,fatigue,Employees often experience severe fatigue after working overtime for several consecutive days.
+건강 진단,geongang jindan,كونكانغ جيندان,فحص طبي,모든 정규직 직원은 매년 건강 진단을 예약해야 합니다.,يتعيّن على جميع الموظفين بدوام كامل حجز موعد لفحص طبي سنوي.,checkup,All full-time staff members are required to schedule an annual medical checkup.
+증상,jeungsang,جونغسانغ,عَرَض (مرضي),비정상적인 증상이 나타나면 즉시 의사와 상담하시기 바랍니다.,يُرجى استشارة الطبيب فورًا إذا لاحظت أي عَرَض غير طبيعي.,symtom,Please consult a doctor immediately if you notice any unusual symptom.
+내과의사,naegwauisa,نيكواويسا,طبيب باطني,사내 내과의사는 매주 화요일 오후에 진료 상담이 가능합니다.,سيكون طبيب الشركة متاحًا للاستشارات كل يوم ثلاثاء بعد الظهر.,physician,The company physician will be available for consultations every Tuesday afternoon.
+진단,jindan,جيندان,تشخيص,조기 진단은 완치 가능성을 크게 높일 수 있습니다.,يمكن للتشخيص المبكر أن يزيد فرص الشفاء التام بشكل كبير.,diagnosis,An early diagnosis can significantly improve the chances of a full recovery.
+"(약을)처방하다, 규정하다","(yageul)cheobanghada, gyujeonghada",(ياكول)تشوبانغهادا، كيوجونغهادا,يصف (دواءً)، يحدّد,의사는 통증을 줄이기 위해 더 강한 약을 처방하기로 결정했습니다.,قرّر الطبيب وصف دواء أقوى لتخفيف الألم.,prescribe,The doctor decided to prescribe a stronger medication to reduce the pain.
+"회복, 쾌유","hoebok, kwaeyu",هويبوك، كوييو,تعافٍ، شفاء,김 씨의 빠른 쾌유를 기원하며 복귀를 기다리고 있습니다.,نتمنى للسيد كيم الشفاء العاجل ونتطلع إلى عودته.,recovery,We wish Mr. Kim a speedy recovery and look forward to his return.
+"인정하다, 알아보다 (organize 조직하다)","injeonghada, araboda ( jojikada)",إينجونغهادا، أرابودا ( جوجيكادا),يعترف بـ، يتعرّف على,이사회는 올해 뛰어난 리더십을 보여준 직원들을 인정할 것입니다.,سيكرّم مجلس الإدارة الموظفين الذين أظهروا قيادة متميزة هذا العام.,recognize,The board will recognize employees who have demonstrated outstanding leadership this year.
+~에 가입하다,~e gaipada,~إي كايبادا,ينضمّ إلى,신입 사원들은 회사의 건강 및 웰니스 프로그램에 가입하도록 권장됩니다.,يُشجَّع الموظفون الجدد على الانضمام إلى برنامج الصحة والعافية في الشركة.,join,New hires are encouraged to join the company's health and wellness program.
+"종합적인, 포괄적인","jonghapjeogin, pogwaljeogin",جونغهابجوكين، بوكوالجوكين,شامل، متكامل,저희 기관은 모든 의료비를 보장하는 종합적인 보험 상품을 제공합니다.,تقدّم وكالتنا خطة تأمين شاملة تغطي جميع النفقات الطبية.,comprehensive,Our agency offers a comprehensive insurance plan that covers all medical expenses.
+"참여하다, 참가하다","chamyeohada, chamgahada",تشاميوهادا، تشامكاهادا,يشارك,200명 이상의 직원이 다음 달 자선 마라톤에 참가할 예정입니다.,سيشارك أكثر من مئتي موظف في الماراثون الخيري الشهر المقبل.,participate,Over two hundred employees will participate in the charity marathon next month.

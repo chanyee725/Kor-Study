@@ -1,21 +1,31 @@
-korean,romanization,pronunciation_ar,meaning_ar,example_ko,example_ar
-그리고,geurigo,كعريغو,و ، وبعد ذلك,그리고 한국어를 배워요.,وأتعلم الكورية.
-하지만,hajiman,هاجيمان,لكن,하지만 괜찮아요.,لكن لا بأس.
-그래서,geuraeseo,كعرايسو,لذلك,그래서 늦었어요.,لذلك تأخرت.
-그러면,geureomyeon,كعروميون,إذن ، في هذه الحالة,그러면 같이 가요.,إذن لنذهب معًا.
-그런데,geureonde,كعروندي,لكن ، بالمناسبة,그런데 지금 몇 시예요?,بالمناسبة ، كم الساعة الآن؟
-또는,ttoneun,تّونعن,أو,커피 또는 차 주세요.,قهوة أو شاي من فضلك.
-물론,mullon,مولّون,بالطبع,물론이에요.,بالطبع.
-사실,sasil,ساسيل,في الحقيقة,사실 몰랐어요.,في الحقيقة لم أكن أعرف.
-그러나,geureona,كعرونا,لكن (رسمي),그러나 어렵지 않아요.,لكنه ليس صعبًا.
-그래도,geuraedo,كعرايدو,ومع ذلك,그래도 가고 싶어요.,ومع ذلك أريد الذهاب.
-그러니까,geureonikka,كعرونيكّا,لذا ، ولهذا,그러니까 조심하세요.,لذا احذر.
-그렇지만,geureochiman,كعروتشيمان,لكن ، مع ذلك,그렇지만 재미있어요.,لكنه ممتع.
-혹은,hogeun,هوغعن,أو (رسمي),오늘 혹은 내일 와요.,يأتي اليوم أو غدًا.
-아니면,animyeon,أنيميون,أو إن لم يكن,밥 아니면 빵이에요.,أرز أو خبز.
-만약,manyak,مانياك,إذا ، لو,만약 비가 오면 어때요?,ماذا لو أمطرت؟
-특히,teuki,تعكي,خصوصًا,특히 김치가 좋아요.,خصوصًا أحب الكيمتشي.
-왜냐하면,waenyahamyeon,وينياهاميون,لأن,왜냐하면 바빠요.,لأنني مشغول.
-그러므로,geureomeuro,كعروميرو,لذلك ، وعليه,그러므로 공부해야 해요.,لذلك يجب أن أدرس.
-따라서,ttaraseo,تّاراسو,وبالتالي,따라서 결과가 달라요.,وبالتالي النتيجة مختلفة.
-예를 들어,yereul deureo,يرعل دعرو,على سبيل المثال,예를 들어 사과예요.,على سبيل المثال التفاح.
+korean,romanization,pronunciation_ar,meaning_ar,example_ko,example_ar,english,example_en
+"(집 등이)비어 있는, 사람이 살지 않는 (occupy 차지하다, 점유하다)","(jip deungi)bieo inneun, sarami salji anneun ( chajihada, jeomyuhada)",(جيب دونغي)بيو إيننون، سارامي سالجي أننون ( تشاجيهادا، جوميوهادا),شاغر، غير مسكون,3층의 여러 호실은 지난겨울부터 계속 비어 있는 상태다.,ظلّت عدة وحدات في الطابق الثالث شاغرة منذ الشتاء الماضي.,unoccupied,Several units on the third floor have remained unoccupied since last winter.
+"수리, 개조","suri, gaejo",سوري، كيجو,ترميم، تجديد,그 호텔은 대대적인 로비 개조 공사 기간 동안 3개월간 문을 닫을 것이다.,سيُغلق الفندق لمدة ثلاثة أشهر خلال أعمال التجديد الشاملة للردهة.,renovation,The hotel will close for three months during its extensive lobby renovation.
+"적당한, 적합한(appropriately 적합하게)","jeokdanghan, jeokapan( jeokapage)",جوكدانغهان، جوكابان( جوكاباكي),مناسب، ملائم,연례 고객 회의에 참석할 때는 적합한 비즈니스 복장을 착용해 주세요.,يُرجى ارتداء ملابس عمل مناسبة عند حضور الاجتماع السنوي مع العملاء.,appropriate,Please wear appropriate business attire when attending the annual client meeting.
+"연기하다, ~을 뒤로 미루다","yeongihada, ~eul dwiro miruda",يونكيهادا، ~أول دويرو ميرودا,يؤجّل، يؤخّر,악천후로 인해 그 항공사는 오전 출발편 여러 건을 연기해야 했다.,أجبرت الأحوال الجوية القاسية شركة الطيران على تأجيل عدة رحلات صباحية.,delay,Severe weather conditions forced the airline to delay several morning departures.
+"지역 사회, 공동체","jiyeok sahoe, gongdongche",جييوك ساهوي، كونغدونغتشي,مجتمع محلي، جماعة,그 지역 기업은 다양한 지역 사회 지원 프로그램을 후원하기 위해 기금을 기부했다.,تبرّعت الشركة المحلية بأموال لدعم برامج متنوعة لخدمة المجتمع المحلي.,community,The local company donated funds to support various community outreach programs.
+"건설, 건축","geonseol, geonchuk",كونسول، كونتشوك,بناء، إنشاء,역 근처의 도로 건설 공사는 다음 주 금요일까지 끝날 것으로 예상된다.,من المتوقع أن تنتهي أعمال بناء الطريق قرب المحطة بحلول يوم الجمعة المقبل.,construction,Road construction near the station is expected to finish by next Friday.
+수리하다,surihada,سوريهادا,يصلح,자격을 갖춘 기술자가 고장 난 프린터를 수리하기 위해 내일 아침에 도착할 것이다.,سيصل فني معتمد صباح الغد لإصلاح الطابعة المعطلة.,repair,A certified technician will arrive tomorrow morning to repair the broken printer.
+현재,hyeonjae,هيونجي,حاليًّا,박 씨는 현재 재무팀과 함께 분기별 예산을 검토하고 있다.,تراجع السيدة بارك حاليًا الميزانية الفصلية مع فريق المالية.,currently,Ms. Park is currently reviewing the quarterly budget with the finance team.
+정기적으로,jeonggijeogeuro,جونغكيجوكورو,بانتظام,모든 배송 차량은 운전자의 안전을 보장하기 위해 정기적으로 점검받아야 한다.,يجب فحص جميع مركبات التوصيل بانتظام لضمان سلامة السائقين.,regularly,All delivery vehicles must be inspected regularly to ensure driver safety.
+"배열하다, 정돈하다","baeyeolhada, jeongdonhada",بييولهادا، جونغدونهادا,يرتّب، ينظّم,제품 안내 책자들을 앞쪽 안내 데스크 위에 깔끔하게 배열해 주세요.,يُرجى ترتيب كتيّبات المنتجات بشكل منظّم على مكتب الاستقبال الأمامي.,arrange,Please arrange the product brochures neatly on the front reception desk.
+"장소, 위치","jangso, wichi",جانغسو، ويتشي,مكان، موقع,그 호텔의 중심가 위치는 출장객들에게 이상적이다.,يجعل الموقع المركزي للفندق منه مكانًا مثاليًا لمسافري الأعمال.,location,The central location of the hotel makes it ideal for business travelers.
+"복구하다, 회복시키다 (recovery 회복, recover되찾다, 회복하다)","bokguhada, hoeboksikida ( hoebok, doechatda, hoebokada)",بوككوهادا، هويبوكسيكيدا ( هويبوك، دويتشاتدا، هويبوكادا),يُرمّم، يستعيد,작업반은 피해를 입은 사무실 건물에 전력을 복구하기 위해 밤새 작업했다.,عملت الطواقم طوال الليل لإعادة التيار الكهربائي إلى مبنى المكاتب المتضرر.,restore,Crews worked overnight to restore electrical power to the affected office building.
+"현재 (present, current현재의) (latest, recent, up to date 최근의)","hyeonjae (, hyeonjaeui) (, , choegeunui)",هيونجي (، هيونجيوي) (، ، تشويكونوي),حاليًّا,마케팅 이사는 현재 싱가포르에서 열리는 무역 콘퍼런스에 참석 중이다.,يحضر مدير التسويق حاليًا مؤتمرًا تجاريًا في سنغافورة.,presently,The marketing director is presently attending a trade conference in Singapore.
+많은,maneun,مانون,كثير، عديد,그 지원자는 경영대학원을 졸업한 후 수많은 일자리 제안을 받았다.,تلقّى المتقدم عروض عمل عديدة بعد تخرّجه من كلية إدارة الأعمال.,numerous,The applicant received numerous job offers after graduating from business school.
+"그만두다; 버리다(abondonment 버림, 포기)","geumanduda; beorida( beorim, pogi)",كوماندودا؛ بوريدا( بوريم، بوكي),يتخلّى عن؛ يهجر,경영진은 비용 상승으로 인해 그 구식 소프트웨어 프로젝트를 그만두기로 결정했다.,قررت الإدارة التخلي عن مشروع البرنامج القديم بسبب ارتفاع التكاليف.,abandon,Management decided to abandon the outdated software project due to rising costs.
+"계약자, 도급업자","gyeyakja, dogeubeopja",كييياكجا، دوكوبوبجا,مقاول، متعاقد,우리는 사무실 확장 공사를 감독할 경험 많은 도급업자를 고용했다.,وظّفنا مقاولًا ذا خبرة للإشراف على مشروع توسعة المكتب.,contractor,We hired an experienced contractor to oversee the office expansion project.
+개발하다,gaebalhada,كيبالهادا,يطوّر,연구팀은 더 빠른 모바일 결제 애플리케이션을 개발할 계획이다.,يخطط فريق البحث لتطوير تطبيق أسرع للدفع عبر الهاتف المحمول.,develop,The research team plans to develop a faster mobile payment application.
+"유지하다, 관리하다","yujihada, gwallihada",يوجيهادا، كوالليهادا,يحافظ على، يصون,정기적인 유지 보수는 건물 전체의 높은 공기 질을 유지하는 데 도움이 된다.,تساعد الصيانة الدورية على الحفاظ على جودة هواء عالية في أنحاء المبنى كله.,maintain,Regular maintenance helps maintain high air quality throughout the entire building.
+"빽빽이, 밀집하여","ppaekppaegi, miljipayeo",بيكبيكي، ميلجيبايو,بكثافة، بشكل متكتّل,많은 기술 스타트업들이 이 인구가 밀집된 상업 지구에 위치해 있다.,تقع كثير من الشركات التقنية الناشئة في هذا الحي التجاري المكتظ بالسكان.,densely,Many tech startups are located in this densely populated commercial district.
+"준비하다, 채비를 갖추다","junbihada, chaebireul gatchuda",جونبيهادا، تشيبيرول كاتتشودا,يُحضّر، يستعدّ,보조 직원들은 내일을 위한 발표 자료를 준비하는 데 추가 시간이 필요하다.,يحتاج المساعدون إلى وقت إضافي لتحضير مواد العرض التقديمي للغد.,prepare,The assistants need extra time to prepare the presentation materials for tomorrow.
+"결국, 마침내","gyeolguk, machimnae",كيولكوك، ماتشيمني,في النهاية، أخيرًا,수개월간의 협상 끝에 양사는 마침내 유통 계약에 서명했다.,بعد أشهر من المفاوضات، وقّعت الشركتان أخيرًا اتفاقية التوزيع.,finally,"After months of negotiation, both companies finally signed the distribution agreement."
+"지역, 지구","jiyeok, jigu",جييوك، جيكو,منطقة، حيّ,새 지점은 금융 지구의 중심부에 문을 열었다.,افتُتح الفرع الجديد في قلب الحي المالي.,district,The new branch opened in the heart of the financial district.
+재개발,jaegaebal,جيكيبال,إعادة تطوير,시의회는 해안가 지역에 대한 대규모 도시 재개발 계획을 승인했다.,وافق مجلس المدينة على خطة كبرى لإعادة تطوير الواجهة البحرية.,renewal,The city council approved a major urban renewal plan for the waterfront.
+의무적인,uimujeogin,أويموجوكين,إلزامي,연례 직장 안전 세미나 참석은 모든 직원에게 의무적이다.,حضور الندوة السنوية للسلامة في مكان العمل إلزامي لجميع الموظفين.,compulsory,Attendance at the annual workplace safety seminar is compulsory for all staff.
+"방해하다, 해치다","banghaehada, haechida",بانغهيهادا، هيتشيدا,يتدخّل، يعرقل,밖의 시끄러운 공사 소음이 우리의 오후 화상 회의를 방해할 수도 있다.,قد تعرقل ضوضاء البناء العالية في الخارج مؤتمرنا المرئي بعد الظهر.,interfere,Loud construction noise outside may interfere with our afternoon video conference.
+"이전, 재배치","ijeon, jaebaechi",إيجون، جيبيتشي,نقل، إعادة توزيع,그 회사는 사무실 이전으로 영향을 받은 직원들에게 재정적 지원을 제공했다.,قدّمت الشركة مساعدة مالية للموظفين المتأثرين بنقل المكتب.,relocation,The company offered financial assistance to employees affected by the office relocation.
+"완전히, 전적으로","wanjeonhi, jeonjeogeuro",وانجونهي، جونجوكورو,كليًّا، تمامًا,새롭게 개조된 구내식당은 이전 모습과 완전히 달라 보인다.,يبدو المقصف الذي جُدّد حديثًا مختلفًا تمامًا عمّا كان عليه من قبل.,totally,The newly renovated cafeteria looks totally different from how it looked before.
+"실제로, 사실은","siljero, sasireun",سيلجيرو، ساسيرون,في الواقع، حقيقةً,배송비는 우리가 원래 예상했던 것보다 실제로 더 낮았다.,كانت تكلفة الشحن في الواقع أقل مما قدّرناه في البداية.,actually,The shipping cost was actually lower than we had originally estimated.
+건축가,geonchukga,كونتشوككا,مهندس معماري,유명한 건축가가 새로운 기업 본사를 설계하도록 의뢰받았다.,كُلّف مهندس معماري مشهور بتصميم المقر الرئيسي الجديد للشركة.,architect,A renowned architect was commissioned to design the new corporate headquarters.
+"확장하다, 확대하다","hwakjanghada, hwakdaehada",هواكجانغهادا، هواكديهادا,يوسّع، يكبّر,우리는 더 많은 방문 고객을 수용하기 위해 주차장을 확장할 계획이다.,نخطط لتوسيع موقف السيارات لاستيعاب مزيد من العملاء الزائرين.,enlarge,We plan to enlarge the parking lot to accommodate more visiting customers.

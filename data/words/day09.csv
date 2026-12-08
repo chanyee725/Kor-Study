@@ -1,21 +1,32 @@
-korean,romanization,pronunciation_ar,meaning_ar,example_ko,example_ar
-물,mul,مول,ماء,물 주세요.,أعطني ماء.
-과일,gwail,كوايل,فاكهة,과일을 좋아해요.,أحب الفاكهة.
-사과,sagwa,ساكوا,تفاحة,사과가 맛있어요.,التفاح لذيذ.
-포도,podo,بودو,عنب,포도를 먹어요.,آكل العنب.
-바나나,banana,بانانا,موز,바나나 두 개 주세요.,أعطني موزتين.
-딸기,ttalgi,تالكي,فراولة,딸기가 달아요.,الفراولة حلوة.
-수박,subak,سوباك,بطيخ,수박을 먹어요.,آكل البطيخ.
-귤,gyul,كيول,يوسفي ، ماندرين,귤이 시어요.,اليوسفي حامض.
-우유,uyu,أويو,حليب,우유를 마셔요.,أشرب الحليب.
-커피,keopi,كوبي,قهوة,커피 한 잔 주세요.,أعطني فنجان قهوة.
-차,cha,تشا,شاي,차를 마셔요.,أشرب الشاي.
-주스,juseu,جوسع,عصير,주스 주세요.,أعطني عصيرا.
-맥주,maekju,ميكجو,بيرة,맥주를 마셔요.,أشرب البيرة.
-고기,gogi,كوكي,لحم,고기를 구워요.,أشوي اللحم.
-소고기,sogogi,سوكوكي,لحم البقر,소고기를 좋아해요.,أحب لحم البقر.
-돼지고기,dwaejigogi,دويجيكوكي,لحم الخنزير,돼지고기를 먹어요.,آكل لحم الخنزير.
-생선,saengseon,سينغسون,سمك (للأكل),생선을 구워요.,أشوي السمك.
-채소,chaeso,تشيسو,خضروات,채소를 많이 먹어요.,آكل خضروات كثيرة.
-감자,gamja,كامجا,بطاطس,감자를 삶아요.,أسلق البطاطس.
-당근,danggeun,دانغكعن,جزر,당근이 달아요.,الجزر حلو.
+korean,romanization,pronunciation_ar,meaning_ar,example_ko,example_ar,english,example_en
+"항상, 일관되게","hangsang, ilgwandoege",هانغسانغ، إيلكواندويكي,دائمًا، باستمرار,박 씨는 올해 모든 판매 목표를 항상 달성했습니다.,حقّقت السيدة بارك جميع أهداف مبيعاتها باستمرار هذا العام.,consistently,Ms. Park has consistently met all of her sales targets this year.
+"수요, 요구하다","suyo, yoguhada",سويو، يوكوهادا,طلب، يطالب,전기차에 대한 높은 수요가 공장의 생산량을 증가시켰습니다.,أدّى الطلب المرتفع على السيارات الكهربائية إلى زيادة الإنتاج في المصنع.,demand,High demand for electric vehicles has boosted production at the plant.
+전력을 다하다,jeollyeogeul dahada,جولليوكول داهادا,يبذل قصارى جهده,저희는 귀하의 문제를 신속히 해결하기 위해 전력을 다하겠습니다.,سنبذل قصارى جهدنا لحلّ مشكلتك على وجه السرعة.,do one's utmost,We will do our utmost to resolve your issue promptly.
+"확장하다, 확대하다","hwakjanghada, hwakdaehada",هواكجانغهادا، هواكديهادا,يوسّع، يمدّد,그 회사는 내년에 동남아시아로 사업을 확장할 계획입니다.,تخطّط الشركة لتوسيع أعمالها إلى جنوب شرق آسيا العام المقبل.,expand,The company plans to expand its operations into Southeast Asia next year.
+"고급의; 진보한, 앞선","gogeubui; jinbohan, apseon",كوكوبوي؛ جينبوهان، أبسون,متقدّم المستوى؛ متطوّر,이 교육 프로그램은 고급 컴퓨터 기술을 가진 직원들을 위해 설계되었습니다.,صُمِّم هذا البرنامج التدريبي للموظفين ذوي المهارات الحاسوبية المتقدّمة.,advanced,This training program is designed for employees with advanced computer skills.
+"연기하다, 뒤로 미루다","yeongihada, dwiro miruda",يونكيهادا، دويرو ميرودا,يؤجّل,심한 폭풍으로 인해 금요일 야외 행사를 연기해야 합니다.,بسبب العاصفة الشديدة، علينا تأجيل الفعالية الخارجية المقرَّرة يوم الجمعة.,postpone,"Due to the heavy storm, we must postpone Friday's outdoor event."
+"추가의, 부가적인","chugaui, bugajeogin",تشوكاوي، بوكاجوكين,إضافي,추가 정보가 필요하시면 저희 지원 데스크로 연락해 주시기 바랍니다.,يُرجى التواصل مع مكتب الدعم لدينا إذا احتجتم إلى أي معلومات إضافية.,additional,Please contact our support desk if you require any additional information.
+고맙게 생각하다; 높이 평가하다; 감상하다,gomapge saenggakada; nopi pyeonggahada; gamsanghada,كومابكي سينغكاكادا؛ نوبي بيونغكاهادا؛ كامسانغهادا,يقدّر بامتنان؛ يثمّن؛ يتذوّق (فنًّا),온라인 시스템을 업그레이드하는 동안 기다려 주셔서 진심으로 감사드립니다.,نقدّر صبركم بصدق أثناء تحديث نظامنا الإلكتروني.,appreciate,We truly appreciate your patience while we upgrade our online system.
+"설명; 드러냄, 시연","seolmyeong; deureonaem, siyeon",سولميونغ؛ دورونيم، سييون,شرح؛ إظهار، عرض توضيحي,기술자가 새 소프트웨어의 실시간 시연을 보여주었습니다.,قدّم الفنّي عرضًا توضيحيًا مباشرًا للبرنامج الجديد.,demonstration,The technician gave a live demonstration of the new software.
+"사다, 구입하다","sada, guipada",سادا، كويبادا,يشتري,고객들은 5월 말까지 온라인으로 할인된 티켓을 구입할 수 있습니다.,يمكن للعملاء شراء تذاكر مخفَّضة عبر الإنترنت حتى نهاية شهر مايو.,buy,Customers can buy discounted tickets online until the end of May.
+조사하다,josahada,جوساهادا,يفحص، يدرس,감사관이 3분기의 모든 경비 보고서를 조사할 것입니다.,سيفحص المدقّق جميع تقارير المصروفات الخاصة بالربع الثالث.,examine,The auditor will examine all expense reports from the third quarter.
+"효과적인; (법률 등이)발표되는, 시행되는","hyogwajeogin; (beomnyul deungi)balpyodoeneun, sihaengdoeneun",هيوكواجوكين؛ (بومنيول دونغي)بالبيودوينون، سيهينغدوينون,فعّال؛ ساري المفعول (قانون),새로운 주차 정책은 다음 달 1일부터 시행될 것입니다.,ستصبح سياسة الوقوف الجديدة سارية المفعول اعتبارًا من الأول من الشهر المقبل.,effective,The new parking policy will become effective on the first of next month.
+좋아하다,joahada,جواهادا,يحبّ,많은 직원들이 출퇴근 시간을 절약해주기 때문에 원격 근무를 좋아합니다.,يحبّ كثير من الموظفين العمل عن بُعد لأنه يوفّر وقت التنقّل.,like,Many employees like working remotely because it saves commuting time.
+특히,teuki,توكي,خصوصًا,그 호텔은 특히 주요 학회 기간 동안 출장객들에게 인기가 많습니다.,الفندق محبوب لدى المسافرين بغرض العمل، خصوصًا خلال المؤتمرات الكبرى.,especially,"The hotel is popular with business travelers, especially during major conferences."
+"면밀히, 엄밀히","myeonmilhi, eommilhi",ميونميلهي، أومميلهي,عن كثب، بدقة,관리자는 적시 완료를 보장하기 위해 프로젝트를 면밀히 주시할 것입니다.,سيتابع المدير المشروع عن كثب لضمان إنجازه في الوقت المحدَّد.,closely,The manager will closely monitor the project to ensure timely completion.
+"예약하다, 지정하다; 보존하다","yeyakada, jijeonghada; bojonhada",ييياكادا، جيجونغهادا؛ بوجونهادا,يحجز، يخصّص؛ يحفظ,최소 이틀 전에 회의실을 예약하셔야 합니다.,ينبغي لك حجز قاعة الاجتماعات قبل يومين على الأقل.,reserve,You should reserve a conference room at least two days in advance.
+"협력하다, 협동하다","hyeomnyeokada, hyeopdonghada",هيومنيوكادا، هيوبدونغهادا,يتعاون,모든 부서는 촉박한 마감일을 맞추기 위해 긴밀히 협력해야 합니다.,يجب على جميع الأقسام أن تتعاون تعاونًا وثيقًا للالتزام بالموعد النهائي الضيّق.,cooperate,All departments must cooperate closely to meet the tight deadline.
+"매우, 대단히, 아주","maeu, daedanhi, aju",ميو، ديدانهي، أجو,جدًّا، للغاية,기조연설자는 세미나에서 매우 고무적인 발표를 했습니다.,ألقى المتحدّث الرئيسي عرضًا ملهمًا للغاية في الندوة.,very,The keynote speaker delivered a very inspiring presentation at the seminar.
+연속적인,yeonsokjeogin,يونسوكجوكين,متتالٍ,우리 지점은 3개월 연속으로 기록적인 매출을 달성했습니다.,حقّق فرعنا مبيعات قياسية لثلاثة أشهر متتالية.,consecutive,Our branch has achieved record sales for three consecutive months.
+"예상, 기대","yesang, gidae",ييسانغ، كيدي,توقّع، أمل,신제품 출시는 첫 주에 모두의 기대를 뛰어넘었습니다.,فاق إطلاق المنتج الجديد توقّعات الجميع في أسبوعه الأول.,expectation,The new product launch exceeded everyone's expectations in the first week.
+"공표하다; 광고하다, 선전하다","gongpyohada; gwanggohada, seonjeonhada",كونغبيوهادا؛ كوانغكوهادا، سونجونهادا,يعلن؛ يروّج، يدعو له,대행사는 지역 라디오 광고를 통해 성대한 개장을 홍보할 것입니다.,ستروّج الوكالة لحفل الافتتاح الكبير عبر الإعلانات في الإذاعة المحلية.,publicize,The agency will publicize the grand opening through local radio ads.
+"높이다, 올리다; (의문을)제기하다","nopida, ollida; (uimuneul)jegihada",نوبيدا، أولليدا؛ (أويمونول)جيكيهادا,يرفع، يزيد؛ يطرح (سؤالًا),여러 이사진이 제안된 예산 삭감에 대해 우려를 제기했습니다.,طرح عدد من أعضاء مجلس الإدارة مخاوفهم بشأن التخفيضات المقترحة في الميزانية.,raise,Several board members raised concerns about the proposed budget cuts.
+"극도로, 대단히","geukdoro, daedanhi",كوكدورو، ديدانهي,إلى أقصى حد، للغاية,모든 고객 파일을 매일 백업하는 것은 대단히 중요합니다.,من المهمّ للغاية نسخ جميع ملفات العملاء احتياطيًا يوميًا.,extremely,It is extremely important to back up all client files daily.
+"~에 영향을 미치다, 불리하게 작용하다","~e yeonghyangeul michida, bullihage jagyonghada",~إي يونغهيانغول ميتشيدا، بولليهاكي جاكيونغهادا,يؤثّر في، يؤثّر سلبًا,최근의 공급 부족은 저희 배송 일정에 영향을 미칠 가능성이 높습니다.,من المرجَّح أن يؤثّر النقص الأخير في الإمدادات في جدول التسليم لدينا.,affect,The recent supply shortage will likely affect our delivery schedule.
+"목표, 목표로 삼다","mokpyo, mokpyoro samda",موكبيو، موكبيورو سامدا,هدف، يستهدف,저희의 최신 광고 캠페인은 도시 지역의 젊은 직장인들을 목표로 삼고 있습니다.,تستهدف حملتنا الإعلانية الأخيرة الشباب العاملين في المناطق الحضرية.,target,Our latest advertising campaign targets young professionals in urban areas.
+"운동, 캠페인","undong, kaempein",أوندونغ، كيمبيين,حملة,자선 단체는 지역 사회 복지관을 지원하기 위한 모금 캠페인을 시작했습니다.,أطلقت الجمعية الخيرية حملة لجمع التبرعات دعمًا لمراكز المجتمع المحلية.,campaign,The charity launched a fundraising campaign to support local community centers.
+"개연성이 높은, 유망한","gaeyeonseongi nopeun, yumanghan",كييونسونغي نوبون، يومانغهان,مرجَّح، واعد,항구 혼잡으로 인해 배송 지연이 발생할 개연성이 높아 보입니다.,يبدو تأخّر الشحنة مرجَّحًا بسبب الازدحام في الميناء.,probable,A delay in the shipment seems probable due to port congestion.
+"집중시키다, 집중하다","jipjungsikida, jipjunghada",جيبجونغسيكيدا، جيبجونغهادا,يركّز,이번 분기에 저희는 고객 유지율을 높이는 데 집중할 것입니다.,سنركّز في هذا الربع على تحسين معدّلات الاحتفاظ بالعملاء.,focus,"This quarter, we will focus on improving customer retention rates."
+"계절의, 계절적인","gyejeorui, gyejeoljeogin",كييجوروي، كييجولجوكين,موسمي,리조트는 바쁜 여름철 동안 추가적인 계절 근로자를 고용합니다.,يوظّف المنتجع عمّالًا موسميّين إضافيين خلال أشهر الصيف المزدحمة.,seasonal,The resort hires additional seasonal workers during the busy summer months.
+"영향, 충격","yeonghyang, chunggyeok",يونغهيانغ، تشونغكيوك,تأثير، صدمة,새로운 세법은 중소기업에 상당한 영향을 미쳤습니다.,كان لقانون الضرائب الجديد تأثير كبير على الشركات الصغيرة والمتوسطة.,impact,The new tax law had a significant impact on small businesses.
+비교,bigyo,بيكيو,مقارنة,두 모델의 나란한 비교는 몇 가지 주요 차이점을 부각합니다.,تُبرز المقارنة جنبًا إلى جنب بين الطرازين عدة اختلافات رئيسية.,comparison,A side-by-side comparison of the two models highlights several key differences.

@@ -1,21 +1,32 @@
-korean,romanization,pronunciation_ar,meaning_ar,example_ko,example_ar
-책,chaek,تشيك,كتاب,책을 읽어요.,أقرأ كتابًا.
-공부,gongbu,كونغبو,الدراسة,공부를 해요.,أدرس.
-수업,sueop,سوأوب,الدرس، الحصة,수업이 재미있어요.,الحصة ممتعة.
-숙제,sukje,سوكجي,الواجب المنزلي,숙제가 많아요.,الواجبات كثيرة.
-시험,siheom,سيهوم,الامتحان,내일 시험이 있어요.,لدي امتحان غدًا.
-공책,gongchaek,كونغتشيك,دفتر,공책에 써요.,أكتب في الدفتر.
-연필,yeonpil,يونبيل,قلم رصاص,연필이 있어요.,لدي قلم رصاص.
-교실,gyosil,كيوسيل,الفصل الدراسي,교실이 커요.,الفصل كبير.
-대학교,daehakgyo,دايهاكيو,الجامعة,대학교에 다녀요.,أدرس في الجامعة.
-학년,hangnyeon,هانغنيون,السنة الدراسية,일 학년이에요.,أنا في السنة الأولى.
-질문,jilmun,جيلمون,سؤال,질문이 있어요.,لدي سؤال.
-대답,daedap,دايداب,إجابة,대답을 해요.,أجيب.
-문제,munje,مونجي,مشكلة، سؤال امتحان,문제가 어려워요.,السؤال صعب.
-단어,daneo,دانو,كلمة (مفردة),단어를 외워요.,أحفظ الكلمات.
-문장,munjang,مونجانغ,جملة,문장을 써요.,أكتب جملة.
-방학,banghak,بانغاك,عطلة مدرسية,방학이에요.,إنها العطلة المدرسية.
-졸업,joreop,جورأوب,التخرج,졸업이 가까워요.,التخرج قريب.
-입학,ipak,ايباك,الالتحاق بالمدرسة,입학을 축하해요.,مبروك الالتحاق.
-교과서,gyogwaseo,كيوغواسو,الكتاب المدرسي,교과서를 가져와요.,أحضر الكتاب المدرسي.
-배우다,baeuda,بايودا,يتعلم,한국어를 배워요.,أتعلم الكورية.
+korean,romanization,pronunciation_ar,meaning_ar,example_ko,example_ar,english,example_en
+"(서류에)기입하다, 적어 넣다","(seoryue)giipada, jeogeo neota",(سوريوي)كييبادا، جوكو نوتا,يملأ (استمارة)، يكتب البيانات,검사대에 다가가기 전에 이 세관 신고서 양식을 기입해 주세요.,يُرجى ملء استمارة التصريح الجمركي هذه قبل التوجّه إلى منصّة التفتيش.,fill out/in,Please fill out this customs declaration form before approaching the inspection counter.
+세관,segwan,سيكوان,الجمارك,국제선 여행객들은 위탁 수하물을 찾은 후 세관을 통과해야 한다.,يجب على المسافرين الدوليين المرور عبر الجمارك بعد استلام أمتعتهم المشحونة.,customs,International travelers must pass through customs after collecting their checked baggage.
+떨어져서,tteoreojyeoseo,توروجيوسو,بعيدًا,회의 장소는 중앙 기차역에서 불과 5분 거리에 떨어져 위치해 있다.,يقع مكان انعقاد المؤتمر على بُعد خمس دقائق فقط من محطة القطار الرئيسية.,away,The conference venue is located just five minutes away from the main train station.
+"멋진, 극적인; 급격한","meotjin, geukjeogin; geupgyeokan",موتجين، كوكجوكين؛ كوبكيوكان,رائع، مثير؛ مفاجئ وحادّ,그 해안 고속도로는 여행객들에게 바다와 절벽의 멋진 전망을 제공한다.,يتيح الطريق السريع الساحلي للمسافرين إطلالة رائعة على المحيط والمنحدرات.,dramatic,The coastal highway offers travelers a dramatic view of the ocean and cliffs.
+"환대, 친절","hwandae, chinjeol",هواندي، تشينجول,ضيافة، كرم,그 리조트 직원들은 외국인 투숙객들에 대한 따뜻한 환대로 널리 알려져 있다.,يشتهر موظفو المنتجع على نطاق واسع بكرم ضيافتهم تجاه النزلاء الأجانب.,hospitality,The resort staff is widely known for their warm hospitality toward international guests.
+"빠지다, 탐닉하다","ppajida, tamnikada",باجيدا، تامنيكادا,ينغمس، يستمتع بإفراط,투숙객들은 주말 체류 기간 동안 다양한 스파 트리트먼트에 푹 빠질 수 있다.,يمكن للنزلاء الاستمتاع بمجموعة متنوّعة من علاجات السبا خلال إقامتهم في عطلة نهاية الأسبوع.,indulge,Guests can indulge in a variety of spa treatments during their weekend stay.
+"가까움, 근접함","gakkaum, geunjeopam",كاكاوم، كونجوبام,قُرب,많은 출장객들이 공항과의 근접성 때문에 이 호텔을 선택한다.,يختار كثير من المسافرين بغرض العمل هذا الفندق لقربه من المطار.,proximity,Many business travelers choose this hotel because of its proximity to the airport.
+(집합적)좌석 설비; 좌석 배열,(jipapjeok)jwaseok seolbi; jwaseok baeyeol,(جيبابجوك)جواسوك سولبي؛ جواسوك بييول,المقاعد؛ ترتيب الجلوس,새롭게 설계된 객실은 장거리 국제선 비행을 위해 더 넓은 좌석 설비를 갖추고 있다.,تتميّز المقصورة المصمَّمة حديثًا بمقاعد أكثر رحابة للرحلات الدولية الطويلة.,seating,The newly designed cabin features more spacious seating for long-haul international flights.
+무제한의,mujehanui,موجيهانوي,غير محدود,그 시티 패스는 관광객들에게 시내버스와 지하철을 무제한으로 이용할 수 있는 혜택을 제공한다.,تمنح بطاقة المدينة السيّاح استخدامًا غير محدود للحافلات العامة ومترو الأنفاق.,unlimited,The city pass provides tourists with unlimited access to public buses and subways.
+"제안, 계획","jean, gyehoek",جيان، كييهويك,اقتراح، خطة,마케팅 팀은 신제품 출시를 위한 상세한 제안서를 제출했다.,قدّم فريق التسويق خطة مفصّلة لإطلاق المنتج الجديد.,proposal,The marketing team submitted a detailed proposal for the new product launch.
+"동맹, 제휴","dongmaeng, jehyu",دونغمينغ، جيهيو,تحالف، شراكة,두 회사는 아시아 시장으로 진출하기 위해 전략적 제휴를 맺었다.,أقامت الشركتان تحالفًا استراتيجيًا للتوسّع في السوق الآسيوية.,alliance,Both companies formed a strategic alliance to expand into the Asian market.
+계약 조건,gyeyak jogeon,كييياك جوكون,شرط تعاقدي,계약서의 조건에 따라 대금은 30일 이내에 지급되어야 한다.,وفقًا للشرط الوارد في العقد، يجب سداد المبلغ في غضون ثلاثين يومًا.,stipulation,"According to the stipulation in the contract, payment is due within thirty days."
+"조건; 임기, 기한","jogeon; imgi, gihan",جوكون؛ إيمكي، كيهان,شرط؛ مدة الولاية، أجل,우리는 최종 문서에 서명하기 전에 임대 계약 조건에 동의했다.,وافقنا على شروط عقد الإيجار قبل توقيع الوثيقة النهائية.,term,We agreed to the terms of the lease before signing the final document.
+"타협, 화해","tahyeop, hwahae",تاهيوب، هواهي,تسوية، حلّ وسط,수 시간의 논의 끝에 양측은 가격에 대해 공정한 타협에 도달했다.,بعد ساعات من النقاش، توصّل الطرفان إلى حلّ وسط عادل بشأن الأسعار.,compromise,"After hours of discussion, the two sides reached a fair compromise on pricing."
+"협상, 교섭","hyeopsang, gyoseop",هيوبسانغ، كيوسوب,تفاوض، مفاوضات,경영진과 노조 간의 임금 협상은 내일 아침에 재개될 것이다.,ستُستأنف مفاوضات الأجور بين الإدارة والنقابة صباح الغد.,negotiation,The salary negotiation between management and the union will resume tomorrow morning.
+"계약, 협정; 합의","gyeyak, hyeopjeong; habui",كييياك، هيوبجونغ؛ هابوي,عقد، اتفاقية؛ اتفاق,양측은 어제 임원 회의에서 유통 계약서에 서명했다.,وقّع الطرفان اتفاقية التوزيع خلال اجتماع الإدارة التنفيذية يوم أمس.,agreement,Both parties signed the distribution agreement during yesterday's executive meeting.
+교착 상태,gyochak sangtae,كيوتشاك سانغتي,طريق مسدود,두 부서 간의 협의는 예산 삭감 문제로 교착 상태에 빠졌다.,انتهت المحادثات بين القسمين إلى طريق مسدود بسبب تخفيضات الميزانية.,deadlock,Talks between the two departments ended in a deadlock over budget cuts.
+"검토하다, 재조사하다","geomtohada, jaejosahada",كومتوهادا، جيجوساهادا,يراجع، يعيد الفحص,금요일 이사회 회의 전에 첨부된 재무 보고서를 검토해 주세요.,يُرجى مراجعة التقرير المالي المرفق قبل اجتماع مجلس الإدارة يوم الجمعة.,review,Please review the attached financial report before Friday's board meeting.
+"계약(서),계약하다, 수축하다","gyeyak(seo),gyeyakada, suchukada",كييياك(سو)،كييياكادا، سوتشوكادا,عقد، يتعاقد، ينكمش,우리 회사는 신뢰할 수 있는 현지 공급업체와 3년 계약을 체결했다.,أبرمت شركتنا عقدًا لمدّة ثلاث سنوات مع مورّد محلي موثوق.,contract,Our company signed a three-year contract with a reliable local supplier.
+서명,seomyeong,سوميونغ,توقيع,신청서 하단에 귀하의 서명이 필요합니다.,توقيعك مطلوب في أسفل استمارة الطلب.,signature,Your signature is required at the bottom of the application form.
+"원래, 처음에는","wollae, cheoeumeneun",ووللي، تشوومينون,في الأصل، في البداية,그 회의는 원래 5월로 예정되어 있었으나 연기되었다.,كان المؤتمر مقرّرًا في الأصل في شهر مايو، لكنه أُجّل.,originally,"The conference was originally scheduled for May, but it was postponed."
+"방향, 지시, 감독","banghyang, jisi, gamdok",بانغهيانغ، جيسي، كامدوك,اتجاه، تعليمات، إشراف,새 이사의 지휘 아래 매출이 20퍼센트 증가했다.,تحت إشراف المدير الجديد، ارتفعت المبيعات بنسبة عشرين بالمئة.,direction,"Under the new director's direction, sales have increased by twenty percent."
+"처음에, 초기에","cheoeume, chogie",تشوومي، تشوكيي,في البداية,"처음에는 망설였지만, 고객들은 결국 수정된 디자인을 승인했다.",على الرغم من تردّدهم في البداية، وافق العملاء في النهاية على التصميم المعدَّل.,initially,"Although initially hesitant, the clients eventually approved the revised design."
+(계약등이)만료되다,(gyeyakdeungi)mallyodoeda,(كييياكدونغي)مالليودويدا,ينتهي (عقد),내 헬스장 회원권은 이번 달 말에 만료된다.,ستنتهي عضويتي في النادي الرياضي في نهاية هذا الشهر.,expire,My gym membership will expire at the end of this month.
+"협력하다, 공동으로 일하다","hyeomnyeokada, gongdongeuro ilhada",هيومنيوكادا، كونغدونغورو إيلهادا,يتعاون، يعمل بشكل مشترك,두 지사의 엔지니어들은 다가오는 소프트웨어 업데이트를 위해 협력할 것이다.,سيتعاون مهندسو كلا المكتبين في تحديث البرنامج القادم.,collaborate,Engineers from both offices will collaborate on the upcoming software update.
+"전념하다, 헌신하다, 바치다(indicate 나타내다)","jeonnyeomhada, heonsinhada, bachida( natanaeda)",جوننيومهادا، هونسينهادا، باتشيدا( ناتانيدا),يكرّس نفسه، يتفانى، يُهدي,그녀는 신입 고객 서비스 담당자들을 교육하는 데 더 많은 시간을 바치기로 결정했다.,قرّرت أن تكرّس مزيدًا من الوقت لتدريب ممثّلي خدمة العملاء الجدد.,dedicate,She decided to dedicate more time to training new customer service representatives.
+"수정된, 변경된","sujeongdoen, byeongyeongdoen",سوجونغدوين، بيونكيونغدوين,معدَّل، منقَّح,오늘 회사 내부 웹사이트에서 수정된 일정을 다운로드해 주세요.,يُرجى تنزيل الجدول المعدَّل من الموقع الداخلي للشركة اليوم.,revised,Please download the revised schedule from the company's internal website today.
+"반드시 해야 하는, 필수적인","bandeusi haeya haneun, pilsujeogin",باندوسي هييا هانون، بيلسوجوكين,ضروري جدًّا، لازم,모든 직원이 이번 주에 안전 교육을 이수하는 것이 필수적이다.,من الضروري جدًّا أن يُكمل جميع الموظفين تدريب السلامة هذا الأسبوع.,imperative,It is imperative that all employees complete the safety training this week.
+"협력하여, 협조적으로","hyeomnyeokayeo, hyeopjojeogeuro",هيومنيوكايو، هيوبجوجوكورو,بالتعاون، بشكل تعاوني,두 팀은 빠듯한 프로젝트 마감 기한을 맞추기 위해 협력하여 일했다.,عمل الفريقان بشكل تعاوني للالتزام بالموعد النهائي الضيّق للمشروع.,cooperatively,The two teams worked cooperatively to meet the tight project deadline.
+"수수료, 커미션; 위원회 (일 등을)의뢰하다, 주문하다","susuryo, keomisyeon; wiwonhoe (il deungeul)uiroehada, jumunhada",سوسوريو، كوميسيون؛ ويوونهوي (إيل دونغول)أويرويهادا، جومونهادا,عمولة؛ لجنة، يُكلّف بعمل، يطلب,영업 사원들은 성사된 모든 판매에 대해 10퍼센트의 수수료를 받는다.,يحصل مندوبو المبيعات على عمولة بنسبة عشرة بالمئة عن كل عملية بيع تُنجَز.,commission,Sales representatives earn a ten percent commission on every completed sale.
+"빠뜨리다, 생략하다","ppatteurida, saengnyakada",باتوريدا، سينغنياكادا,يُسقط، يحذف,경비 청구서를 작성할 때 중요한 세부 사항을 빠뜨리지 마세요.,لا تُسقط أيّ تفاصيل مهمّة عند ملء استمارة النفقات.,omit,Do not omit any important details when filling out the expense form.

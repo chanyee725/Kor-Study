@@ -11,8 +11,12 @@ export interface WordItem {
   meaning: string;
   /** Korean example sentence */
   example: string;
-  /** Arabic translation of the example */
+  /** Arabic translation of the example (may be empty) */
   example_ar?: string;
+  /** Eng-Study headword this Korean meaning comes from */
+  english?: string;
+  /** Eng-Study English example sentence */
+  example_en?: string;
   audioUrl?: string;
   exampleAudioUrl?: string;
 }
@@ -31,6 +35,9 @@ export interface StudyManifest {
 
 export type PlaybackSpeed = 0.75 | 1 | 1.25;
 
+/** Which side of the study card stays covered until tapped */
+export type HideTarget = 'none' | 'meaning' | 'word';
+
 export interface StudyProgress {
   /** Word IDs marked as studied/known */
   studiedIds: string[];
@@ -40,8 +47,8 @@ export interface StudyProgress {
   wrongCorrectStreak: Record<string, number>;
   /** Preferred audio playback speed */
   speed: PlaybackSpeed;
-  /** Hide meaning until tap in study flashcard mode (default false) */
-  hideMeaning: boolean;
+  /** Side of the study card covered until revealed (default 'none') */
+  hide: HideTarget;
   /** Days whose first learning pass (just next, no known/unknown) is finished */
   learnedDays: number[];
 }

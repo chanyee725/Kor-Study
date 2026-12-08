@@ -1,21 +1,31 @@
-korean,romanization,pronunciation_ar,meaning_ar,example_ko,example_ar
-샤워하다,syawohada,شاووهادا,يستحم,아침에 샤워해요.,يستحم في الصباح.
-양치하다,yangchihada,يانغتشيهادا,يفرش أسنانه,식사 후에 양치해요.,يفرش أسنانه بعد الأكل.
-닦다,dakda,داكدا,يمسح ، ينظّف,이를 닦아요.,يفرش أسنانه.
-세수하다,sesuhada,سيسوهادا,يغسل وجهه,아침에 세수해요.,يغسل وجهه في الصباح.
-화장하다,hwajanghada,هواجانغهادا,يضع المكياج,매일 화장해요.,تضع المكياج كل يوم.
-외출하다,oechulhada,ويتشولهادا,يخرج من البيت,오후에 외출해요.,يخرج بعد الظهر.
-이사하다,isahada,إيساهادا,ينتقل إلى سكن جديد,다음 달에 이사해요.,ننتقل الشهر القادم.
-잠들다,jamdeulda,جامدولدا,ينام ، يغفو,금방 잠들었어요.,نام بسرعة.
-하품하다,hapumhada,هابومهادا,يتثاءب,수업 중에 하품해요.,يتثاءب أثناء الدرس.
-눕다,nupda,نوبدا,يستلقي,침대에 누워요.,يستلقي على السرير.
-졸다,jolda,جولدا,ينعس ، يغفو,버스에서 졸아요.,ينعس في الحافلة.
-끓이다,kkeurida,كّعريدا,يغلي ، يطبخ بالغلي,물을 끓여요.,يغلي الماء.
-굽다,gupda,كوبدا,يشوي ، يخبز,생선을 구워요.,يشوي السمك.
-자르다,jareuda,جارعدا,يقصّ ، يقطع,머리를 잘라요.,يقصّ شعره.
-묶다,mukda,موكدا,يربط,머리를 묶어요.,تربط شعرها.
-청소하다,cheongsohada,تشونغسوهادا,ينظّف,방을 청소해요.,ينظّف الغرفة.
-정리하다,jeongnihada,جونغنيهادا,يرتّب,책상을 정리해요.,يرتّب المكتب.
-줍다,jupda,جوبدا,يلتقط من الأرض,휴지를 주워요.,يلتقط المنديل.
-빨래하다,ppallaehada,بّاللايهادا,يغسل الملابس,주말에 빨래해요.,يغسل الملابس في العطلة.
-설거지하다,seolgeojihada,سولغوجيهادا,يغسل الصحون,저녁에 설거지해요.,يغسل الصحون مساءً.
+korean,romanization,pronunciation_ar,meaning_ar,example_ko,example_ar,english,example_en
+"설치하다, 장치하다","seolchihada, jangchihada",سولتشيهادا، جانغتشيهادا,يركّب، يثبّت,IT 부서는 모든 업무용 컴퓨터에 업데이트된 보안 소프트웨어를 설치할 것이다.,سيركّب قسم تقنية المعلومات برنامج الحماية المحدّث على كل حاسوب للعمل.,install,The IT department will install updated security software on every work computer.
+영구적인,yeonggujeogin,يونغكوجوكين,دائم,"3개월의 수습 기간 후, 그녀는 이곳에서 정규직(영구적인) 자리를 제안받았다.",بعد فترة تجربة مدتها ثلاثة أشهر، عُرض عليها منصب دائم هنا.,permanent,"After a three-month trial, she was offered a permanent position here."
+"생각하다, 추측하다(guess, infer 추측하다)","saenggakada, chucheukada(, chucheukada)",سينغكاكادا، تشوتشوكادا(، تشوتشوكادا),يظنّ، يفترض,나는 지연된 화물이 정오까지 창고에 도착할 것이라고 생각한다.,أظن أن الشحنة المتأخرة ستصل إلى المستودع بحلول الظهر.,suppose,I suppose the delayed shipment will arrive at the warehouse by noon.
+인접한,injeopan,إينجوبان,مجاور,그 세미나는 로비에 인접한 회의실에서 열릴 것이다.,ستُعقد الندوة في قاعة المؤتمرات المجاورة للردهة.,adjacent,The seminar will be held in the conference hall adjacent to the lobby.
+"구성되다, 이루어지다","guseongdoeda, irueojida",كوسونغدويدا، إيرووجيدا,يتكوّن، يتألّف,그 위원회는 서로 다른 부서의 고위 관리자 5명으로 구성될 것이다.,ستتألف اللجنة من خمسة مديرين كبار من أقسام مختلفة.,consist,The committee will consist of five senior managers from different departments.
+공공시설; 공공요금,gonggongsiseol; gonggongyogeum,كونغكونغسيسول؛ كونغكونغيوكوم,مرافق عامة؛ فواتير الخدمات,그 사무실 공간의 월세에는 모든 기본 공공요금이 포함되어 있다.,يشمل الإيجار الشهري للمكتب جميع فواتير المرافق الأساسية.,utility,Monthly rent for the office space includes all basic utility bills.
+"보전하다, 유지하다","bojeonhada, yujihada",بوجونهادا، يوجيهادا,يحافظ على، يصون,시는 여름 동안 물을 절약하고 보전하기 위한 새로운 캠페인을 시작했다.,أطلقت المدينة حملة جديدة للحفاظ على المياه خلال فصل الصيف.,conserve,The city launched a new campaign to conserve water during the summer.
+"가능성, 기회","ganeungseong, gihoe",كانونغسونغ، كيهوي,احتمال، فرصة,오늘 회의가 일찍 끝날 가능성이 높다.,هناك احتمال كبير أن ينتهي الاجتماع مبكرًا اليوم.,chance,There is a good chance that the meeting will end early today.
+(날씨의)예보,(nalssiui)yebo,(نالسيوي)ييبو,نشرة (الطقس)، توقّع,일기 예보에 따르면 내일 아침에 많은 비가 내릴 것으로 예상된다.,وفقًا لنشرة الطقس، يُتوقع هطول أمطار غزيرة صباح الغد.,forecast,"According to the weather forecast, heavy rain is expected tomorrow morning."
+"쓰레기, 폐기물","sseuregi, pyegimul",سوريكي، بييكيمول,نفايات، مخلّفات,공장은 산업 폐기물을 강에 방류하기 전에 적절히 처리해야 한다.,يجب على المصانع معالجة النفايات الصناعية بشكل صحيح قبل تصريفها في الأنهار.,waste,Factories must properly treat industrial waste before releasing it into rivers.
+"처분하다, 처리하다","cheobunhada, cheorihada",تشوبونهادا، تشوريهادا,يتخلّص من، يعالج,모든 기밀 문서는 지정된 파쇄함에 처분해 주시기 바랍니다.,يُرجى التخلص من جميع المستندات السرية في صندوق الإتلاف المخصّص.,dispose,Please dispose of all confidential documents in the designated shredding bin.
+재활용,jaehwaryong,جيهواريونغ,إعادة التدوير,우리 사무실은 종이와 플라스틱에 대한 엄격한 재활용 프로그램을 시행하고 있다.,طبّق مكتبنا برنامجًا صارمًا لإعادة تدوير الورق والبلاستيك.,recycling,Our office has implemented a strict recycling program for paper and plastic.
+"맑게 갠; 명백한, 분명한 또렷하게, 완전히; 떨어져서","makge gaen; myeongbaekan, bunmyeonghan ttoryeotage, wanjeonhi; tteoreojyeoseo",ماككي كين؛ ميونغبيكان، بونميونغهان توريوتاكي، وانجونهي؛ توروجيوسو,صافٍ؛ واضح، بوضوح، تمامًا؛ بعيدًا,하늘이 맑게 개어 야외 행사가 아무런 지연 없이 진행되었다.,كانت السماء صافية، فجرت الفعالية الخارجية دون أي تأخير.,clear,"The skies were clear, so the outdoor event proceeded without any delays."
+"피해, 손해, 손상시키다","pihae, sonhae, sonsangsikida",بيهي، سونهي، سونسانغسيكيدا,ضرر، خسارة، يُتلف,어젯밤 심한 폭풍으로 해안 고속도로에 광범위한 피해가 발생했다.,تسببت العاصفة الشديدة الليلة الماضية في أضرار واسعة للطريق السريع الساحلي.,damage,The severe storm caused extensive damage to the coastal highway last night.
+"상당한; 중대한, 중요한","sangdanghan; jungdaehan, jungyohan",سانغدانغهان؛ جونغديهان، جونغيوهان,كبير؛ مهم، جوهري,새로운 정책은 에너지 비용의 상당한 절감으로 이어졌다.,أدّت السياسة الجديدة إلى خفض كبير في تكاليف الطاقة.,significant,The new policy has led to a significant reduction in energy costs.
+해결책,haegyeolchaek,هيكيولتشيك,حلّ,엔지니어링 팀은 그 소프트웨어 문제에 대한 혁신적인 해결책을 제안했다.,اقترح الفريق الهندسي حلًا مبتكرًا لمشكلة البرنامج.,solution,The engineering team proposed an innovative solution to the software issue.
+"(일이)발생하다, 생기다(happen, take place)","(iri)balsaenghada, saenggida(, )",(إيري)بالسينغهادا، سينغكيدا(، ),يحدث، يقع,이 지역에서는 심한 뇌우가 칠 때 정전이 자주 발생한다.,يحدث انقطاع التيار الكهربائي كثيرًا أثناء العواصف الرعدية الشديدة في هذه المنطقة.,occur,Power outages frequently occur during severe thunderstorms in this region.
+이상적인,isangjeogin,إيسانغجوكين,مثالي,이 넓은 회의실은 우리의 연례 세미나를 열기에 이상적인 장소이다.,قاعة الاجتماعات الواسعة هذه مكان مثالي لعقد ندوتنا السنوية.,ideal,This spacious conference room is an ideal venue for our annual seminar.
+"보존하다, 보호하다(=conserve, maintain, retain, keep)","bojonhada, bohohada(=, , , )",بوجونهادا، بوهوهادا(=، ، ، ),يحافظ على، يحمي,지방 정부는 역사적인 도심 건물들을 보존하기 위해 열심히 노력하고 있다.,تعمل الحكومة المحلية جاهدةً للحفاظ على المباني التاريخية في وسط المدينة.,preserve,The local government is working hard to preserve the historic downtown buildings.
+"원조, 돕다","wonjo, dopda",وونجو، دوبدا,معونة، يساعد,국제기구들은 지진 피해를 입은 지역에 긴급 원조를 보냈다.,أرسلت المنظمات الدولية مساعدات طارئة إلى المناطق المتضررة من الزلزال.,aid,International organizations sent emergency aid to the regions affected by the earthquake.
+"지나친, 과도한(excess 초과, 초과량)","jinachin, gwadohan( chogwa, chogwaryang)",جيناتشين، كوادوهان( تشوكوا، تشوكواريانغ),مفرط، زائد عن الحدّ,공사 현장에서 나오는 과도한 소음이 인근 주민들에게 방해가 되었다.,أزعجت الضوضاء المفرطة الصادرة عن موقع البناء السكان المجاورين.,excessive,Excessive noise from the construction site disrupted the nearby residents.
+집중적으로( intense 격렬한),jipjungjeogeuro( gyeongnyeolhan),جيبجونغجوكورو( كيونغنيولهان),بتركيز، بشكل مكثّف,마케팅 팀은 제품 출시를 준비하기 위해 집중적으로 일했다.,عمل فريق التسويق بشكل مكثّف للتحضير لإطلاق المنتج.,intensively,The marketing team worked intensively to prepare for the product launch.
+"다르다, 다양하다","dareuda, dayanghada",دارودا، دايانغهادا,يختلف، يتنوّع,콘서트 티켓 가격은 좌석 위치에 따라 다르다.,تختلف أسعار تذاكر الحفل الموسيقي باختلاف موقع المقعد.,vary,Ticket prices for the concert vary depending on the seat location.
+"즐거운, 기분 좋은, 만족스러운","jeulgeoun, gibun joeun, manjokseureoun",جولكوون، كيبون جوون، مانجوكسوروون,ممتع، لطيف، مُرضٍ,새로운 로비 디자인은 방문하는 모든 고객들에게 기분 좋은 분위기를 조성한다.,يخلق التصميم الجديد للردهة أجواءً مريحة لجميع العملاء الزائرين.,pleasing,The new lobby design creates a pleasing atmosphere for all visiting clients.
+"점수, 평점, 표시, 축하하다","jeomsu, pyeongjeom, pyosi, chukahada",جومسو، بيونغجوم، بيوسي، تشوكاهادا,درجة، علامة، رمز، يحتفل بـ,그 회사는 올해 창립 50주년을 축하하기 위해 연회를 열었다.,أقامت الشركة مأدبة للاحتفال بالذكرى الخمسين لتأسيسها هذا العام.,mark,The company held a banquet to mark its fiftieth anniversary this year.
+"접근이 불가능한, 이용이 불가능한","jeopgeuni bulganeunghan, iyongi bulganeunghan",جوبكوني بولكانونغهان، إييونغي بولكانونغهان,لا يمكن الوصول إليه، غير متاح,겨울 내내 내린 폭설로 인해 그 산악 도로는 접근이 불가능한 상태로 남았다.,ظلّ الطريق الجبلي غير متاح للوصول بسبب الثلوج الكثيفة طوال فصل الشتاء.,inaccessible,The mountain road remained inaccessible due to heavy snow throughout the winter.
+방해하다,banghaehada,بانغهيهادا,يُزعج، يعرقل,다른 사람들을 방해하지 않도록 휴대전화를 꺼 주시기 바랍니다.,يُرجى إغلاق هواتفكم المحمولة حتى لا تزعجوا الآخرين.,disturb,Please turn off your mobile phones so you do not disturb others.
+오염물질,oyeommuljil,أويوممولجيل,مادة ملوِّثة,새로운 여과 시스템은 공장 배기가스에서 유해한 오염물질을 제거한다.,يزيل نظام الترشيح الجديد الملوّثات الضارة من عادم المصنع.,pollutant,The new filtration system removes harmful pollutants from the factory's exhaust.
+"배기가스, 방출","baegigaseu, bangchul",بيكيكاسو، بانغتشول,انبعاثات العادم، انبعاث,노후 차량의 탄소 배출을 줄이기 위해 엄격한 규제가 도입되었다.,فُرضت لوائح صارمة لخفض انبعاثات الكربون من المركبات القديمة.,emission,Strict regulations were introduced to reduce carbon emissions from older vehicles.
+"빽빽한, 밀집한","ppaekppaekan, miljipan",بيكبيكان، ميلجيبان,كثيف، متكتّل,오늘 짙은 안개로 인해 국제공항의 오전 항공편 여러 편이 지연되었다.,أخّر الضباب الكثيف اليوم عدة رحلات صباحية في المطار الدولي.,dense,Dense fog delayed several morning flights at the international airport today.

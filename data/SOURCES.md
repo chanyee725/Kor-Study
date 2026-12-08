@@ -1,12 +1,9 @@
 # Sources
 
-The 800 words (40 days x 20) are a beginner (TOPIK I level) selection, ordered by theme and difficulty. Word choice was cross-checked against the lists below; example sentences and Arabic text were written for this app.
+The 1222 entries (40 days, 31 words on days 1-22 and 30 on days 23-40) are the Korean side of the Eng-Study word list (`../Eng-Study/data/words`, columns word, meaning, example, example_ko). For each English headword:
 
-- National Institute of Korean Language (국립국어원), Korean learner's basic vocabulary list (한국어 학습용 어휘 목록, ~6,000 words, graded A/B/C by frequency and difficulty): https://www.korean.go.kr (beginner grade used as the frame).
-- TOPIK Guide, TOPIK beginner level vocabulary list: https://www.topikguide.com/topik-beginner-level-vocabulary-list/
-- Ling, TOPIK 1 vocabulary list: https://ling-app.com/blog/topik-1-vocabulary-list/
-- Migii, TOPIK 1 vocabulary: https://migii.net/en/blog/topik-1-vocabulary
-- Revised Romanization of Korean (National Institute of Korean Language / Ministry of Culture, 2000): https://www.korean.go.kr/front_eng/roman/roman_01.do
+- `korean` is Eng-Study's Korean meaning as is, so it can hold several senses ("지원자, 신청자") and repeat across days where two English words share one meaning.
+- `example_ko` is Eng-Study's Korean example; `english` and `example_en` are its headword and English example.
+- `romanization` (Revised Romanization), `pronunciation_ar` (Korean pronunciation in Arabic letters, an approximation), `meaning_ar` and `example_ar` were written for this app.
 
-Notes: romanization follows the pronunciation-based Revised Romanization (sound changes written, tensification not marked). `scripts/check_words.py` verifies it with a rule-based romanizer plus structure and uniqueness; two compound-word readings (십육 simnyuk, 맛없다 madeopda) are listed as exceptions in that script.
-The word lists above were consulted as references via web search; the lists themselves were not bulk-copied. Pronunciation in Arabic letters is an approximation.
+Romanization follows the pronunciation-based Revised Romanization (sound changes written, tensification not marked; National Institute of Korean Language, 2000: https://www.korean.go.kr/front_eng/roman/roman_01.do). `scripts/check_words.py` checks it with a rule-based romanizer, checks the structure and day sizes, and compares english / example_en with Eng-Study row by row when that checkout sits next to this one.

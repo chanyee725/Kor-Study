@@ -1,21 +1,31 @@
-korean,romanization,pronunciation_ar,meaning_ar,example_ko,example_ar
-팀,tim,تيم,فريق,우리 팀은 열 명이에요.,فريقنا عشرة أشخاص.
-일하다,ilhada,إيلهادا,يعمل,은행에서 일해요.,أعمل في بنك.
-회의,hoeui,هويوي,اجتماع,오후에 회의가 있어요.,عندي اجتماع بعد الظهر.
-사무실,samusil,ساموسيل,مكتب,사무실이 몇 층이에요?,في أي طابق المكتب؟
-사장,sajang,ساجانغ,مدير عام ، صاحب الشركة,사장님은 안 계세요.,المدير غير موجود.
-직원,jigwon,جيغوون,موظف,이 회사 직원이에요.,أنا موظف في هذه الشركة.
-월급,wolgeup,وولغيوب,راتب شهري,월급을 받아요.,أستلم الراتب الشهري.
-출근,chulgeun,تشولغون,الذهاب إلى العمل,여덟 시에 출근해요.,أذهب إلى العمل في الثامنة.
-퇴근,toegeun,تويغون,مغادرة العمل,여섯 시에 퇴근해요.,أغادر العمل في السادسة.
-출장,chuljang,تشولجانغ,رحلة عمل,내일 출장 가요.,أسافر في مهمة عمل غداً.
-휴가,hyuga,هيوغا,إجازة,다음 주에 휴가예요.,إجازتي الأسبوع القادم.
-면접,myeonjeop,ميونجوب,مقابلة توظيف,내일 면접이 있어요.,عندي مقابلة غداً.
-서류,seoryu,سوريو,أوراق ، مستندات,서류를 보내세요.,أرسل المستندات.
-계약,gyeyak,كيياك,عقد,계약을 했어요.,وقّعت العقد.
-동료,dongnyo,دونغنيو,زميل عمل,동료와 점심을 먹어요.,آكل الغداء مع زميلي.
-명함,myeongham,ميونغهام,بطاقة عمل,명함을 주세요.,أعطني بطاقة عملك.
-보고서,bogoseo,بوغوسو,تقرير,보고서를 써요.,أكتب تقريراً.
-야근,yageun,ياغون,عمل إضافي ليلي,오늘 야근해요.,أعمل ساعات إضافية اليوم.
-취직,chwijik,تشويجيك,الحصول على وظيفة,드디어 취직했어요.,حصلت أخيراً على وظيفة.
-업무,eommu,أومو,مهام العمل,업무를 시작해요.,نبدأ مهام العمل.
+korean,romanization,pronunciation_ar,meaning_ar,example_ko,example_ar,english,example_en
+"관계가 없는, 무관한 (relevant 관계가 있는)","gwangyega eomneun, mugwanhan ( gwangyega inneun)",كوانكييكا أومنون، موكوانهان ( كوانكييكا إيننون),لا علاقة له، غير ذي صلة,지원서를 제출하기 전에 이력서에서 관계없는 세부 사항을 삭제해 주십시오.,يُرجى حذف أي تفاصيل لا علاقة لها من سيرتك الذاتية قبل تقديم طلبك.,irrelevant,Please remove any irrelevant details from your resume before submitting your application.
+제한(=restriction),jehan(=),جيهان(=),قيد، حدّ,예산 제한으로 인해 이번 분기에는 추가 직원을 채용할 수 없습니다.,بسبب قيود الميزانية، لا يمكننا تعيين أي موظفين إضافيين هذا الربع.,constraint,"Due to budget constraints, we cannot hire any additional staff this quarter."
+(대회 등을)주최하다,(daehoe deungeul)juchoehada,(ديهوي دونغول)جوتشويهادا,يستضيف (حدثًا),우리 회사는 다음 달 서울에서 연례 국제 무역 회의를 주최할 것입니다.,ستستضيف شركتنا المؤتمر التجاري الدولي السنوي في سيول الشهر المقبل.,host,Our company will host the annual international trade conference in Seoul next month.
+매년의,maenyeonui,مينيونوي,سنوي,모든 직원은 이번 주 금요일에 열리는 매년의 안전 교육 세션에 참석해야 합니다.,يجب على جميع الموظفين حضور جلسة التدريب السنوية على السلامة يوم الجمعة هذا.,annual,All employees are required to attend the annual safety training session this Friday.
+"목적, 의도","mokjeok, uido",موكجوك، أويدو,هدف، غاية,이 회의의 주된 목적은 3분기 마케팅 전략을 논의하는 것입니다.,الهدف الرئيسي من هذا الاجتماع هو مناقشة استراتيجيتنا التسويقية للربع الثالث.,purpose,The main purpose of this meeting is to discuss our third-quarter marketing strategy.
+등록하다,deungnokada,دونغنوكادا,يسجّل، يلتحق,신입 직원들은 업무를 시작하기 전에 오리엔테이션 프로그램에 등록해야 합니다.,يجب على الموظفين الجدد التسجيل في برنامج التعريف قبل مباشرة مهامهم.,enroll,New staff members must enroll in the orientation program before starting their duties.
+"강의, 강연","gangui, gangyeon",كانغوي، كانغيون,محاضرة,김 교수님은 정오에 디지털 마케팅 동향에 관한 강연을 할 예정입니다.,سيُلقي البروفيسور كيم محاضرة عن اتجاهات التسويق الرقمي عند الظهر.,lecture,Professor Kim will deliver a lecture on digital marketing trends at noon.
+참가자,chamgaja,تشامكاجا,مشارك,각 워크숍 참가자는 인쇄된 안내 책자와 수료증을 받게 됩니다.,سيحصل كل مشارك في ورشة العمل على دليل مطبوع وشهادة إتمام.,participant,Each workshop participant will receive a printed handbook and a certificate of completion.
+"참석하다, 출석하다","chamseokada, chulseokada",تشامسوكادا، تشولسوكادا,يحضر,200명이 넘는 고객이 그랜드 호텔에서 열린 제품 출시 행사에 참석했습니다.,حضر أكثر من مئتي عميل فعالية إطلاق المنتج التي أُقيمت في فندق غراند.,attend,Over two hundred clients attended the product launch event at the grand hotel.
+"장려하다, 복돋아주다","jangnyeohada, bokdodajuda",جانغنيوهادا، بوكدوداجودا,يشجّع، يحفّز,관리자들은 주간 회의 중에 팀원들이 혁신적인 아이디어를 공유하도록 적극 장려합니다.,يشجّع المديرون أعضاء الفريق بقوة على مشاركة الأفكار المبتكرة خلال الاجتماعات الأسبوعية.,encourage,Managers strongly encourage team members to share innovative ideas during weekly meetings.
+"휴가, 떠나다, 남기다","hyuga, tteonada, namgida",هيوكا، تونادا، نامكيدا,إجازة، يغادر، يترك,박 씨는 현재 출산 휴가 중이며 10월에 업무에 복귀할 예정입니다.,السيدة بارك حاليًا في إجازة أمومة وستعود إلى العمل في أكتوبر.,leave,Ms. Park is currently on maternity leave and will return to work in October.
+"추천사항, 추천","chucheonsahang, chucheon",تشوتشونساهانغ، تشوتشون,توصية، تزكية,상사의 추천에 따라 귀하에게 해당 직책을 제안하게 되어 기쁩니다.,بناءً على توصية مشرفك، يسعدنا أن نعرض عليك هذا المنصب.,recommendation,"Based on your supervisor's recommendation, we are pleased to offer you the position."
+"회의, 회담","hoeui, hoedam",هويوي، هويدام,مؤتمر، اجتماع,국제 금융 회의가 다음 주 컨벤션 센터에서 열릴 예정입니다.,سيُعقد مؤتمر التمويل الدولي في مركز المؤتمرات الأسبوع المقبل.,conference,The international finance conference will take place at the convention center next week.
+~을 예정하다,~eul yejeonghada,~أول ييجونغهادا,يحدّد موعدًا,업무 차질을 최소화하기 위해 시스템 점검을 일요일 오전으로 예정했습니다.,حدّدنا موعد صيانة النظام صباح يوم الأحد لتقليل تعطّل العمل إلى أدنى حد.,schedule,We have scheduled the system maintenance for Sunday morning to minimize disruption.
+포함하다,pohamhada,بوهامهادا,يتضمّن، يشمل,호텔 예약에는 무료 조식과 피트니스 센터 무료 이용이 포함됩니다.,يتضمن حجز الفندق إفطارًا مجانيًا ودخولًا مجانيًا إلى مركز اللياقة البدنية.,include,The hotel reservation includes complimentary breakfast and free access to the fitness center.
+"결과,(~의 결과로)되다","gyeolgwa,(~ui gyeolgwaro)doeda",كيولكوا،(~أوي كيولكوارو)دويدا,نتيجة، ينتج عن,최근의 광고 캠페인은 온라인 매출의 상당한 증가라는 결과로 이어졌습니다.,أسفرت الحملة الإعلانية الأخيرة عن زيادة كبيرة في المبيعات عبر الإنترنت.,result,The recent advertising campaign resulted in a significant increase in online sales.
+등록하다,deungnokada,دونغنوكادا,يسجّل,세미나 좌석을 확보하려면 금요일까지 온라인으로 등록해 주세요.,يُرجى التسجيل عبر الإنترنت بحلول يوم الجمعة لحجز مقعدك في الندوة.,register,Please register online by Friday to secure your seat for the seminar.
+요구하다,yoguhada,يوكوهادا,يتطلّب,이 고위 관리직은 최소 5년의 관련 경력을 요구합니다.,يتطلب هذا المنصب الإداري الرفيع خبرة ذات صلة لا تقل عن خمس سنوات.,require,This senior management position requires at least five years of relevant experience.
+"고마워하는, 감사하는","gomawohaneun, gamsahaneun",كوماووهانون، كامساهانون,ممتنّ، شاكر,저희 브랜드에 대한 지속적인 성원과 충성에 진심으로 감사드립니다.,نحن ممتنّون حقًا لدعمكم المتواصل وولائكم لعلامتنا التجارية.,grateful,We are truly grateful for your continued support and loyalty to our brand.
+"초과근무, 야근","chogwageunmu, yageun",تشوكواكونمو، ياكون,عمل إضافي، دوام متأخّر,많은 엔지니어들이 엄격한 프로젝트 마감일을 맞추기 위해 이번 주에 초과근무를 했습니다.,عمل كثير من المهندسين ساعات إضافية هذا الأسبوع للوفاء بالموعد النهائي الصارم للمشروع.,overtime,Many engineers worked overtime this week to meet the strict project deadline.
+"부담, 책임, 의무","budam, chaegim, uimu",بودام، تشيكيم، أويمو,عبء، مسؤولية، واجب,지역 영업 예산을 관리하는 것은 지점장의 주된 책임입니다.,تُعدّ إدارة ميزانية المبيعات الإقليمية المسؤولية الرئيسية لمدير الفرع.,responsibility,Managing the regional sales budget is the primary responsibility of the branch director.
+"찬성하다, 승인, 동의 (approval 승인) (approve 찬성하다) (prove 증명하다)","chanseonghada, seungin, dongui ( seungin) ( chanseonghada) ( jeungmyeonghada)",تشانسونغهادا، سونغين، دونغوي ( سونغين) ( تشانسونغهادا) ( جونغميونغهادا),يوافق، موافقة، قبول,이사회 구성원들은 제안된 합병 계획에 만장일치로 동의했습니다.,أعطى أعضاء مجلس الإدارة موافقتهم بالإجماع على خطة الاندماج المقترحة.,assent,The board members gave their unanimous assent to the proposed merger plan.
+"~을 -으로 간주하다, 여기다, 관심,배려","~eul -euro ganjuhada, yeogida, gwansim,baeryeo",~أول -أورو كانجوهادا، يوكيدا، كوانسيم،بيريو,يعتبر، يَعُدّ، اهتمام، مراعاة,대부분의 업계 전문가들은 이 새로운 소프트웨어를 중대한 기술적 돌파구로 간주합니다.,يعتبر معظم خبراء القطاع هذا البرنامج الجديد إنجازًا تقنيًا كبيرًا.,regard,Most industry experts regard this new software as a major technological breakthrough.
+"임시적인, 잠정적인","imsijeogin, jamjeongjeogin",إيمسيجوكين، جامجونغجوكين,مؤقّت، مبدئي,우리는 다음 주 화요일로 고객 프레젠테이션의 잠정적인 날짜를 정했습니다.,حدّدنا موعدًا مبدئيًا لعرض العميل يوم الثلاثاء القادم.,tentative,We have set a tentative date for the client presentation next Tuesday.
+"반가운, 기꺼이 받아들여지는","bangaun, gikkeoi badadeuryeojineun",بانكاون، كيكوي بادادوريوجينون,مرحَّب به، مقبول بسرور,새로운 정책에 대한 여러분의 건설적인 의견은 경영진에게 언제나 환영받습니다.,ملاحظاتكم البنّاءة حول السياسة الجديدة مرحَّب بها دائمًا لدى الإدارة.,welcome,Your constructive feedback on the new policy is always welcome by management.
+"행사, 연회","haengsa, yeonhoe",هينغسا، يونهوي,مناسبة، حفل,모든 부서장이 오늘 밤 공식 만찬 행사에 초대되었습니다.,دُعي جميع رؤساء الأقسام إلى حفل العشاء الرسمي الليلة.,function,All department heads are invited to the formal dinner function tonight.
+시작되다,sijakdoeda,سيجاكدويدا,يبدأ,새 지하철역 건설은 내년 봄 초에 시작될 예정입니다.,سيبدأ بناء محطة المترو الجديدة في أوائل الربيع المقبل.,commence,The construction of the new subway station will commence early next spring.
+"목표, 목적","mokpyo, mokjeok",موكبيو، موكجوك,هدف، غاية,이번 분기의 우리의 주된 목표는 생산 비용을 크게 절감하는 것입니다.,هدفنا الرئيسي لهذا الربع هو خفض تكاليف الإنتاج بشكل كبير.,objective,Our primary objective for this quarter is to reduce production costs significantly.
+"신이 난, 들뜬","sini nan, deultteun",سيني نان، دولتون,متحمّس، مبتهج,마케팅 팀은 다음 달 새 스마트폰 출시를 앞두고 들떠 있습니다.,يشعر فريق التسويق بالحماس لإطلاق الهاتف الذكي الجديد الشهر المقبل.,excited,The marketing team is excited about launching the new smartphone next month.
+"상환, 변제, 배상","sanghwan, byeonje, baesang",سانغهوان، بيونجي، بيسانغ,تسديد، تعويض,직원들은 출장비 상환을 받기 위해 영수증 원본을 제출해야 합니다.,يجب على الموظفين تقديم الإيصالات الأصلية للحصول على تعويض عن نفقات سفرهم.,reimbursement,Employees must submit original receipts to receive reimbursement for their travel expenses.

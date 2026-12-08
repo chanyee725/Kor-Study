@@ -1,21 +1,32 @@
-korean,romanization,pronunciation_ar,meaning_ar,example_ko,example_ar
-비,bi,بي,المطر,비가 와요.,تمطر.
-호수,hosu,هوسو,البحيرة,호수가 아름다워요.,البحيرة جميلة.
-해,hae,هاي,الشمس,해가 떠요.,تشرق الشمس.
-산,san,سان,الجبل,산에 올라가요.,أتسلق الجبل.
-강,gang,كانغ,النهر,강이 넓어요.,النهر عريض.
-나무,namu,نامو,الشجرة,나무가 커요.,الشجرة كبيرة.
-꽃,kkot,كوت,الزهرة,꽃이 예뻐요.,الزهرة جميلة.
-바다,bada,بادا,البحر,바다에 가요.,أذهب إلى البحر.
-하늘,haneul,هانعل,السماء,하늘이 맑아요.,السماء صافية.
-바람,baram,بارام,الريح,바람이 불어요.,الريح تهب.
-구름,gureum,كورعم,الغيمة,구름이 많아요.,الغيوم كثيرة.
-별,byeol,بيول,النجمة,별이 많아요.,النجوم كثيرة.
-날씨,nalssi,نالسي,الطقس,날씨가 어때요?,كيف الطقس؟
-자연,jayeon,جايون,الطبيعة,자연이 좋아요.,أحب الطبيعة.
-덥다,deopda,دوبدا,حار (الطقس),오늘 정말 더워요.,اليوم حار جدًا.
-춥다,chupda,تشوبدا,بارد (الطقس),겨울에는 추워요.,الجو بارد في الشتاء.
-맑다,makda,ماكدا,صافٍ (الجو),날씨가 맑아요.,الطقس صافٍ.
-흐리다,heurida,هعريدا,غائم,오늘은 흐려요.,اليوم غائم.
-따뜻하다,ttatteutada,تاتعتادا,دافئ,봄은 따뜻해요.,الربيع دافئ.
-시원하다,siwonhada,سيوونهادا,منعش، بارد قليلًا,바람이 시원해요.,الريح منعشة.
+korean,romanization,pronunciation_ar,meaning_ar,example_ko,example_ar,english,example_en
+"전문가, 전문가의, 전문적인","jeonmunga, jeonmungaui, jeonmunjeogin",جونمونكا، جونمونكاوي، جونمونجوكين,خبير، متخصّص,올해 주요 투자를 진행하기 전에 재무 전문가와 상의했습니다.,استشرنا خبيرًا ماليًا قبل القيام بأيّ استثمارات كبيرة هذا العام.,expert,We consulted a financial expert before making any major investments this year.
+"(품질 등의)보증, 보증서","(pumjil deungui)bojeung, bojeungseo",(بومجيل دونغوي)بوجونغ، بوجونغسو,ضمان (الجودة)، شهادة ضمان,이 매장에서 판매되는 모든 전자제품에는 2년 품질 보증서가 제공됩니다.,تأتي جميع الأجهزة الإلكترونية المباعة في هذا المتجر مع ضمان لمدّة عامين.,warranty,All electronic appliances sold at this store come with a two-year warranty.
+"환불, 환불금","hwanbul, hwanbulgeum",هوانبول، هوانبولكوم,استرداد المال، المبلغ المستردّ,고객은 최초 구매일로부터 30일 이내에 전액 환불을 요청할 수 있습니다.,يجوز للعملاء طلب استرداد المبلغ كاملًا في غضون ثلاثين يومًا من تاريخ الشراء الأصلي.,refund,Customers may request a full refund within thirty days of the original purchase.
+"가입자, 구독자","gaipja, gudokja",كايبجا، كودوكجا,مشترك,잡지 구독자들은 다음 달 모든 온라인 기사에 대한 독점 접근 권한을 받게 됩니다.,سيحصل مشتركو المجلة على وصول حصري إلى جميع المقالات الإلكترونية الشهر المقبل.,subscriber,Magazine subscribers will receive exclusive access to all online articles next month.
+배달,baedal,بيدال,توصيل,오후 3시 이전에 접수된 모든 주문에 대해 무료 당일 배달이 가능합니다.,التوصيل المجاني في اليوم نفسه متاح لجميع الطلبات المقدَّمة قبل الساعة الثالثة.,delivery,Free same-day delivery is available for all orders placed before three o'clock.
+가격,gagyeok,كاكيوك,سعر,새 스마트폰의 소매 가격은 다음 주에 발표될 예정입니다.,سيُعلَن عن سعر التجزئة للهاتف الذكي الجديد الأسبوع المقبل.,price,The retail price of the new smartphone will be announced next week.
+영수증,yeongsujeung,يونغسوجونغ,إيصال,상품을 교환해야 할 경우를 대비해 원본 영수증을 보관해 주세요.,يُرجى الاحتفاظ بالإيصال الأصلي في حال احتجت إلى استبدال المنتج.,receipt,Please keep your original receipt in case you need to exchange the item.
+"제공하다, 제공,오퍼","jegonghada, jegong,opeo",جيكونغهادا، جيكونغ،أوبو,يقدّم، عرض,그 항공사는 겨울 시즌 동안 예약된 항공편에 대해 할인 항공권을 제공하고 있습니다.,تقدّم شركة الطيران تذاكر مخفّضة للرحلات المحجوزة خلال موسم الشتاء.,offer,The airline is offering discounted tickets for flights booked during the winter season.
+"주의깊게, 신중히","juuigipge, sinjunghi",جوويكيبكي، سينجونغهي,بعناية، بحذر,지원자들은 채용 담당자에게 제출하기 전에 이력서를 신중히 검토해야 합니다.,ينبغي للمتقدّمين مراجعة سيرهم الذاتية بعناية قبل تقديمها إلى مسؤول التوظيف.,carefully,Applicants should review their resume carefully before submitting it to the hiring manager.
+"혜택, 이익, 혜택을 보다, 이익을 얻다","hyetaek, iik, hyetaegeul boda, iigeul eotda",هييتيك، إييك، هييتيكول بودا، إييكول أوتدا,ميزة، فائدة، يستفيد,정규직 직원들은 매년 포괄적인 건강 혜택과 유급 휴가를 받습니다.,يحصل الموظفون بدوام كامل على مزايا صحية شاملة وأيام إجازة مدفوعة الأجر كل عام.,benefit,Full-time employees receive comprehensive health benefits and paid vacation days every year.
+"오로지, 독점적으로","oroji, dokjeomjeogeuro",أوروجي، دوكجومجوكورو,حصريًّا، فقط,이 라운지는 오로지 플래티넘 회원과 초대된 동반객만을 위해 예약되어 있습니다.,هذه الصالة مخصّصة حصريًّا لأعضاء الفئة البلاتينية وضيوفهم المدعوّين.,exclusively,This lounge is reserved exclusively for platinum members and their invited guests.
+"(제품등의)설명, 해설","(jepumdeungui)seolmyeong, haeseol",(جيبومدونغوي)سولميونغ، هيسول,وصف (منتج)، شرح,상세한 제품 설명은 회사의 공식 웹사이트에서 확인하실 수 있습니다.,يمكن الاطلاع على وصف مفصّل للمنتج على الموقع الإلكتروني الرسمي للشركة.,description,A detailed product description can be found on the company's official website.
+상대적으로,sangdaejeogeuro,سانغديجوكورو,نسبيًّا,시내 사무실 건물은 주요 지하철역에서 상대적으로 가깝습니다.,مبنى المكاتب في وسط المدينة قريب نسبيًّا من محطة المترو الرئيسية.,relatively,The downtown office building is relatively close to the main subway station.
+"아끼다, 할애하다, 예비의, 여분의","akkida, haraehada, yebiui, yeobunui",أكيدا، هاريهادا، ييبيوي، يوبونوي,يوفّر، يخصّص، احتياطي، إضافي,그 기술자는 긴급 수리를 위해 항상 밴에 예비 부품을 싣고 다닙니다.,يحمل الفنّي دائمًا قطع غيار احتياطية في شاحنته الصغيرة لأعمال الإصلاح الطارئة.,spare,The technician always carries spare parts in his van for emergency repairs.
+"준비, 대비","junbi, daebi",جونبي، ديبي,تحضير، استعداد,마케팅 팀은 연례 무역 박람회를 위한 최종 준비를 하고 있습니다.,يُجري فريق التسويق الاستعدادات النهائية للمعرض التجاري السنوي.,preparation,The marketing team is making final preparations for the annual trade show.
+"지역, 구역","jiyeok, guyeok",جييوك، كويوك,منطقة,지정된 대기 구역 내에서는 어디서나 흡연이 엄격히 금지됩니다.,يُمنع التدخين منعًا باتًّا في أيّ مكان داخل منطقة الانتظار المخصّصة.,area,Smoking is strictly prohibited anywhere inside the designated waiting area.
+"정리, 없애기; 허가","jeongni, eopsaegi; heoga",جونغني، أوبسيكي؛ هوكا,تصفية، إزالة؛ إذن، تصريح,백화점은 모든 겨울 코트에 대한 재고 정리 세일을 진행하고 있습니다.,يقيم المتجر الكبير تخفيضات لتصفية المخزون على جميع المعاطف الشتوية.,clearance,The department store is holding a clearance sale on all winter coats.
+"(성질, 형상을)고치다, 바꾸다","(seongjil, hyeongsangeul)gochida, bakkuda",(سونغجيل، هيونغسانغول)كوتشيدا، باكودا,يعدّل، يغيّر,예기치 못한 항공편 지연으로 인해 여행 일정을 변경해야 했습니다.,اضطررنا إلى تغيير خطّ سير رحلتنا بسبب تأخّر الرحلة الجوية غير المتوقّع.,alter,We had to alter our travel itinerary due to the unexpected flight delay.
+적용하다; 지원하다,jeogyonghada; jiwonhada,جوكيونغهادا؛ جيوونهادا,يطبّق؛ يتقدّم بطلب,자격을 갖춘 지원자들은 온라인으로 공석에 지원하시기 바랍니다.,يُشجَّع المرشّحون المؤهَّلون على التقدّم بطلب لشغل الوظيفة الشاغرة عبر الإنترنت.,apply,Qualified candidates are encouraged to apply for the open position online.
+"서로, 상호 간에 (mutuality 상호관계, 상호의존)","seoro, sangho gane ( sanghogwangye, sanghouijon)",سورو، سانغهو كاني ( سانغهوكوانكيي، سانغهوويجون),بشكل متبادل,양사는 향후 5년간 상호 이익이 되는 파트너십에 합의했습니다.,اتّفقت الشركتان على شراكة مفيدة بشكل متبادل للسنوات الخمس المقبلة.,mutually,Both companies agreed to a mutually beneficial partnership for the next five years.
+"방식, 방법","bangsik, bangbeop",بانغسيك، بانغبوب,طريقة، أسلوب,온라인 뱅킹은 매달 공과금을 납부하는 가장 편리한 방식이 되었습니다.,أصبحت الخدمات المصرفية عبر الإنترنت الطريقة الأكثر ملاءمة لدفع فواتير الخدمات الشهرية.,method,Online banking has become the most convenient method for paying monthly utility bills.
+"용인되는, 받아들일 수 있는; 훌륭한, 만족스러운","yongindoeneun, badadeuril su inneun; hullyunghan, manjokseureoun",يونغيندوينون، بادادوريل سو إيننون؛ هولليونغهان، مانجوكسوروون,مقبول؛ جيّد، مُرضٍ,유효한 운전면허증은 공항에서 받아들여지는 신분증 형태입니다.,رخصة القيادة السارية شكل مقبول من أشكال إثبات الهوية في المطار.,acceptable,A valid driver's license is an acceptable form of identification at the airport.
+"욕구, 갈망, 원하다, 바라다","yokgu, galmang, wonhada, barada",يوككو، كالمانغ، وونهادا، بارادا,رغبة، شوق، يريد، يتمنّى,많은 소비자들이 더 친환경적인 포장 옵션에 대한 강한 욕구를 표명했습니다.,أبدى كثير من المستهلكين رغبة قوية في خيارات تغليف أكثر مراعاةً للبيئة.,desire,Many consumers expressed a strong desire for more eco-friendly packaging options.
+"(현금,상품과)교환할 수 있는, 환급할 수 있는( redeem 상환하다)","(hyeongeum,sangpumgwa)gyohwanhal su inneun, hwangeupal su inneun( sanghwanhada)",(هيونكوم،سانغبومكوا)كيوهوانهال سو إيننون، هوانكوبال سو إيننون( سانغهوانهادا),قابل للاستبدال (بنقد أو سلعة)، قابل للاسترداد,이 프로모션 바우처는 어느 지점에서나 무료 커피 한 잔과 교환할 수 있습니다.,يمكن استبدال قسيمة العرض الترويجي هذه بكوب قهوة مجاني في أيّ فرع.,redeemable,This promotional voucher is redeemable for a free coffee at any branch.
+공식적으로,gongsikjeogeuro,كونغسيكجوكورو,رسميًّا,새로운 지역 본부는 다음 주 월요일 오전에 공식적으로 문을 열 예정입니다.,سيفتح المقرّ الإقليمي الجديد أبوابه رسميًّا صباح يوم الاثنين المقبل.,officially,The new regional headquarters will officially open its doors next Monday morning.
+"소비(량), 소모 (consumptive 소모적인)","sobi(ryang), somo ( somojeogin)",سوبي(ريانغ)، سومو ( سوموجوكين),استهلاك,태양광 패널 설치는 공장의 전체 에너지 소비량을 크게 줄였습니다.,أدّى تركيب الألواح الشمسية إلى خفض استهلاك المصنع الإجمالي من الطاقة بشكل كبير.,consumption,Installing solar panels significantly reduced the factory's overall energy consumption.
+~의 자격을 얻다,~ui jagyeogeul eotda,~أوي جاكيوكول أوتدا,يتأهّل، يحصل على الأهلية,50달러 이상 구매하는 고객은 무료 일반 배송 자격을 얻게 됩니다.,يحصل العملاء الذين ينفقون أكثر من خمسين دولارًا على أهلية الشحن العادي المجاني.,qualify,Customers who spend over fifty dollars qualify for free standard shipping.
+"섬유, 천","seomyu, cheon",سوميو، تشون,نسيج، قماش,이 재킷은 등산에 적합한 내구성 있고 방수가 되는 천으로 만들어졌습니다.,صُنعت هذه السترة من قماش متين ومقاوم للماء مناسب للمشي في الجبال.,fabric,"This jacket is made from a durable, waterproof fabric suitable for hiking."
+유효한,yuhyohan,يوهيوهان,صالح، ساري المفعول,제한 구역인 연구실에 출입하려면 유효한 사원증을 제시해 주십시오.,يُرجى إبراز بطاقة موظف سارية المفعول لدخول المختبر المحظور.,valid,Please present a valid employee badge to enter the restricted laboratory.
+"노점상, 가판대; 판매업체","nojeomsang, gapandae; panmaeeopche",نوجومسانغ، كاباندي؛ بانميوبتشي,بائع متجوّل، كشك؛ شركة بائعة,축제 기간 동안 지역 음식 노점상들이 거리를 따라 부스를 설치할 것입니다.,سيقيم باعة الطعام المحليون أكشاكهم على امتداد الشارع خلال المهرجان.,vendor,Local food vendors will set up booths along the street during the festival.
+"연구, 조사","yeongu, josa",يونكو، جوسا,بحث، دراسة,우리 마케팅 팀은 신제품을 출시하기 전에 광범위한 조사를 실시했다.,أجرى فريق التسويق لدينا بحثًا مستفيضًا قبل إطلاق المنتج الجديد.,research,Our marketing team conducted extensive research before launching the new product.

@@ -1,21 +1,32 @@
-korean,romanization,pronunciation_ar,meaning_ar,example_ko,example_ar
-걸다,geolda,كولدا,يعلّق,옷을 걸어요.,أعلّق الملابس.
-가르치다,gareuchida,كارعتشيدا,يعلّم,영어를 가르쳐요.,أعلّم الإنجليزية.
-세다,seda,سيدا,يعدّ,돈을 세요.,أعدّ المال.
-살다,salda,سالدا,يعيش ، يسكن,서울에 살아요.,أسكن في سول.
-서다,seoda,سودا,يقف,여기에 서세요.,قف هنا.
-잡다,japda,جابدا,يمسك,손을 잡아요.,أمسك اليد.
-두다,duda,دودا,يضع ، يترك,가방을 여기에 둬요.,أضع الحقيبة هنا.
-들다,deulda,دعلدا,يحمل ، يرفع,가방을 들어요.,أحمل الحقيبة.
-던지다,deonjida,دونجيدا,يرمي,공을 던져요.,أرمي الكرة.
-붙이다,buchida,بوتشيدا,يلصق,우표를 붙여요.,ألصق الطابع.
-열다,yeolda,يولدا,يفتح,문을 열어요.,أفتح الباب.
-닫다,datda,داتدا,يغلق,창문을 닫아요.,أغلق النافذة.
-찾다,chatda,تشاتدا,يبحث عن ، يجد,지갑을 찾아요.,أبحث عن المحفظة.
-놀다,nolda,نولدا,يلعب ، يلهو,친구와 놀아요.,ألعب مع صديقي.
-모르다,moreuda,مورعدا,لا يعرف ، يجهل,잘 몰라요.,لا أعرف جيداً.
-풀다,pulda,بولدا,يحل ، يفك,문제를 풀어요.,أحل المسألة.
-기다리다,gidarida,كيداريدا,ينتظر,여기서 기다리세요.,انتظر هنا.
-누르다,nureuda,نورعدا,يضغط,버튼을 눌러요.,أضغط على الزر.
-꺼내다,kkeonaeda,كونيدا,يُخرج,지갑을 꺼내요.,أُخرج المحفظة.
-웃다,utda,أوتدا,يضحك ، يبتسم,친구가 웃어요.,صديقي يضحك.
+korean,romanization,pronunciation_ar,meaning_ar,example_ko,example_ar,english,example_en
+송장,songjang,سونغجانغ,فاتورة شحن,회계 부서는 배송 후 영업일 기준 3일 이내에 공식 송장을 발송할 것입니다.,سيرسل قسم المحاسبة فاتورة الشحن الرسمية في غضون ثلاثة أيام عمل من التسليم.,invoice,The accounting department will send the official invoice within three business days of delivery.
+"옮기다, 움직이다, 조치, 수단; 이동, 이사","omgida, umjigida, jochi, sudan; idong, isa",أومكيدا، أومجيكيدا، جوتشي، سودان؛ إيدونغ، إيسا,ينقل، يحرّك، إجراء، وسيلة؛ انتقال، نقل السكن,해외 시장으로의 확장은 연간 매출을 끌어올린 전략적인 조치였습니다.,كان التوسع في الأسواق الخارجية إجراءً استراتيجيًا رفع إيراداتنا السنوية.,move,Expanding into international markets was a strategic move that boosted our annual revenue.
+"공급하다, 공급; (-s)비품, 소모품","gonggeupada, gonggeup; (-)bipum, somopum",كونغكوبادا، كونغكوب؛ (-)بيبوم، سوموبوم,يزوّد، إمداد؛ لوازم، مستلزمات,저희 지역 공급업체는 연휴 시즌에 필요한 모든 포장재를 공급할 수 있습니다.,يستطيع مورّدنا المحلي تزويدنا بجميع مواد التغليف اللازمة لموسم العطلات.,supply,Our local vendor can supply all the necessary packaging materials for the holiday season.
+할인,harin,هارين,خصم,회원은 금요일 이전에 구매한 모든 컨퍼런스 티켓에 대해 20% 할인을 받습니다.,يحصل الأعضاء على خصم بنسبة عشرين بالمئة على جميع تذاكر المؤتمر المشتراة قبل يوم الجمعة.,discount,Members receive a twenty percent discount on all conference tickets purchased before Friday.
+"배포하다, 배급하다","baepohada, baegeupada",بيبوهادا، بيكوبادا,يوزّع,진행자는 내일 모든 부서장에게 업데이트된 회의 안건을 배포할 것입니다.,سيوزّع المنسّق جدول أعمال الاجتماع المحدَّث على جميع رؤساء الأقسام غدًا.,distribute,The coordinator will distribute the updated meeting agenda to all department heads tomorrow.
+인수; 구입한 것,insu; guipan geot,إينسو؛ كويبان كوت,استحواذ؛ شيء مُقتنى,최근 소규모 소프트웨어 회사의 인수는 업계 내 우리의 입지를 강화했습니다.,عزّز استحواذنا الأخير على شركة برمجيات صغيرة مكانتنا في هذا القطاع.,acquisition,The recent acquisition of a smaller software firm strengthened our position in the industry.
+"~에게 보장하다, ~을 안심시키다, 장담하다","~ege bojanghada, ~eul ansimsikida, jangdamhada",~إيكي بوجانغهادا، ~أول أنسيمسيكيدا، جانغدامهادا,يضمن لـ، يُطمئن، يؤكّد,귀하의 기밀 금융 데이터가 고급 암호화로 보호되고 있음을 보장해 드립니다.,أؤكد لك أن بياناتك المالية السرية محمية بتشفير متقدم.,assure,I can assure you that your confidential financial data is protected by advanced encryption.
+"~의 영향을 받기 쉬운; (동의 등을)조건으로 하는, ~에게(~을) 받게 하다","~ui yeonghyangeul batgi swiun; (dongui deungeul)jogeoneuro haneun, ~ege(~eul) batge hada",~أوي يونغهيانغول باتكي سويون؛ (دونغوي دونغول)جوكونورو هانون، ~إيكي(~أول) باتكي هادا,عُرضة لـ؛ مشروط بـ، يُخضع لـ,모든 출장비 정산은 지역 재무 관리자의 승인을 조건으로 합니다.,تخضع جميع تعويضات نفقات السفر لموافقة مدير الشؤون المالية الإقليمي.,subject,All travel reimbursements are subject to approval by the regional finance manager.
+"구하다, 찾다","guhada, chatda",كوهادا، تشاتدا,يطلب، يبحث عن,그 회사는 선임 마케팅 직책을 채울 경험 많은 지원자를 적극적으로 찾고 있습니다.,تبحث الشركة بنشاط عن مرشحين ذوي خبرة لشغل منصب تسويقي رفيع.,seek,The company is actively seeking experienced candidates to fill the senior marketing position.
+만족스러운,manjokseureoun,مانجوكسوروون,مُرضٍ,감사관은 점검 기간 동안 공장의 안전 기준이 전적으로 만족스럽다고 판단했습니다.,وجد المفتش أن معايير السلامة في المصنع مُرضية تمامًا خلال فترة التدقيق.,satisfactory,The inspector found the factory's safety standards to be completely satisfactory during the audit.
+"확인, 확증","hwagin, hwakjeung",هواكين، هواكجونغ,تأكيد، إثبات,호텔 예약이 처리되는 즉시 이메일 확인서를 받으실 수 있습니다.,ستتلقى تأكيدًا عبر البريد الإلكتروني فور معالجة حجزك في الفندق.,confirmation,You will receive an email confirmation as soon as your hotel reservation is processed.
+~할 수 없는,~hal su eomneun,~هال سو أومنون,غير قادر على,김 씨는 항공편이 지연되어 오전 브리핑에 참석할 수 없었습니다.,لم يكن السيد كيم قادرًا على حضور الإحاطة الصباحية لأن رحلته تأخرت.,unable,Mr. Kim was unable to attend the morning briefing because his flight was delayed.
+"지불(금액),납입(금액)","jibul(geumaek),nabip(geumaek)",جيبول(كوميك)،نابيب(كوميك),دفعة (مبلغ)، سداد,컨설팅 서비스에 대한 전액 지불은 수령 후 30일 이내에 완료되어야 합니다.,يجب سداد الدفعة الكاملة لخدمات الاستشارات في غضون ثلاثين يومًا من الاستلام.,payment,Full payment for the consulting services is due within thirty days of receipt.
+"대책, 조치, 수단 측정하다","daechaek, jochi, sudan cheukjeonghada",ديتشيك، جوتشي، سودان تشوكجونغهادا,تدبير، إجراء، وسيلة، يقيس,경영진은 경기 침체기 동안 수익성을 개선하기 위해 엄격한 비용 절감 조치를 도입했습니다.,اتخذت الإدارة تدابير صارمة لخفض التكاليف من أجل تحسين الربحية خلال فترة الركود الاقتصادي.,measure,Management introduced strict cost-cutting measures to improve profitability during the economic downturn.
+"특가품, 흥정","teukgapum, heungjeong",توككابوم، هونغجونغ,صفقة رابحة، مساومة,쇼핑객들은 연례 재고 정리 세일에서 진짜 특가품을 찾기 위해 일찍 줄을 섰습니다.,اصطفّ المتسوقون مبكرًا للعثور على صفقة رابحة حقيقية في تخفيضات التصفية السنوية.,bargain,Shoppers lined up early to find a real bargain at the annual clearance sale.
+재고; 주식,jaego; jusik,جيكو؛ جوسيك,مخزون؛ أسهم,인기 있는 겨울 재킷은 현재 재고가 없지만 다음 주에 입고될 예정입니다.,السترات الشتوية الرائجة غير متوفرة في المخزون حاليًا، لكنها ستصل الأسبوع القادم.,stock,The popular winter jackets are currently out of stock but will arrive next week.
+감당할 수 있는 비용,gamdanghal su inneun biyong,كامدانغهال سو إيننون بييونغ,القدرة على تحمّل التكلفة,그 브랜드의 성공은 주로 제품의 높은 품질과 감당할 수 있는 비용 덕분입니다.,يعود نجاح العلامة التجارية بدرجة كبيرة إلى جودة منتجاتها العالية والقدرة على تحمّل تكلفتها.,affordability,The brand's success is largely due to the high quality and affordability of its products.
+"(집합적)고객들, (변호사,건축가 등의)모든 의뢰인","(jipapjeok)gogaekdeul, (byeonhosa,geonchukga deungui)modeun uiroein",(جيبابجوك)كوكيكدول، (بيونهوسا،كونتشوككا دونغوي)مودون أويرويين,العملاء، جميع الزبائن,그 고급 호텔은 맞춤형 서비스와 편안함을 찾는 전 세계 고객들을 대상으로 합니다.,يستهدف الفندق الفاخر عملاء من جميع أنحاء العالم يبحثون عن خدمة مخصصة وراحة.,clientele,The luxury hotel caters to an international clientele seeking personalized service and comfort.
+"호평, 찬사","hopyeong, chansa",هوبيونغ، تشانسا,إشادة، ثناء,시민 회관에 대한 그 건축가의 혁신적인 설계는 폭넓은 비평가들의 찬사를 받았습니다.,نال التصميم المبتكر الذي وضعه المهندس المعماري للمركز المدني إشادة واسعة من النقاد.,acclaim,The architect's innovative design for the civic center earned widespread critical acclaim.
+~을 대표하다,~eul daepyohada,~أول ديبيوهادا,يمثّل,세 명의 선임 변호사가 다가오는 계약 협상에서 회사를 대표할 것입니다.,سيمثّل ثلاثة محامين كبار الشركة في مفاوضات العقد القادمة.,represent,Three senior attorneys will represent the corporation during the upcoming contract negotiations.
+"등급, 평가","deunggeup, pyeongga",دونغكوب، بيونغكا,درجة، تقييم,저희 고객 서비스 팀은 지역 내에서 지속적으로 가장 높은 만족도 등급을 받고 있습니다.,يحصل فريق خدمة العملاء لدينا باستمرار على أعلى تقييم للرضا في المنطقة.,rating,Our customer service team consistently receives the highest satisfaction rating in the region.
+"포함하다, 둘러싸다","pohamhada, dulleossada",بوهامهادا، دوللوسادا,يشمل، يحيط بـ,개정된 직원 안내서는 원격 근무 및 복리후생에 관한 최신 정책을 포함할 것입니다.,سيشمل دليل الموظفين المنقَّح أحدث السياسات المتعلقة بالعمل عن بُعد والمزايا الوظيفية.,encompass,The revised employee handbook will encompass updated policies on remote work and benefits.
+"마무리 짓다, 완결하다","mamuri jitda, wangyeolhada",ماموري جيتدا، وانكيولهادا,يضع اللمسات الأخيرة، يُنهي,양측은 이번 달 말까지 합병 계약을 마무리 지을 계획입니다.,يعتزم الطرفان وضع اللمسات الأخيرة على اتفاقية الاندماج قبل نهاية هذا الشهر.,finalize,Both parties plan to finalize the merger agreement before the end of this month.
+시장,sijang,سيجانغ,سوق,유럽 자동차 시장에서 전기차에 대한 수요가 계속해서 빠르게 증가하고 있습니다.,يواصل الطلب على السيارات الكهربائية نموه السريع في سوق السيارات الأوروبية.,market,Demand for electric vehicles continues to grow rapidly in the European automotive market.
+소매,somae,سومي,بيع بالتجزئة,온라인 쇼핑은 지난 10년간 전통적인 소매 운영 방식을 크게 변화시켰습니다.,غيّر التسوق عبر الإنترنت عمليات البيع بالتجزئة التقليدية تغييرًا كبيرًا خلال العقد الماضي.,retail,Online shopping has significantly changed traditional retail operations over the past decade.
+"상품, 산물","sangpum, sanmul",سانغبوم، سانمول,سلعة، منتَج,커피는 세계 경제에서 가장 활발하게 거래되는 농산물 중 하나로 남아 있습니다.,لا تزال القهوة من أكثر السلع الزراعية تداولًا في الاقتصاد العالمي.,commodity,Coffee remains one of the most actively traded agricultural commodities in the global economy.
+"견적(액), 견적을 내다","gyeonjeok(aek), gyeonjeogeul naeda",كيونجوك(إيك)، كيونجوكول نيدا,عرض سعر، يقدّم عرض سعر,우리는 프로젝트를 시작하기 전에 세 곳의 다른 도급업체로부터 상세한 가격 견적을 요청했습니다.,طلبنا عرض سعر مفصّلًا من ثلاثة مقاولين مختلفين قبل بدء المشروع.,quote,We requested a detailed price quote from three different contractors before starting the project.
+위탁 판매(consign위탁하다),witak panmae(witakada),ويتاك بانمي(ويتاكادا),بيع بالأمانة,그 지역 부티크는 우리의 수제 가죽 가방을 위탁 판매 방식으로 판매하기로 합의했습니다.,وافق المتجر المحلي على بيع حقائبنا الجلدية المصنوعة يدويًا بنظام البيع بالأمانة.,consignment,The local boutique agreed to sell our handmade leather bags on a consignment basis.
+깨지기 쉬운,kkaejigi swiun,كيجيكي سويون,قابل للكسر,사무실 이전 중에 깨지기 쉬운 유리 제품을 각별히 주의해서 다뤄 주세요.,يُرجى التعامل مع الأواني الزجاجية القابلة للكسر بعناية فائقة أثناء نقل المكتب.,fragile,Please handle the fragile glassware with extreme care during the office move.
+부패하기 쉬운,bupaehagi swiun,بوبيهاكي سويون,سريع التلف,모든 부패하기 쉬운 식품은 도착 즉시 냉장고에 보관해야 합니다.,يجب حفظ جميع المواد الغذائية سريعة التلف في الثلاجة فور وصولها.,perishable,All perishable food items must be stored in the refrigerator immediately upon arrival.
+배달하다; (연설을)하다,baedalhada; (yeonseoreul)hada,بيدالهادا؛ (يونسورول)هادا,يوصل؛ يلقي (خطابًا),저희 택배 서비스가 내일 아침 귀하의 사무실로 서명된 계약서를 배달할 것입니다.,ستوصل خدمة البريد السريع لدينا العقد الموقَّع إلى مكتبك صباح الغد.,deliver,Our courier service will deliver the signed contract to your office tomorrow morning.

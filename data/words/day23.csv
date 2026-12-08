@@ -1,21 +1,31 @@
-korean,romanization,pronunciation_ar,meaning_ar,example_ko,example_ar
-놓다,nota,نوتا,يضع,책을 여기에 놓으세요.,ضع الكتاب هنا.
-넣다,neota,نوتا,يضع داخل ، يُدخل,가방에 넣어요.,أضعه في الحقيبة.
-켜다,kyeoda,كيوادا,يشغّل ، يضيء,불을 켜요.,أضيء النور.
-끄다,kkeuda,كعدا,يطفئ,텔레비전을 꺼요.,أطفئ التلفاز.
-가지다,gajida,كاجيدا,يملك ، يحمل,돈을 가지고 있어요.,أحمل نقوداً.
-잊다,itda,إيتدا,ينسى,이름을 잊었어요.,نسيت الاسم.
-버리다,beorida,بوريدا,يرمي,쓰레기를 버려요.,أرمي القمامة.
-보내다,bonaeda,بونيدا,يرسل,편지를 보내요.,أرسل رسالة.
-빌리다,billida,بيلّيدا,يستعير,책을 빌려요.,أستعير كتاباً.
-부르다,bureuda,بورعدا,يغني ، ينادي,노래를 불러요.,أغني أغنية.
-그리다,geurida,كعريدا,يرسم,꽃을 그려요.,أرسم زهرة.
-고르다,goreuda,كورعدا,يختار,하나를 골라요.,أختار واحداً.
-떠나다,tteonada,تونادا,يغادر,내일 떠나요.,أغادر غداً.
-돌아오다,doraoda,دوراودا,يعود (إلى هنا),저녁에 돌아와요.,أعود في المساء.
-돌아가다,doragada,دوراغادا,يعود (إلى هناك) ، يرجع,집으로 돌아가요.,أعود إلى البيت.
-걸리다,geollida,كولّيدا,يستغرق (وقتاً),한 시간 걸려요.,يستغرق ساعة.
-만들다,mandeulda,ماندعلدا,يصنع,케이크를 만들어요.,أصنع كعكة.
-기억하다,gieokada,كيوكادا,يتذكّر,그 사람을 기억해요.,أتذكر ذلك الشخص.
-도착하다,dochakada,دوتشاكادا,يصل,공항에 도착했어요.,وصلت إلى المطار.
-이야기하다,iyagihada,إياغيهادا,يتحدث ، يحكي,친구와 이야기해요.,أتحدث مع صديقي.
+korean,romanization,pronunciation_ar,meaning_ar,example_ko,example_ar,english,example_en
+"제외, 배제","jeoe, baeje",جيوي، بيجي,استثناء، استبعاد,그 보험 증권에는 자연재해로 인한 손해에 관한 몇 가지 제외 사항이 명시되어 있습니다.,تنص وثيقة التأمين على عدة استثناءات تتعلق بالأضرار الناجمة عن الكوارث الطبيعية.,exclusion,The insurance policy lists several exclusions regarding damage caused by natural disasters.
+수신자,susinja,سوسينجا,مستلِم,수신자는 등기 우편물을 수령하기 위해 유효한 사진이 부착된 신분증을 제시해야 합니다.,يجب على المستلِم إبراز بطاقة هوية سارية تحمل صورة لاستلام الرسالة المسجَّلة.,recipient,The recipient must show a valid photo ID to claim the registered letter.
+(우표 등을)붙이다,(upyo deungeul)buchida,(أوبيو دونغول)بوتشيدا,يُلصق (طابعًا),오른쪽 상단 모서리에 적절한 우표를 붙여 주세요.,يُرجى لصق طابع البريد المناسب في الزاوية العلوية اليمنى.,affix,Please affix the appropriate postage stamp to the upper right corner.
+부정확한,bujeonghwakan,بوجونغهواكان,غير صحيح,배송 주소가 부정확했기 때문에 그 소포는 저희에게 반송되었습니다.,أُعيد الطرد إلينا لأن عنوان الشحن كان غير صحيح.,incorrect,The package was returned to us because the shipping address was incorrect.
+"어쩔 수 없이 ~하게 하다, ~에게 강요하다","eojjeol su eopsi ~hage hada, ~ege gangyohada",أوجول سو أوبسي ~هاكي هادا، ~إيكي كانغيوهادا,يُضطرّ، يُلزم,악천후로 인해 항공사는 어쩔 수 없이 모든 오전 항공편을 취소해야 했습니다.,اضطُرّت شركة الطيران بسبب الأحوال الجوية السيئة إلى إلغاء جميع الرحلات الصباحية.,oblige,Severe weather conditions obliged the airline to cancel all morning flights.
+"단계; 조치, 수단","dangye; jochi, sudan",دانكيي؛ جوتشي، سودان,خطوة؛ إجراء، وسيلة,우리는 공급망의 향후 지연을 방지하기 위해 즉각적인 조치를 취하고 있습니다.,نتخذ خطوات فورية لمنع حدوث تأخيرات مستقبلية في سلسلة التوريد لدينا.,step,We are taking immediate steps to prevent future delays in our supply chain.
+"체크인하다, 숙박 수속을 하다","chekeuinhada, sukbak susogeul hada",تشيكوينهادا، سوكباك سوسوكول هادا,يسجّل الوصول (في الفندق),투숙객은 4시 전에 프런트 데스크에서 체크인해야 합니다.,يجب على النزلاء تسجيل الوصول في مكتب الاستقبال قبل الساعة الرابعة.,check in,Guests must check in at the front desk before four o'clock.
+보상하다 (compensation 보상),bosanghada ( bosang),بوسانغهادا ( بوسانغ),يعوّض,호텔은 예기치 않은 객실 취소에 대해 여행객에게 보상할 것입니다.,سيعوّض الفندق المسافرين عن إلغاء الغرفة غير المتوقع.,compensate,The hotel will compensate travelers for the unexpected room cancellation.
+"무료의, 우대의","muryoui, udaeui",موريووي، أوديوي,مجاني، تكريمي,모든 호텔 투숙객은 매일 아침 무료 조식을 제공받습니다.,يحصل جميع نزلاء الفندق على وجبة إفطار مجانية كل صباح.,complimentary,All hotel guests receive a complimentary breakfast every morning.
+주방장,jubangjang,جوبانغجانغ,رئيس الطهاة,저희 총괄 주방장은 저녁 식사를 위해 신선한 제철 요리를 준비합니다.,يُعدّ رئيس الطهاة لدينا أطباقًا موسمية طازجة لوجبة العشاء.,chef,Our executive chef prepares fresh seasonal dishes for dinner.
+"용기, 그릇","yonggi, geureut",يونغكي، كوروت,وعاء، حاوية,남은 수프는 밀폐된 플라스틱 용기에 보관해 주세요.,يُرجى حفظ ما تبقى من الحساء في وعاء بلاستيكي محكم الإغلاق.,container,Please store the leftover soup in an airtight plastic container.
+"우아한, 고상한","uahan, gosanghan",أواهان، كوسانغهان,أنيق، راقٍ,시상식 연회는 우아한 연회장에서 열릴 예정입니다.,ستُقام مأدبة توزيع الجوائز في قاعة احتفالات أنيقة.,elegant,The awards banquet will be held in an elegant ballroom.
+"맛, 풍미","mat, pungmi",مات، بونغمي,طعم، نكهة,신선한 허브를 넣으면 구운 닭고기의 자연스러운 풍미가 살아납니다.,تُبرز إضافة الأعشاب الطازجة النكهة الطبيعية للدجاج المشوي.,flavor,Adding fresh herbs enhances the natural flavor of the roasted chicken.
+"(건물 등이)~을 수용하다, 숙박시키다;(충분한 공간을) 제공하다 (조건, 요구 등을)만족시키다","(geonmul deungi)~eul suyonghada, sukbaksikida;(chungbunhan gongganeul) jegonghada (jogeon, yogu deungeul)manjoksikida",(كونمول دونغي)~أول سويونغهادا، سوكباكسيكيدا؛(تشونغبونهان كونغكانول) جيكونغهادا (جوكون، يوكو دونغول)مانجوكسيكيدا,يستوعب، يُسكن؛ يوفّر (مساحة كافية)، يلبّي (الشروط والطلبات),이 회의장은 최대 삼백 명의 참석자를 거뜬히 수용할 수 있습니다.,تستطيع قاعة المؤتمرات هذه أن تستوعب بسهولة ما يصل إلى ثلاثمئة مشارك.,accommodate,This conference hall can easily accommodate up to three hundred attendees.
+(사물이)이용 가능한; (사람이) 시간이 있는,(samuri)iyong ganeunghan; (sarami) sigani inneun,(ساموري)إييونغ كانونغهان؛ (سارامي) سيكاني إيننون,متاح (شيء)؛ متفرّغ (شخص),다음 주말 비즈니스 콘퍼런스 기간에 싱글룸이 아직 이용 가능합니다.,لا تزال الغرف الفردية متاحة خلال مؤتمر الأعمال في نهاية الأسبوع القادم.,available,Single rooms are still available for next weekend's business conference.
+"환영회; (호텔, 회사, 병원 등의)접수처","hwanyeonghoe; (hotel, hoesa, byeongwon deungui)jeopsucheo",هوانيونغهوي؛ (هوتيل، هويسا، بيونغوون دونغوي)جوبسوتشو,حفل استقبال؛ مكتب الاستقبال,방문객은 도착 즉시 중앙 접수처에서 서명해야 합니다.,ينبغي على الزوار تسجيل أسمائهم في مكتب الاستقبال الرئيسي فور وصولهم.,reception,Visitors should sign in at the main reception desk upon arrival.
+"미리, 사전에","miri, sajeone",ميري، ساجوني,مسبقًا,기차표는 최소 2주 전에 미리 예약하시는 것을 권장합니다.,ننصح بحجز تذاكر القطار مسبقًا قبل أسبوعين على الأقل.,in advance,We recommend booking your train tickets at least two weeks in advance.
+"다과, 가벼운 음식물","dagwa, gabyeoun eumsingmul",داكوا، كابيوون أومسينغمول,مرطّبات، وجبات خفيفة,오후 휴식 시간 동안 가벼운 다과가 제공될 것입니다.,ستُقدَّم مرطّبات خفيفة خلال استراحة ما بعد الظهر.,refreshments,Light refreshments will be served during the afternoon break.
+"~을 하다, ~을 만들다","~eul hada, ~eul mandeulda",~أول هادا، ~أول ماندولدا,يفعل، يصنع,여섯 명 예약을 하려면 식당에 전화해 주세요.,يُرجى الاتصال بالمطعم لإجراء حجز لستة أشخاص.,make,Please call the restaurant to make a reservation for six people.
+(연회 등의)음식물을 공급하다,(yeonhoe deungui)eumsingmureul gonggeupada,(يونهوي دونغوي)أومسينغمورول كونغكوبادا,يقدّم الطعام (للحفلات),지역 업체가 연례 직원 감사 오찬의 음식을 공급할 것입니다.,ستتولى شركة محلية تقديم الطعام في مأدبة الغداء السنوية لتكريم الموظفين.,cater,A local company will cater the annual employee appreciation luncheon.
+"예약, 지정; 보호구역","yeyak, jijeong; bohoguyeok",ييياك، جيجونغ؛ بوهوكويوك,حجز؛ محمية,오늘 밤 저녁 식사 예약을 확인하고 싶습니다.,أودّ تأكيد حجز العشاء الخاص بي الليلة.,reservation,I would like to confirm my dinner reservation for tonight.
+음료,eumnyo,أومنيو,مشروب,모든 식사 세트에는 선택하신 따뜻한 음료 또는 차가운 음료 한 잔이 포함됩니다.,تتضمن كل وجبة مشروبًا ساخنًا أو باردًا من اختيارك.,beverage,Each meal combo includes one hot or cold beverage of your choice.
+확인하다,hwaginhada,هواكينهادا,يؤكّد,참석 여부를 확인하려면 이 이메일에 회신해 주세요.,يُرجى الرد على هذا البريد الإلكتروني لتأكيد حضورك.,confirm,Please reply to this email to confirm your attendance.
+취소하다,chwisohada,تشويسوهادا,يُلغي,금요일 전까지는 위약금 없이 호텔 예약을 취소할 수 있습니다.,يمكنك إلغاء حجزك في الفندق دون غرامة قبل يوم الجمعة.,cancel,You may cancel your hotel booking without penalty before Friday.
+요금,yogeum,يوكوم,سعر، أجرة,기업 고객은 이 호텔에서 할인된 1박 요금을 적용받습니다.,يحصل عملاء الشركات على سعر مخفّض لليلة الواحدة في هذا الفندق.,rate,Corporate clients receive a discounted nightly rate at this hotel.
+편리하게,pyeollihage,بيولليهاكي,بسهولة، بشكل مريح,그랜드 호텔은 중앙 기차역 근처에 편리하게 위치해 있습니다.,يقع فندق غراند في موقع مريح بالقرب من محطة القطار المركزية.,conviniently,The Grand Hotel is conveniently located near the central train station.
+장식하다,jangsikada,جانغسيكادا,يزيّن,자원봉사자들이 개막식 전에 로비를 꽃으로 장식할 것입니다.,سيزيّن المتطوعون الردهة بالزهور قبل حفل الافتتاح.,decorate,Volunteers will decorate the lobby with flowers before the opening ceremony.
+"정보, 자료","jeongbo, jaryo",جونغبو، جاريو,معلومات، بيانات,저희 서비스에 대한 자세한 정보는 웹사이트를 방문해 주세요.,لمزيد من المعلومات حول خدماتنا، يُرجى زيارة موقعنا الإلكتروني.,information,"For more information about our services, please visit our website."
+"유지하다, 보유하다","yujihada, boyuhada",يوجيهادا، بويوهادا,يحتفظ بـ، يحافظ على,향후 보증이나 환불 청구를 위해 영수증을 보관해 주세요.,يُرجى الاحتفاظ بالإيصال لمطالبات الضمان أو الاسترداد مستقبلًا.,retain,Please retain your receipt for future warranty or refund claims.
+"분위기, 환경","bunwigi, hwangyeong",بونويكي، هوانكيونغ,جوّ، أجواء,고객들은 이 시내 카페의 조용하고 편안한 분위기를 좋아합니다.,يحب العملاء الأجواء الهادئة والمريحة لهذا المقهى في وسط المدينة.,atmosphere,Customers enjoy the quiet and relaxing atmosphere of this downtown cafe.

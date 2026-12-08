@@ -49,7 +49,7 @@ function parseCsv(content: string): Record<string, string>[] {
     headers.forEach((h, idx) => {
       row[h] = cols[idx] ?? '';
     });
-    // Kor-Study CSV: korean,romanization,pronunciation_ar,meaning_ar,example_ko,example_ar
+    // Kor-Study CSV: korean,romanization,pronunciation_ar,meaning_ar,example_ko,example_ar,english,example_en
     if (row.korean) {
       rows.push(row);
     }
@@ -76,6 +76,8 @@ function toWordItem(row: Record<string, string>, day: number, idx: number): Word
     meaning: row.meaning_ar ?? '',
     example: row.example_ko ?? '',
     example_ar: row.example_ar ?? '',
+    english: row.english ?? '',
+    example_en: row.example_en ?? '',
   };
 }
 
