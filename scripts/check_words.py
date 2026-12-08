@@ -1,18 +1,17 @@
 #!/usr/bin/env python3
 """Validate data/words/dayNN.csv: structure, duplicates and Revised Romanization.
 
-The vocabulary is the Korean side of the Eng-Study word list (40 days, 1222
-entries, 30-31 per day). The `korean` column is that list's Korean meaning as
-is, so it can hold several senses and repeat across days (two English words can
-share one Korean meaning). A row is identified by (day, english) instead.
-example_ar may still be empty (a warning, not an error); english / example_en are
-compared with ../Eng-Study/data/words when that checkout exists.
+The vocabulary is 800 everyday-conversation entries (40 days x 20): verbs and
+adjectives, set phrases, connectors and adverbs used in speech. Every `korean`
+headword is unique across all days, and every column, example_ar included, must
+be filled.
 
 Usage: python3 scripts/check_words.py [--days 1-10] [--quiet]
 The romanizer implements the main pronunciation-based RR rules (liaison,
 final-consonant neutralisation, nasalisation, lateralisation, aspiration,
 palatalisation). Tensification is not written in RR, so it is ignored.
-Mismatches are reported for manual review (compound-word edge cases exist).
+Words with spaces are romanized word by word. Sound changes the rules do not
+model (n-insertion, loanwords) are listed in EXCEPTIONS.
 """
 import csv
 import re
@@ -22,14 +21,9 @@ from pathlib import Path
 ROOT = Path(__file__).resolve().parent.parent
 WORDS = ROOT / "data" / "words"
 EXPECTED_DAYS = 40
-EXPECTED_WORDS = 1222
-# Eng-Study's split: 1222 words over 40 days, the first 22 days get 31 and the rest 30.
-EXPECTED_PER_DAY = {d: 31 if d <= 22 else 30 for d in range(1, EXPECTED_DAYS + 1)}
-# The source list (read only). When this checkout sits next to Eng-Study, every day's
-# english / example_en must match it row for row; otherwise only the counts are checked.
-SOURCE = ROOT.parent / "Eng-Study" / "data" / "words"
+PER_DAY = 20
+EXPECTED_WORDS = EXPECTED_DAYS * PER_DAY
 COLUMNS = ["korean", "romanization", "pronunciation_ar", "meaning_ar", "example_ko", "example_ar", "english", "example_en"]
-REQUIRED = [c for c in COLUMNS if c != "example_ar"]  # Arabic example sentences are not written yet
 
 L_LIST = "ㄱㄲㄴㄷㄸㄹㅁㅂㅃㅅㅆㅇㅈㅉㅊㅋㅌㅍㅎ"
 V_LIST = "ㅏㅐㅑㅒㅓㅔㅕㅖㅗㅘㅙㅚㅛㅜㅝㅞㅟㅠㅡㅢㅣ"
@@ -154,8 +148,17 @@ def romanize(text):
     return "".join(romanize_token(p) for p in re.findall(r"[가-힣]+", text))
 
 
-# Compound-word sound changes (n-insertion etc.) the generic rules do not model.
-EXCEPTIONS: dict[str, str] = {}
+# Sound changes the generic rules do not model: n-insertion in compounds (큰일 [큰닐],
+# 웬일 [웬닐], 별일 [별릴]), ㅎ kept after ㄱ in a noun (RR rule 3-4, 식후), and loanwords
+# that keep ㄴ before ㄹ (다운로드, 원룸).
+EXCEPTIONS: dict[str, str] = {
+    "큰일 나다": "keunnil nada",
+    "웬일이야": "wenniriya",
+    "별일 없다": "byeollil eopda",
+    "식후": "sikhu",
+    "다운로드하다": "daunrodeuhada",
+    "원룸": "wonrum",
+}
 
 
 def norm(s):
@@ -169,20 +172,11 @@ def parse_days(spec):
     return range(int(a), int(b or a) + 1)
 
 
-def load_source(day):
-    f = SOURCE / f"day{day:02d}.csv"
-    if not f.exists():
-        return None
-    with f.open(encoding="utf-8", newline="") as fh:
-        return [(r["word"].strip(), (r.get("example") or "").strip()) for r in csv.DictReader(fh)]
-
-
 def main():
     args = sys.argv[1:]
     days = parse_days(args[args.index("--days") + 1]) if "--days" in args else range(1, EXPECTED_DAYS + 1)
     quiet = "--quiet" in args
-    ids, problems, mism, total = set(), [], 0, 0
-    no_example_ar, source_days = 0, 0
+    seen, problems, mism, total = {}, [], 0, 0
     for d in days:
         f = WORDS / f"day{d:02d}.csv"
         if not f.exists():
@@ -194,35 +188,20 @@ def main():
                 problems.append(f"{f.name}: bad header {rd.fieldnames}")
                 continue
             rows = list(rd)
-        if len(rows) != EXPECTED_PER_DAY.get(d, -1):
-            problems.append(f"{f.name}: {len(rows)} rows (need {EXPECTED_PER_DAY.get(d)})")
+        if len(rows) != PER_DAY:
+            problems.append(f"{f.name}: {len(rows)} rows (need {PER_DAY})")
         total += len(rows)
-        src = load_source(d)
-        if src is not None:
-            source_days += 1
-            mine = [((r["english"] or "").strip(), (r["example_en"] or "").strip()) for r in rows]
-            if [w for w, _ in mine] != [w for w, _ in src]:
-                problems.append(f"{f.name}: english words differ from Eng-Study {SOURCE.name}/{f.name}")
-            else:
-                for ln, ((_, a), (w, b)) in enumerate(zip(mine, src), start=2):
-                    if a != b:
-                        problems.append(f"{f.name}:{ln}: example_en of '{w}' differs from Eng-Study")
         for ln, r in enumerate(rows, start=2):
-            for c in REQUIRED:
+            for c in COLUMNS:
                 if not (r.get(c) or "").strip():
                     problems.append(f"{f.name}:{ln}: empty {c}")
             k = (r["korean"] or "").strip()
-            rid = (d, (r["english"] or "").strip())
-            if rid in ids:
-                problems.append(f"{f.name}:{ln}: duplicate english '{rid[1]}' in the same day")
-            ids.add(rid)
-            for c in ("pronunciation_ar", "meaning_ar"):
-                if not re.search(r"[؀-ۿ]", r[c] or ""):
+            if k in seen:
+                problems.append(f"{f.name}:{ln}: duplicate korean '{k}' (also {seen[k]})")
+            seen.setdefault(k, f"{f.name}:{ln}")
+            for c in ("pronunciation_ar", "meaning_ar", "example_ar"):
+                if not re.search(r"[\u0600-\u06ff]", r[c] or ""):
                     problems.append(f"{f.name}:{ln}: {c} has no Arabic letters")
-            if not (r["example_ar"] or "").strip():
-                no_example_ar += 1
-            elif not re.search(r"[؀-ۿ]", r["example_ar"]):
-                problems.append(f"{f.name}:{ln}: example_ar has no Arabic letters")
             if not re.search(r"[가-힣]", k):
                 problems.append(f"{f.name}:{ln}: korean has no Hangul")
             if not re.search(r"[가-힣]", r["example_ko"] or ""):
@@ -239,15 +218,7 @@ def main():
     if not quiet or problems:
         for p in problems:
             print(p)
-    if no_example_ar:
-        # Not an error yet: the Arabic example sentences are still being written, and the app hides the empty line.
-        print(f"warning: {no_example_ar} row(s) have an empty example_ar")
-    if not source_days:
-        print(f"warning: Eng-Study source not found at {SOURCE}, english/example_en not compared")
-    print(
-        f"checked {len(list(days))} day(s), {total} words, {len(problems)} issue(s) ({mism} romanization), "
-        f"{source_days} day(s) compared with Eng-Study"
-    )
+    print(f"checked {len(list(days))} day(s), {total} words, {len(problems)} issue(s) ({mism} romanization)")
     return 1 if problems else 0
 
 
